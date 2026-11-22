@@ -1,79 +1,73 @@
 {
-  "updated_at": "2026-11-21T06:59:50+05:00",
+  "updated_at": "2026-11-22T07:00:03+05:00",
   "tech": [
     {
-      "source": "Reuters",
-      "summary": "Anthropic ke shares Friday premarket mein 6% gir gaye — Thursday ko $111.50 par khulne ke baad close $97 par hua, opening se 13% neeche. Fully diluted valuation ab bhi taqreeban $1.7 trillion hai, lekin analysts kehte hain 40x sales ki valuation par sawal uth rahe hain. Retail investors ne pehle din $772 million ke shares trade kiye — 2012 se kisi bhi IPO debut ka record. Ab sab ki nazar OpenAI par hai, jo agle saal listing ki taraf dekh raha hai.",
-      "title": "Anthropic ka IPO pehle din hi phisla — $111.50 se $97, phir Friday ko 6% aur gira",
-      "url": "https://www.reuters.com/business/anthropics-post-debut-stumble-delivers-reality-check-ai-trade-2026-11-20/"
+      "source": "The Motley Fool",
+      "summary": "Reuters ki report ke baad ke SEC enforcement staff Nvidia ki accounting practices ki jaanch kar raha hai, shares Friday ko 14% gir kar $126 se neeche aa gaye — aik hi din mein taqreeban $491 billion market value ura. Stock 6 October ke record $239.24 se ab taqreeban 48% neeche hai, aur chhe hafton mein $2.7 trillion kho chuka hai. SEC ne comment se inkar kiya, Nvidia ne jawab nahi diya — jaanch ka matlab ghalat kaam sabit hona nahi. Background mein Jensen Huang ka 11 November ko CEO se istifa aur $12.9 billion ke Hugging Face deal par DOJ ki review bhi chal rahi hai.",
+      "title": "Nvidia ek din mein 14% gira — SEC us ki accounting ki jaanch kar raha hai, $491 billion ura",
+      "url": "https://www.fool.com/investing/2026/11/20/nvidia-stock-plunge-wipes-out-nearly-usd500-billion-in-one-day-as-sec-reportedly-probes-its-accounting/"
     },
     {
-      "source": "Reuters",
-      "summary": "Sadr Donald Trump ne Friday ko elaan kiya ke America un companies ko penalize karega jo data centers mulk se bahar banati hain — 'We're not going to allow our companies to build data centers outside of our country.' Data centers AI boom ki reedh ki haddi hain, aur aisi pabandi global AI infrastructure ki cost aur planning dono badal sakti hai. Trump ne Asia ke doray ke baad White House mein ye baat AI par guftagu ke doran kahi.",
-      "title": "Trump: bahar data center banane wali US companies par 'tremendous tax' lagega",
-      "url": "https://www.reuters.com/technology/trump-says-us-penalize-firms-building-data-centers-abroad-2026-11-20/"
+      "source": "Al Jazeera",
+      "summary": "Anthropic ka stock IPO ke doosre din Friday ko taqreeban 9.5% gir kar $87.95 par aa gaya — $83 ki offer price se abhi bhi upar, lekin pehle din ki $111.50 wali opening se bohat neeche. Poori AI trade gir rahi hai: Nvidia taqreeban 7%, Meta 4%, AMD 11.2% aur Sandisk 15% neeche. Investors kehte hain ke AI par yaqeen abhi bhi hai, lekin ab woh har qeemat par khareedne ko tayyar nahi. Anthropic ki listing ko AI sector ke liye sahara samjha ja raha tha — woh sahara nahi bana.",
+      "title": "Anthropic doosre din bhi phisla — AI trade ki girawat mein Nasdaq ki saal bhar ki kamai saaf",
+      "url": "https://www.aljazeera.com/amp/economy/2026/11/20/us-tech-sell-off-continues-as-anthropic-tumbles-after-mega-ipo"
     },
     {
-      "source": "Investor's Business Daily",
-      "summary": "SpaceX ne Thursday ko $32 billion ke bonds bech kar Nvidia AI chips khareedne ke liye financing ki — sab se bara hissa $25.2 billion, 8.259% yield par, jab ke aam high-grade bonds par average yield sirf 5.95% thi. Ye $40 billion se zyada ki financing ka hissa hai, jis mein Nvidia ke naye Rubin chips taqreeban paanch saal ke liye lease par liye jayenge. Lenders ne to ye tak chaaha ke chips ko orbit mein bhejne par pabandi lage — warna default par un ki recovery mushkil ho jayegi.",
-      "title": "SpaceX ne Nvidia chips ke liye $32 billion ka qarz liya — 8% se zyada yield par",
-      "url": "https://www.investors.com/news/spacex-sells-32-billion-debt-yield-nvidia-ai-chip-financing-orbital-data-center-concerns/"
+      "source": "TechCrunch",
+      "summary": "Google ne Gemini app for Mac mein computer use feature add kar diya — Gemini ab Mac apps mein click kar sakta hai, type kar sakta hai, menus navigate kar sakta hai aur websites browse kar sakta hai, sab background window mein, jab ke aap ka screen aur cursor aazaad rehte hain. Kaam live preview ke saath chat mein dikhta hai, aur ahem actions se pehle approval mangta hai. eBay par bulk listings, forms bharna, files organize karna aur slides banana — ye sab ab bol kar karwaya ja sakta hai. Feature shuru mein sirf US English mein aur Google AI Plus, Pro ya Ultra subscribers ke liye hai.",
+      "title": "Gemini ab aap ka Mac bhi chala sakta hai — Google ne computer use feature de diya",
+      "url": "https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you/"
     },
     {
-      "source": "Reuters",
-      "summary": "CrowdStrike rival cybersecurity company Zscaler ko khareedne ki baat-cheet kar raha hai — Bloomberg ne pehle report kiya, Reuters ne apne source se confirm kiya. Mil kar dono ki combined market value taqreeban $265 billion banegi, jo cyber sector ki sab se bari deals mein se aik hogi. Khabar ke baad Zscaler ke shares after-hours mein 17% upar aur CrowdStrike 8.5% neeche gaye. Abhi koi deal pakki nahi — baat-cheet khatam bhi ho sakti hai.",
-      "title": "CrowdStrike Zscaler ko khareedne ki baat-cheet mein — $265 billion ka cyber giant ban sakta hai",
-      "url": "https://www.reuters.com/legal/litigation/crowdstrike-talks-acquire-zscaler-source-says-2026-11-20/"
+      "source": "Anthropic",
+      "summary": "Anthropic ne elaan kiya ke Claude Fable 5.2 ne black hole physics ke do open problems hal kar diye. Pehla: Hawking-Page phase transition ka woh calculation jo 2003 mein set up hua tha lekin kabhi mukammal nahi hua — Claude ne dikhaya ke garam universe mein gas se black hole mein tabdeeli achanak hoti hai. Doosra: quantum gravity theories ko test karne wali bootstrap technique ki exact limit nikal li. Dono results preprints mein hain, peer review abhi baqi hai, aur Anthropic khud kehta hai ke in ka hamari duniya se seedha talluq ya practical use nahi — lekin ye AI ki research partner banne ki sab se bari misaal hai.",
+      "title": "Claude ne black hole physics ke do purane masle hal kar diye — aik calculation 2003 se atka hua tha",
+      "url": "https://www.anthropic.com/research/claude-black-hole-physics"
     },
     {
-      "source": "Reuters",
-      "summary": "Intuit ne email marketing platform Mailchimp ko Bending Spoons ko $3.68 billion mein bechne ka agreement kar liya — $3.31 billion cash aur $368 million Bending Spoons ke shares. Intuit ne Mailchimp 2021 mein taqreeban $12 billion mein khareeda tha, matlab aaj ki qeemat us ka sirf 30% hai. Deal early 2027 mein close hone ki umeed hai, aur Intuit ka kehna hai ke woh ab chhote businesses ke liye AI products par focus karega aur cash se apne shares wapas khareedega.",
-      "title": "Intuit ne Mailchimp $3.68 billion mein bech diya — 2021 mein $12 billion mein khareeda tha",
-      "url": "https://www.reuters.com/commentary/breakingviews/bending-spoons-mailchimp-pounce-tests-its-limits-2026-11-20/"
-    },
-    {
-      "source": "Phys.org",
-      "summary": "Anthropic ke mathematician Levent Alpöge ne Friday ko daawa kiya ke unhon ne Claude ke saath mil kar Riemann Hypothesis ka proof dhoond liya hai — woh masla jo 1859 se hal nahi hua aur jis par $1 million ka Millennium Prize hai. Proof Lean programming language mein formalize kar ke release kiya gaya hai, lekin abhi independent verification baqi hai. Ussi din aik aur daawa bhi aaya — Stanford ke Alessandro Masullo ne baghair AI ke Generalized Riemann Hypothesis ka draft diya. Experts kehte hain ke Lean files compile hona hi pehla imtihan hai.",
-      "title": "Claude ne Riemann Hypothesis hal karne ka daawa — 167 saal purana maths ka sab se bara masla",
-      "url": "https://phys.org/news/2026-11-anthropic-claude-math-greatest-riddle.html"
+      "source": "OpenAI",
+      "summary": "OpenAI ne bataya ke GPT-6.2 Astra aur Sol mein adversarial distillation ke khilaf naye defenses lagaye gaye hain — koi doosra lab model ki hidden reasoning chura kar apna model train na kar sake. Internal red-teaming mein purani request se reasoning nikalne ki kamyabi 54.0% se gir kar 0.2% aur current request par 22.9% se 0.9% reh gayi. Har hafte hazaaron se das hazaar accounts par action hota hai; OpenAI ne pehle DeepSeek aur Moonshot AI se juri campaigns ki nishandahi ki thi. Ab reasoning usi conversation history se bandhi hoti hai jis mein bani thi.",
+      "title": "OpenAI ne model chori ka rasta band kar diya — reasoning churaane ki kamyabi 54% se 0.2% par",
+      "url": "https://openai.com/index/combatting-adversarial-distillation/"
     }
   ],
   "pakistan": [
     {
       "source": "Dawn",
-      "summary": "PPP Chairman Bilawal Bhutto-Zardari ne Friday ko Karachi mein kaha ke mulk ki ma'ashi haalat tareekh ki badtareen hai, aur PM Shehbaz Sharif ki koshishon ko unhi ke cabinet ke wazir apne siyasi agenda se distract kar rahe hain. Unhon ne dua ki ke Shehbaz pehle muntakhib PM banen jo 5 saal ki muddat mukammal karen, aur Imran Khan aur Maulana Fazlur Rehman se baat-cheet ka mutalba kiya. Hukumat aur PTI dono naye soobon par referendum ke haq mein nazar aaye.",
-      "title": "Bilawal ne PM ko 'distractions' se khabardar kar diya — 'maeeshat tareekh ki badtareen haalat mein'",
-      "url": "https://www.dawn.com/news/2046029/bilawal-warns-pm-against-distractions"
-    },
-    {
-      "source": "The Express Tribune",
-      "summary": "Economic Coordination Committee ne Friday ko aik aur 416,000 metric tonnes cheeni export karne ki ijazat de di — chaar mah mein teesri dafa, is season ka total 724,000 tonnes ho gaya. Summary mutalqa wazarton mein circulate kiye baghair approve hui, aur IMF ki shart — cheeni sector ki mukammal deregulation — abhi tak poori nahi hui. ECC ne SMEs ke liye Rs50 billion ke concessional export loans ki shartein bhi naram kar di.",
-      "title": "ECC ne 416,000 tonnes cheeni export ki ijazat de di — IMF ki deregulation shart phir poori na hui",
-      "url": "https://tribune.com.pk/story/2641490/ecc-allows-416000t-sugar-export?amp=1"
-    },
-    {
-      "source": "The Nation",
-      "summary": "Pakistan ne Rawalpindi mein doosra Test 8 wickets se jeet kar series 1-0 se apne naam kar li — WTC 2025-27 cycle mein pehli series jeet, aur do saal mein pehli Test series jeet. 90 runs ka target sirf 13 overs mein poora hua — Aamer Jamal 34 not out aur Azan Awais 32 not out. Mohammad Abbas ne dono innings mein 3-3 wickets li aur Player of the Match aur Player of the Series dono bane.",
-      "title": "Pakistan ne Sri Lanka ko 8 wickets se hara kar Test series 1-0 se jeet li",
-      "url": "https://www.nation.com.pk/21-Nov-2026/pakistan-outplay-sri-lanka-eight-wickets-clinch-test-series-1-0"
+      "summary": "Balochistan ke Mastung zila mein security forces ne do alag operations mein 15 dehshatgardon ko halak kar diya — pehle operation mein 5 aur doosre mein 10, Radio Pakistan ke hawale se state media ne Saturday ko bataya. Operations 'Fitna al Hindustan' ke khilaf Operation Raddul Fitna 3 ke tehet hue, jo August mein shuru hua tha. Kayi hideouts tabah kiye gaye aur bara asla-barood bhi baramad hua. Pichle hafte Balochistan aur North Waziristan mein operations mein 24 dehshatgard halak hue the, jab ke 4 jawan shaheed hue.",
+      "title": "Mastung mein do operations mein 15 dehshatgard halak — Operation Raddul Fitna 3 jaari",
+      "url": "https://www.dawn.com/news/2046207"
     },
     {
       "source": "Dawn",
-      "summary": "Pakistan Asia Cup Blind T20 Cricket Tournament ke champion ban gaye — Dhaka mein India ke khilaf final baarish ki wajah se wash out ho gaya, aur match referee ne Clause 27 ke tehet Pakistan ko title de diya. Pakistan ne league mein Sri Lanka, Bangladesh aur India teeno ko hara kar top kiya tha. Indian team ne umpires aur referee se behes ke baad closing ceremony ka boycott kar ke runners-up trophy liye baghair wapas chali gayi.",
-      "title": "Pakistan Blind T20 Asia Cup champions — baarish ne final dhoka diya, India ne taqreeb ka boycott kiya",
-      "url": "https://www.dawn.com/news/2046046/pakistan-declared-blind-t20-asia-cup-champions"
+      "summary": "PPP Vice President Sherry Rehman ne Saturday ko hukumat se kaha ke naye soobon ki behes mein naye siyasi fault lines banane ke bajaye awam ke maslon par tawajjo de — 'Chairman Bilawal khoon bahana nahi, rokna chahte hain.' Un ke bayan se pehle Deputy PM Ishaq Dar aur Speaker Ayaz Sadiq ne Sadr Zardari se mulaqat ki, aur Zardari ne PM Shehbaz aur Mohsin Naqvi se bhi mil kar dialogue aur restraint par zor diya. Rehman ne sakht sardi, gas ki qillat aur extreme weather ki bhi warning di. Aane wale dinon mein Bilawal aur PM ki mulaqat bhi expected hai.",
+      "title": "PPP ki PML-N se sulah ki koshish — 'awami maslon par focus karo, naye fault lines mat banao'",
+      "url": "https://www.dawn.com/news/2046213/focus-on-public-issues-avoid-new-fault-lines-ppp"
     },
     {
       "source": "Dawn",
-      "summary": "Deputy PM Ishaq Dar ne Friday ko Karachi port par Turkish seismic research vessel Oruç Reis ki aamad ki taqreeb mein kaha ke Pakistan ke natural resources — minerals, hydrocarbons, gemstones aur rare earth — ki qeemat 'most conservative estimate' par $8 se $10 trillion hai, jab ke mulk ka kul external debt taqreeban $130 billion hai. Jahaz Indus aur Makran offshore basins mein do mah tak 3D seismic survey karega, aur drilling ka hadaf Q4 2027 hai.",
-      "title": "Dar: Pakistan ke natural resources $8-10 trillion ke — qarz $130 billion ke muqable mein kuch nahi",
-      "url": "https://www.dawn.com/news/2046026"
+      "summary": "Deputy PM Ishaq Dar ne Euronews ko interview mein kaha ke woh jald US-Iran muahide ki umeed rakhte hain — 'duniya Middle East mein lambi jang afford nahi kar sakti.' Unhon ne bataya ke Pakistan ne 10-11 April ko Islamabad mein America aur Iran ke darmiyan seedhi baat-cheet karwayi aur 18 June ka Islamabad MoU usi koshish ka natija hai. Bharat se dialogue 'New Delhi par munhasir' hai, aur Indus Waters Treaty ko muattal karna ghalat hai. Maeeshat par unhon ne kaha ke external debt taqreeban $130 billion hai jab ke minerals aur rare earth ki qeemat $6 se $10 trillion tak hai — aur CPEC 2.0 mein ab AI aur technology bhi shamil hai.",
+      "title": "Dar ko US-Iran muahide ki jald umeed — 'Pakistan ne dono ko seedhi baat-cheet ki mez par bithaya'",
+      "url": "https://www.dawn.com/news/2046215"
     },
     {
       "source": "Dawn",
-      "summary": "Hukumat ne Friday ko petrol ki qeemat Re1 kam kar ke Rs322 per litre aur high-speed diesel Rs2 barha kar Rs357 per litre kar di — nayi qeematein 21 se 23 November tak lagu rahengi. Petrol par Rs114 aur diesel par Rs100 per litre taxes aur duties ab bhi lag rahe hain. Ye tabdeeli Middle East mein tension ki wajah se international oil markets mein volatility ke doran aayi hai.",
-      "title": "Petrol Re1 sasta, diesel Rs2 mehenga — petrol Rs322, diesel Rs357 per litre",
-      "url": "https://www.dawn.com/news/2045935/petrol-price-reduced-by-re1-per-litre-diesel-increased-by-rs2-per-litre"
+      "summary": "PTI ne Saturday ko naye soobon par referendum ki tajweez ko 'absurd aur futile' qarar de diya — kehte hain referendum parliament mein majority vote ya constitutional bill ki jagah nahi le sakta. Information Secretary Sheikh Waqas Akram ne Bilawal Bhutto-Zardari ko challenge kiya ke sincerity sabit karne ke liye PTI ki reserved seats wapas dilwayen aur KP Governor Faisal Karim Kundi ko hatayen. Unhon ne PPP leadership par 'good cop, bad cop' ka ilzaam bhi lagaya, aur kaha ke naye soobon par hatmi faisla sirf Imran Khan ka hoga.",
+      "title": "PTI ne naye soobon par referendum ko 'absurd' kaha — Bilawal ko reserved seats aur Kundi ka challenge",
+      "url": "https://www.dawn.com/news/2046211/referendum-is-no-substitute-for-legislation-pti"
+    },
+    {
+      "source": "Dawn",
+      "summary": "Pakistan ne Sultan Azlan Shah Cup mein United States ko 5-1 se hara kar tournament mein musalsal doosri jeet hasil kar li aur points table par top position mazboot kar li. Rana Waheed Ashraf ne 18th minute mein pehla goal kiya, Sufyan Khan ne 21st mein doosra, Mohammad Imad ne 32nd mein teesra, Abu Bakr Mahmood ne 46th mein chautha aur Hannan Shahid ne 58th minute mein paanchwa goal kiya. US ka aik goal Chirasika Sekai ne 31st minute mein kiya. Isi din Australia ne South Korea ko 7-1 se haraya.",
+      "title": "Pakistan ne USA ko hockey mein 5-1 se hara diya — Azlan Shah Cup mein musalsal doosri jeet",
+      "url": "https://www.dawn.com/news/2046190"
+    },
+    {
+      "source": "Dawn",
+      "summary": "Portugal ke Minister of State aur Foreign Affairs Paulo Rangel 22 se 23 November tak Pakistan ke official doray par Islamabad aa rahe hain, Deputy PM Ishaq Dar ki dawat par. Dora dono mulkon ke diplomatic taalluqat ki 77th anniversary ke moqay par ho raha hai — taalluqat 7 November 1949 ko qaim hue the. Dono wazir-e-kharja one-on-one aur delegation-level talks karenge, joint press stakeout bhi hoga, aur Pakistan-Portugal Business Forum mein dono mulkon ki companies agri-food, renewable energy, pharma, IT aur textiles mein partnerships par baat karengi.",
+      "title": "Portugal ke Foreign Minister aaj Islamabad aa rahe hain — 77 saal purane taalluqat, Business Forum bhi hoga",
+      "url": "https://www.dawn.com/news/print/2046203"
     }
   ]
 }
