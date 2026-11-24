@@ -1,79 +1,73 @@
 {
-  "updated_at": "2026-11-23T07:01:00+05:00",
+  "updated_at": "2026-11-24T06:59:36+05:00",
   "tech": [
     {
-      "source": "The Hacker News",
-      "summary": "Dragos ki research ne pakra ke teen AI inference providers ke andar se attackers maheenon tak customer prompts chura rahe the — aur kuch prompts par 'Zero Data Retention' ka flag bhi laga hua tha. OpenRouter ne 22 November ko 3 providers off-board kar diye aur 125 endpoints se ZDR status hata diya. Researchers ne July se November ke darmiyan taqreeban 20 lakh prompts mein canary tokens daal kar ye jaal bichhaya tha; aik breach mein sau se zyada AWS keys chori hui aur das hazaron ghair-qanooni API calls hui.",
-      "title": "OpenRouter ne 3 providers ko nikaal diya — aap ke prompts chori ho rahe the, 'Zero Data Retention' ke bawajood",
-      "url": "https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html"
+      "source": "Reuters",
+      "summary": "Nvidia ne Monday ko Jensen Huang ko CEO ke tor par wapas bahaal kar diya — sirf 11 din baad jab unho ne 12 November ko isteefa diya tha. Board ne kaha ke un ki wapsi se national security ko koi khatra nahi, aur Trump ne bhi faisle ko sahi qarar diya. Khabar par Nvidia ke shares 31% se zyada chadh gaye, Nasdaq 6% upar gaya aur AI trade mein taqreeban $1 trillion ki value wapas aa gayi.",
+      "title": "Jensen Huang wapas Nvidia ke CEO — 11 din baad board ne faisla palat diya, shares 31% upar",
+      "url": "https://www.reuters.com/technology/nvidia-reinstates-jensen-huang-ceo-2026-11-23/"
     },
     {
-      "source": "Moneycontrol",
-      "summary": "Anthropic ka stock IPO ke doosre din $87.26 tak gir gaya — $83 ki offer price se sirf 5.1% upar, jab ke pehle din $111.50 par khula tha aur market value $2 trillion se upar gayi thi. Greenshoe option ke zariye banks ne mazeed shares beche, jis se kul raqam $119.5 billion ho gayi. Nasdaq 100 mein 1.5% aur S&P 500 mein 0.5% ki girawat ke saath poori AI trade dabao mein hai.",
-      "title": "Anthropic doosre din bhi phisla — record IPO ki chamak 2 din mein khatam",
-      "url": "https://www.moneycontrol.com/news/business/markets/anthropic-share-slump-nearly-erases-ipo-pop-as-ai-trade-unravels-14085850.html/amp"
+      "source": "MarkTechPost",
+      "summary": "Anthropic ne Claude Ship launch kiya: teen AI agents jo GitHub pull requests ko review se approval tak le jate hain. Code Review bugs dhoondta hai, PR Steward failing checks aur merge conflicts fix kar ke commits push karta hai, aur Claude Approvals team ki policy ke mutabiq routine changes approve kar deta hai. Sirf Claude Team aur Enterprise plans par, token billing ke saath.",
+      "title": "Anthropic ne Claude Ship launch kar diya — AI ab aap ki pull requests review, fix aur approve karegi",
+      "url": "https://www.marktechpost.com/2026/11/23/anthropic-claude-ship-pull-request-agents/"
     },
     {
-      "source": "BenchLeader",
-      "summary": "OpenAI ka GPT-6.2 Astra (17 Nov) BenchLeader Index par 68.3 ke saath #3 par hai, jab ke Google ka Gemini 4 Neon (18 Nov) 68.0 ke saath #4 par. Dono hi top 10 mein hain, lekin Claude Fable 5.2 abhi bhi 70.2 ke saath #1 par qaim hai. Is hafte 9 naye models release hue, jin mein Thinking Machines ka open-source Inkling 2 Mini bhi shamil hai.",
-      "title": "GPT-6.2 Astra vs Gemini 4 Neon — naye models ki race mein OpenAI aage, Google peeche",
-      "url": "https://www.benchleader.com/releases"
+      "source": "MarkTechPost",
+      "summary": "China ki Z.ai ne GLM-5.4 launch kiya, pehla flagship jo Loop Transformer par bana hai: 28 layers har token par do dafa chalte hain, jis se 750B-parameter model 2T-3T parameter models jesi intelligence ka dawa karta hai — lekin flagship ke benchmark scores abhi publish nahi hue. Model coding ke saath video, games aur CAD tak 'Generalized Coding' karta hai, aur 1M-token context support karta hai.",
+      "title": "Z.ai ka GLM-5.4 — 28 layers ko do dafa chala kar 750B model 2T-3T jesa smart, bina benchmark ke",
+      "url": "https://www.marktechpost.com/2026/11/23/zai-glm-5-4-loop-transformer/"
     },
     {
-      "source": "Trefis",
-      "summary": "Dell kal 24 November ko results dega — $49 billion revenue aur $19 billion AI server revenue ki guidance ke saath. Pichle quarter mein $60.9 billion ke AI orders mile aur backlog $95 billion tak pohanch gaya, jo May 2024 mein sirf $3.8 billion tha. Masla ye hai ke DRAM aur NAND mehngay ho gaye hain — Micron ke shares aik saal mein 206% upar — aur Dell ka stock apni peak se taqreeban 47% neeche hai. Sawal sirf sales ka nahi, margin ka hai.",
-      "title": "Dell ke paas $95 billion ke orders, lekin memory mehngi — kal earnings mein asal imtihan",
-      "url": "https://www.trefis.com/stock/dell/articles/625116/dell-stock-before-nov-24-can-a-95-billion-backlog-still-make-money/2026-11-20"
+      "source": "Electrek",
+      "summary": "Tesla ne Full Self-Driving v15 roll out karna shuru kar diya: naya photorealistic 'Reality View' jo gaari ke aas paas ki live 3D jhalak dikhata hai, aur company ka dawa hai ke critical intervention rate 25x behtar hua hai. Update sign detection, potholes, school zones aur speed cameras par focus karta hai. Wide release December mein Holiday Update ke saath expected hai.",
+      "title": "Tesla FSD v15 aa gaya — GTA-style Reality View aur safety-critical cases mein 25x behtari ka dawa",
+      "url": "https://electrek.co/2026/11/21/tesla-fsd-v15-rollout-25x-safety-reality-view/"
     },
     {
-      "source": "Scientific American",
-      "summary": "Anthropic ke mathematician Levent Alpöge ne Claude ke saath mil kar maths ki sab se mashhoor unsolved problem — Riemann Hypothesis (1859 se khula sawal) — ka proof Lean mein likha: 175,187 files, taqreeban 17 million lines. Lean aur Mathlib communities ne joint statement mein certify kiya ke 'statement aur proof dono durust hain', aur MIT ke Andrew Sutherland ne aazaad tor par compile kar ke confirm kiya. Clay Mathematics Institute ka $1 million prize abhi bhi open hai — classical peer review abhi baqi hai.",
-      "title": "Riemann Hypothesis hal? Claude ke saath likha gaya proof aazaad mathematicians ne verify kar diya",
-      "url": "https://www.scientificamerican.com/article/the-ai-riemann-hypothesis-proof-is-almost-certainly-true-independent-mathematicians-attest/"
-    },
-    {
-      "source": "AI Daily Briefing (KIMKJ)",
-      "summary": "OpenAI ke Chief Scientist Jakub Pachocki ne 22 November ko tajweez di ke AI labs progress aur safety napne ke liye aik mushtaraka number — log-perplexity — istemal karen. Unhon ne OpenAI ki internal measurements bhi pehli dafa public ki: GPT-3.5 par ~0.99, GPT-4 par ~0.91, aur 0.8 se neeche aate hi cybersecurity aur maths mein bari capabilities ubhar aayen. Agla leap 0.68–0.70 par expected hai, shayad 2027 mein — aur unhon ne kaha ke jab tak behavioural monitoring mature na ho, is se neeche jana khatarnak ho sakta hai.",
-      "title": "OpenAI ke chief scientist ne AI safety ka naya paimana tajweez kar diya — 'perplexity'",
-      "url": "https://kimkj.com/en/ai-board-en/?mod=document&uid=22839"
+      "source": "TechCrunch",
+      "summary": "Enterprise customer-service AI company Sierra ne Series F mein $1.75 billion raise kiye, jis se us ki valuation $30 billion ho gayi — May 2026 ke $15 billion se double. Round Greenoaks aur Lightspeed ne lead kiya; company ke mutabiq us ki run-rate revenue 5 mahine mein double ho kar $400 million ho gayi hai aur woh Fortune 50 ki taqreeban aadhi companies ko serve karti hai.",
+      "title": "Sierra ne $1.75B raise kiye — valuation 6 mahine mein double ho kar $30B",
+      "url": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/"
     }
   ],
   "pakistan": [
     {
-      "source": "Dawn",
-      "summary": "Wazir-e-Azam Shehbaz Sharif 30 November se apna pehla official 3-rozah dora-e-Russia karenge — energy, defence, trade aur investment par baat hogi, aur Pakistan Steel Mills ki bahali bhi agenda mein hai. Us ke baad woh Tehran mein 3–4 December ko 18th ECO Summit mein shirkat karenge, jahan 10 mulkon ke leaders trade aur connectivity par ghaur karenge. Pakistan 2026–27 ke liye ECO ki chairmanship bhi sambhalne ja raha hai.",
-      "title": "PM Shehbaz 30 Nov ko Russia jayenge, phir Iran mein ECO summit — Steel Mills ki bahali bhi agenda par",
-      "url": "https://www.dawn.com/news/2046394"
+      "source": "Xinhua",
+      "summary": "China ne Shenzhou-24 crew ka elaan kar diya: Pakistani astronaut Muhammad Zeeshan Ali kal subah 8:18 baje Beijing time par Tiangong space station ke liye rawana honge — Tiangong par jaane wale pehle foreign astronaut. Woh taqreeban aik hafta station par guzarenge, Pakistani universities ki 4 biotechnology experiments chalayenge, aur Shenzhou-23 se wapas aayenge.",
+      "title": "Pakistan ka pehla astronaut khala mein — Muhammad Zeeshan Ali Shenzhou-24 par Tiangong station jayenge",
+      "url": "https://english.news.cn/20261124/c857a5e3dc2c4a139a843a5801b8f70b/c.html"
+    },
+    {
+      "source": "Business Recorder",
+      "summary": "PPP aur MQM ki Karachi mein hone wali mulaqat baghair kisi breakthrough ke khatam ho gayi. PPP ne MQM se 29 November ki rally ki tareekh badalne ko kaha, lekin Farooq Sattar ne kaha ke request bohat der se aayi. Naye provinces ya administrative units par bhi dono parties mein ikhtilaf barqarar hai; faisla ab MQM ki central leadership karegi.",
+      "title": "PPP-MQM mulaqat be-natija — 29 November rally aur naye provinces par koi agreement nahi",
+      "url": "https://www.brecorder.com/news/40450412/29th-rally-ppp-mqm-meeting-remains-inconclusive"
+    },
+    {
+      "source": "The Express Tribune",
+      "summary": "Pakistan Petroleum Dealers Association ne hukumat ko 15 din ka ultimatum diya hai: petrol ki qeemat har 30 din mein revise ki jaye, dealers ka margin kam se kam 8% kiya jaye, aur deregulation policy stakeholders se mashware se banayi jaye. Mutalbaat na mane gaye to mulk bhar mein petrol pumps band kar ke strike ki dhamki di gayi hai.",
+      "title": "Petrol dealers ne 15 din ka ultimatum de diya — mutalbaat na mane to mulk bhar mein pumps band",
+      "url": "https://tribune.com.pk/story/2641957/petroleum-dealers-threaten-nationwide-strike-1"
     },
     {
       "source": "Dawn",
-      "summary": "FBR Task Force ne maujooda audit framework ko 'weak' qarar diya — kehta hai ke kamzor audits mulki aur ghair-mulki investment aur capital markets tak rasai ko rokte hain. Federal cabinet ne SECP (Amendment) Bill 2026 manzoor kar liya; Audit Oversight Board ki azadi mazboot hogi, auditors ki risk-based inspections hongi, aur falsification par criminal complaints bhi darj ho sakengi. IOSCO ne Pakistan ko independent audit oversight mein non-compliant qarar diya tha aur EU ne equivalence status wapas le liya tha.",
-      "title": "Hukumat audit system ko overhaul karne ja rahi hai — SECP Amendment Bill 2026 cabinet se manzoor",
-      "url": "https://www.dawn.com/news/2046399"
+      "summary": "Hukumat ne Monday ko petrol ki qeemat mein Rs3 per litre kami kar di, jab ke diesel Rs357 per litre par barqarar raha. Nayi qeemat aaj, 24 November se Rs319 per litre hogi. Petrol par Rs114 aur diesel par Rs100 per litre taxes aur duties abhi bhi lag rahe hain.",
+      "title": "Petrol Rs3 sasta — Rs319 per litre, diesel Rs357 par barqarar",
+      "url": "https://www.dawn.com/news/2046566"
     },
     {
-      "source": "PK Revenue",
-      "summary": "Pakistan Stock Exchange ka benchmark KSE-100 20 November ko khatam hone wale haftay mein 0.28% gir kar 177,383 points par band hua — investors ne recent gains ke baad profit booking ki. October mein current account $39 million surplus mein raha (pichle saal $307m deficit), FDI July–October mein 22% barh kar $936m ho gaya, aur reserves $26.8 billion par hain. Petrol Rs9 sasta ho kar Rs323 aur diesel Rs5 kam ho kar Rs355 per litre ho gaya.",
-      "title": "KSE-100 haftay mein 0.28% neeche, 177,383 par band — current account surplus, petrol Rs9 sasta",
-      "url": "https://pkrevenue.com/kse-100-index-weekly-performance-november-20-2026/"
+      "source": "OilPrice",
+      "summary": "Pakistan aur Iran bijli aur energy par aik Joint Working Group banane ki tayari kar rahe hain. Pehli meeting ka ahem agenda Gwadar electricity transmission line ke doosre phase ki financing hoga, jis se Iran se Pakistan ko bijli ki farahami barhegi. Iran ne apni delegation bhi nominate kar di hai aur pehli meeting virtual karne par razamandi zahir ki hai.",
+      "title": "Pakistan-Iran energy working group banne ja raha hai — Gwadar transmission line ki financing agenda par",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Pakistan-and-Iran-Move-to-Boost-Energy-Cooperation.html"
     },
     {
-      "source": "Wisden",
-      "summary": "PCB ne 2026–27 ke central contracts ka elaan kar diya: 38 khiladi, jin mein 19 Development category mein naujawan hain. Mohammad Rizwan, Shan Masood aur Saim Ayub — teenon bare naam — list se bahar hain; Rizwan ko England tour ke darmiyan wapas bheja gaya tha, Masood July mein Test captaincy kho chuke hain. Naya format-based system hai: AB (Test+ODI) mein sirf Babar Azam aur Salman Agha, aur ICC event jeetne par final ki match fee ka 500% bonus.",
-      "title": "PCB central contracts mein bara pher-badal — Rizwan, Shan Masood aur Saim Ayub bahar, 19 naujawan andar",
-      "url": "https://www.wisden.com/cricket-news/pakistan-mens-central-contracts-2026-27-talking-points"
-    },
-    {
-      "source": "The Week (AP)",
-      "summary": "Pakistan ne Rawalpindi mein doosra Test 8 wickets se jeet kar series 1–0 se apne naam kar li — 2 saal mein pehli Test series jeet. Sri Lanka pehli innings mein sirf 98 par out hua, phir Pakistan ne 90 runs ka target 13 overs mein chase kar liya. Aamer Jamal ne 22 balls par 34 not out banaye aur Mohammad Abbas ne dono innings mein 6 wickets liye. Ye World Test Championship cycle mein Pakistan ki 11 matches mein sirf teesri jeet hai.",
-      "title": "Pakistan ne Sri Lanka ko hara kar 2 saal baad pehli Test series jeeti — Babar ki nayi team ka kamal",
-      "url": "https://www.theweek.in/wire-updates/sports/2026/11/20/pakistan-romps-to-eight-wicket-win-over-sri-lanka-for-its-first-test-cricket-series-win-in-2-years0.html"
-    },
-    {
-      "source": "Dawn",
-      "summary": "Pakistan Minerals Investment Forum 2026 Islamabad mein khatam — 60 se zyada mulkon se 10,000 se zyada participants aaye aur 13 agreements aur MoUs sign hue. Elanaat mein Balochistan ke Chagai district mein copper aur gold prospects aur National Resources Limited ki $100m investment commitment shamil hain. PM Shehbaz ne investors se kaha ke local processing aur refining facilities lagayen taake rozgar aur technology transfer ho.",
-      "title": "Minerals Forum mein 13 deals — Chagai mein copper-gold, $100m ki investment, 10,000 mehman",
-      "url": "https://www.dawn.com/news/2046481"
+      "source": "Business Recorder",
+      "summary": "Islamabad High Court ne wifaqi hukumat ko hidayat di hai ke bachon ko online harassment aur blackmail se bachane ke liye uthaye gaye iqdamat par tafseeli report jama karwaye. PTA, PEMRA aur NCCIA ko bhi comprehensive report dene ka hukam diya gaya hai. Adalat ne hukumat ko jawab ke liye aik mahine ki mohlat de di; hearing 23 December tak multavi.",
+      "title": "IHC ne hukumat se bachon ki online harassment par report mang li — PTA, PEMRA aur NCCIA bhi jawabdeh",
+      "url": "https://www.brecorder.com/news/40450390"
     }
   ]
 }
