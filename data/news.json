@@ -1,73 +1,73 @@
 {
-  "updated_at": "2026-11-25T07:04:46+05:00",
+  "updated_at": "2026-11-26T07:01:43+05:00",
   "tech": [
     {
       "source": "Reuters",
-      "summary": "Brooklyn ki federal jury ne Huawei ko 12 mein se 10 criminal charges mein guilty qarar diya — banks ko Iran business ke baare mein gumrah karna aur US companies ke trade secrets chori karna, jin mein Cisco ka source code aur T-Mobile ke testing robot ka hissa bhi shamil. Racketeering ka ilzaam sabit na ho saka. Case 2018 se chal raha tha; Huawei ne appeal ka irada zahir kiya hai.",
-      "title": "Huawei ko US court ne 10 ilzamaat mein mujrim qarar de diya — Iran business aur trade secrets chori ka case, 8 saal baad faisla",
-      "url": "https://www.reuters.com/legal/litigation/chinas-huawei-convicted-us-criminal-trial-stemming-iran-business-2026-11-24/"
+      "summary": "US Federal Communications Commission ne SpaceX ki 'Starmind' constellation ko manzoori de di — 10 lakh tak solar-powered satellites jo orbit mein AI workloads process karenge aur data wapas zameen par bhejenge. Pehla satellite 2033 tak launch karna hoga aur poori constellation 2040 tak mukammal karni hogi. Scientists ne is par shak bhi zahir kiya hai.",
+      "title": "FCC ne SpaceX ko 10 lakh orbital data center satellites ki ijazat de di — AI ab khala mein jayega",
+      "url": "https://www.reuters.com/business/media-telecom/us-authorizes-spacex-deploy-1-million-satellites-data-centers-space-2026-11-25/"
+    },
+    {
+      "source": "Wall Street Journal",
+      "summary": "CrowdStrike ne cloud-security firm Zscaler ko $43.9 billion ke all-stock deal mein khareedne ka elaan kar diya. Zscaler ke shareholders ko har share par 1.135 CrowdStrike shares milenge — 34% premium. Deal CrowdStrike ke fiscal 2028 ke second half mein close hone ki umeed hai, aur AI threats ke khilaf aik bara security platform banega.",
+      "title": "CrowdStrike Zscaler ko $43.9 billion mein khareedega — cybersecurity ki tareekh ki sab se bari deal",
+      "url": "https://www.wsj.com/business/deals/crowdstrike-to-buy-zscaler-in-43-9-billion-stock-swap-4c926031"
+    },
+    {
+      "source": "OpenAI",
+      "summary": "OpenAI aur Cisco ne Shirudo launch kiya, aik open-source runtime jo eBPF shields se Linux systems ko unpatched vulnerabilities se bachata hai — bina restart ke. Codex se banaya gaya aik shield ne running Elasticsearch service par Java4Shell exploit ko rok diya. Project BSD 2-Clause license ke saath GitHub par open hai.",
+      "title": "OpenAI aur Cisco ne Shirudo launch kiya — AI se Linux ko patch se pehle bachane wala open-source tool",
+      "url": "https://openai.com/index/introducing-shirudo/"
+    },
+    {
+      "source": "Anthropic",
+      "summary": "Anthropic ne bataya ke Claude ne khud Messages API — jis se Claude Code aur Cowork bhi chalte hain — ko Python se Rust mein migrate kar diya. Traffic 2024 se 1,800x barh gaya tha. Naya Rust version har request par 70% kam CPU istemal karta hai aur pehla token 20% tez deta hai. Verification ke liye live production traffic ko dono versions par shadow kiya gaya.",
+      "title": "Claude ne khud apna API Rust mein rewrite kar diya — 70% kam CPU, 20% tez jawab",
+      "url": "https://www.anthropic.com/research/migrating-api-to-rust"
+    },
+    {
+      "source": "Reuters",
+      "summary": "US Treasury ki Financial Crimes Enforcement Network (FinCEN) ne cyber incident ke baad kuch systems ko proactively offline kar diya — aik limited subset mein unauthorized access hui. Treasury FBI, CISA aur forensic examiners ke saath scope check kar raha hai. Bank Secrecy Act ya beneficial ownership databases ke breach ka koi saboot abhi tak nahi mila.",
+      "title": "US Treasury ke FinCEN par cyber attack — kuch systems offline, FBI investigation mein",
+      "url": "https://www.reuters.com/world/us-fincen-takes-some-systems-offline-after-cyber-incident-official-says-2026-11-25/"
     },
     {
       "source": "TechCrunch",
-      "summary": "Pichle 90 din mein Tidal par upload hone wale 43% tracks fully AI-generated nikle. 9 December se 'wholly AI-generated' gaane delete hone shuru honge, saal ke end tak 29 million tracks khatam, aur rozana 80,000–85,000 naye AI tracks reject honge. AI ki madad se bane gaane chalenge, sirf poori tarah AI se bane nahi.",
-      "title": "Tidal 9 December se AI-generated gaane delete karega — saal ke end tak 29 million tracks khatam",
-      "url": "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/"
-    },
-    {
-      "source": "PetaPixel",
-      "summary": "NYT ne apne freelance photographers ko kaha ke Photoshop 2027 (28.0.0) assignment par istemal na karein — is ke AI tools photo mein aisi metadata likh sakte hain jo tasveer ko 'AI-generated' qarar de, baghair photographer ko pata chale. Times ki ethics policy ke mutabiq photo mein kuch add ya remove nahi ho sakta, is liye ye tag readers ka bharosa tor sakta hai.",
-      "title": "New York Times ne photographers ko Photoshop 2027 se mana kar diya — chhupa AI metadata khatra",
-      "url": "https://petapixel.com/2026/11/24/new-york-times-prohibits-photographers-from-using-photoshop-2027/"
-    },
-    {
-      "source": "AlphaSignal",
-      "summary": "OpenAI ke mutabiq GPT-6.2 ne sirf reasoning aur code se protein designs banaye — koi specialized biology model istemal kiye baghair. Lab partner Onava ke saath test mein 322 minibinders mein se 35 (10.9%) ne apne targets se binding dikhai, jin mein cancer immunotherapy ka target PD-L1 bhi shamil hai. Ye preprint hai, peer review abhi baqi hai; dawa sirf binding ki hai, dawaai ki nahi.",
-      "title": "OpenAI ka GPT-6 ab proteins bhi design kar raha hai — lab mein 322 mein se 35 designs ne target ko pakda",
-      "url": "https://alphasignal.ai/news/openai-s-gpt-6-2-designs-real-proteins-that-bind-drug-targets-in-the-lab"
-    },
-    {
-      "source": "Business Standard",
-      "summary": "Gartner ke forecast ke mutabiq 2027 mein AI infrastructure par kharch 53% barh kar $2.4 trillion ho jayega — kul $4.05 trillion AI kharch ka 59%. AI-optimized servers par kharch 81% barh kar $957 billion hoga; memory ki mehngai ('memflation') bhi aik wajah hai.",
-      "title": "Gartner: 2027 mein AI infrastructure par kharch $2.4 trillion — kul AI kharch ka 59%",
-      "url": "https://www.business-standard.com/technology/artificial-intelligence/ai-infrastructure-spending-set-to-jump-53-to-2-4-trn-in-2027-gartner-126112400377_1.html"
-    },
-    {
-      "source": "PYMNTS",
-      "summary": "Anthropic ka Enterprise Frontier Safeguards (EFS) ab public beta mein hai — companies apne prompts aur responses apne khud ke cloud par, apni encryption keys ke saath rakh sakti hain, phir bhi Anthropic ki automated safety monitoring chalti rahegi. 100+ customers ke saath private beta ke baad launch; Wells Fargo aur Stripe pehle se istemal kar rahe hain.",
-      "title": "Anthropic ne zero data retention wala safety system public beta mein khol diya",
-      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-expands-availability-of-ai-safety-monitoring-with-zero-data-retention/"
+      "summary": "New York ki Governor Kathy Hochul ne AI chatbot wale khilonon ki manufacture, distribution aur sale par 5 saal ki pabandi ka bill sign kar diya. Talking dolls, stuffed animals aur robots jo internet se bachon se baat karte hain, un par pabandi hogi — khilafwarzi par rozana $15,000 tak fine. Qanoon 90 din baad effective hoga.",
+      "title": "New York ne AI chatbot wale khilone par 5 saal ki pabandi laga di — bolne wala teddy ab banned",
+      "url": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/"
     }
   ],
   "pakistan": [
     {
       "source": "Dawn",
-      "summary": "40 saal ke Zeeshan Ali aaj subah 5:18 bajay Pakistan time par China ke Shenzhou-24 par Jiuquan se launch hue aur orbit mein dakhil ho gaye — Pakistan ke pehle astronaut. Wo Tiangong space station par taqreeban aik hafta guzarenge aur 90 experiments mein hissa lenge; pehle foreign national jo Tiangong par jayenge. Planning Minister Ahsan Iqbal ne launch dekha.",
-      "title": "Pakistan ka pehla astronaut khala mein — Zeeshan Ali Shenzhou-24 par orbit mein, Pakistani parcham upar",
-      "url": "https://www.dawn.com/news/2046753/pakistani-flag-rises-into-orbit-as-zeeshan-ali-makes-history-aboard-chinas-shenzhou-24-spacecraft"
+      "summary": "OGRA ke notification ke mutabiq aaj se petrol Rs4 kam ho kar Rs314 aur high-speed diesel Rs5 kam ho kar Rs348 per litre ho gaya. Diesel ki qeemat 4 mahine baad Rs350 se neeche aayi. Dono fuels ab 18 July ki qeematon se bhi neeche hain — lekin petrol par abhi bhi Rs114 aur diesel par Rs100 per litre taxes hain.",
+      "title": "Petrol Rs4, diesel Rs5 sasta — petrol Rs314, diesel 4 mahine baad Rs350 se neeche",
+      "url": "https://www.dawn.com/news/2047017/diesel-price-dips-below-rs350-after-4-months-petrol-rate-down-by-rs4"
     },
     {
       "source": "Dawn",
-      "summary": "Federal cabinet ne sugar sector ki deregulation ki national policy manzoor kar li — export subsidies khatam, provinces ke darmiyan sugar ki free movement, aur ganne ki qeemat market par chor di. Ye IMF ka structural benchmark tha jo June 2026 se pending tha; IMF board meeting ab 11 December ko expected hai. PM Shehbaz ne apne khandan ke sugar business ki wajah se faisle se khud ko alag rakha.",
-      "title": "Cabinet ne sugar sector deregulation manzoor kar li — IMF ka benchmark poora, export subsidy khatam",
-      "url": "https://www.dawn.com/news/2046808/cabinet-approves-deregulation-of-sugar-sector-to-meet-imf-benchmark"
+      "summary": "Karachi ke Baloch Colony ke qareeb aik under-construction 6-manzila imarat gir gayi — 3 afraad halak aur 14 zakhmi hue. SBCA ne sirf ground-plus-one ki ijazat di thi, lekin malik ne stay order le kar 6 manzilein bana li. 3 mushtaba afraad giraftar, aur SBCA ne ilaqe ki 12 mazeed under-construction imaratein seal kar di.",
+      "title": "Karachi mein under-construction imarat gir gayi — 3 halak, 14 zakhmi; sirf 2 manzilon ki ijazat thi, 6 bana di gayin",
+      "url": "https://www.dawn.com/news/2046989/under-construction-building-collapses-near-karachis-baloch-colony"
     },
     {
       "source": "Dawn",
-      "summary": "Ogra notification ke mutabiq petrol Re1 kam ho kar Rs318 aur diesel Rs4 kam ho kar Rs353 per litre ho gaya, aaj se effective. Petrol par Rs114 aur diesel par Rs100 per litre taxes aur duties ab bhi lag rahe hain. 17 July se fuel prices taqreeban rozana revise ho rahi hain, Middle East situation ki wajah se.",
-      "title": "Diesel Rs4 sasta, petrol Re1 kam — petrol Rs318, diesel Rs353 per litre",
-      "url": "https://www.dawn.com/news/2046789/govt-reduces-diesel-price-by-rs4-per-litre-petrol-by-re1-per-litre"
+      "summary": "Wazeer-e-Azam Shehbaz Sharif ne National Cyber Crime Investigation Agency (NCCIA) ki restructuring manzoor kar li — AI aur IT experts ki merit par bharti hogi aur pending cybercrime cases khatam karne ka hukm diya. Aik proposal NCCIA ko national-level Pakistan Cyber Police mein badalne ka bhi hai. 4 wazeeron par mushtamil committee haftay ke end tak recommendations degi.",
+      "title": "PM Shehbaz ne NCCIA ki restructuring manzoor kar li — Pakistan Cyber Police banne ka proposal",
+      "url": "https://www.dawn.com/news/print/2046984"
     },
     {
-      "source": "Dawn",
-      "summary": "Rohail Nazir ki unbeaten 64 runs ki innings aur bowlers ki tabahi se Pakistan Shaheens ne Asia Cup Rising Stars ke group match mein Nepal ko 96 runs se hara diya. Shaheens 66-6 par mushkil mein the, phir 168 banaye aur Nepal ko sirf 72 par out kar diya. Semi-final 27 November ko Bangladesh A se hoga.",
-      "title": "Rohail Nazir ki fifty se Pakistan Shaheens semi-final mein — Nepal ko 96 runs se haraya",
-      "url": "https://www.dawn.com/news/2046798/rohail-nazirs-fifty-books-asia-cup-rising-stars-semi-finals-spot-for-pakistan-shaheens"
+      "source": "UrduPoint",
+      "summary": "Finance adviser Khurram Schehzad ke mutabiq FY2026-27 ke pehle 4 mahino mein net FDI $936 million raha — pichle saal se 22% zyada. IT exports FY2026 mein record $4.6 billion par pahunchein, freelancers ki kamai 47% barh kar $760 million hui. Google ne Pakistan office khola, Alibaba regulated fintech mein aaya aur VEON ne apni investment $2 billion kar di.",
+      "title": "Pakistan mein FDI $936 million — pehle 4 mahino mein 22% izafa, IT exports record $4.6 billion",
+      "url": "https://www.urdupoint.com/en/business/pakistan-shifts-from-macroeconomic-stability-2298012.html"
     },
     {
-      "source": "Dawn",
-      "summary": "Hukumat ne MIGA (World Bank Group) ki guarantee ke saath $500 million ki trade finance facility ke liye Commerzbank, JP Morgan aur Standard Chartered ko select kar liya — 9 international banks ki bids mein se. Aik saal ki facility essential imports ki financing mein madad degi; Commerzbank aur JP Morgan pehli dafa Pakistan ko commercial lending de rahe hain.",
-      "title": "Pakistan ko $500m trade finance facility — Commerzbank, JP Morgan aur Standard Chartered ka consortium",
-      "url": "https://www.dawn.com/news/2046795/govt-selects-consortium-of-3-foreign-banks-for-500m-finance-facility-backed-by-miga"
+      "source": "The Nation",
+      "summary": "Punjab mein smog mazeed shadeed ho gaya — Gujranwala ka AQI 810 (hazardous) record hua, Dera Ghazi Khan 416 aur Multan 329 par. Lahore ka average AQI 318 raha, Burki Road par 540. Meteorological Department ke mutabiq agle kuch din barish ka koi imkan nahi, aur doctors ne mask pehenne aur ghair-zaroori safar se gurez ka mashwara diya hai.",
+      "title": "Gujranwala mein AQI 810 — Punjab mein smog khatarnak had tak, Lahore duniya ke sab se aalooda shehron mein",
+      "url": "https://www.nation.com.pk/25-Nov-2026/gujranwala-records-aqi-810-smog-worsens-across-punjab"
     }
   ]
 }
