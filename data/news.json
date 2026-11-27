@@ -1,73 +1,79 @@
 {
-  "updated_at": "2026-11-26T07:01:43+05:00",
+  "updated_at": "2026-11-27T07:00:21+05:00",
   "tech": [
     {
       "source": "Reuters",
-      "summary": "US Federal Communications Commission ne SpaceX ki 'Starmind' constellation ko manzoori de di — 10 lakh tak solar-powered satellites jo orbit mein AI workloads process karenge aur data wapas zameen par bhejenge. Pehla satellite 2033 tak launch karna hoga aur poori constellation 2040 tak mukammal karni hogi. Scientists ne is par shak bhi zahir kiya hai.",
-      "title": "FCC ne SpaceX ko 10 lakh orbital data center satellites ki ijazat de di — AI ab khala mein jayega",
-      "url": "https://www.reuters.com/business/media-telecom/us-authorizes-spacex-deploy-1-million-satellites-data-centers-space-2026-11-25/"
+      "summary": "Financial Times ki report ke mutabiq Nvidia ne Dell aur Supermicro jese manufacturing partners ko Malaysia, Singapore, Thailand aur Indonesia ko chips wale servers bhejne se rok diya. US ne 16 November ko naye export controls lagaye thay — ab in mulkon ko advanced AI chips ke liye licence chahiye, taake chips China na pahunchein. Fitch kehta hai Asia-Pacific mein data-center investment slow aur selective ho jayegi, aur Reuters ke mutabiq China ke Z.AI aur Moonshot AI ke flagship models delay ho sakte hain.",
+      "title": "Nvidia ne 4 Asian mulkon ko AI server shipments rok di — US chip curbs se Asia ka data-center boom slow hoga",
+      "url": "https://www.reuters.com/world/asia-pacific/us-chip-curbs-will-slow-asia-data-center-investment-fitch-says-2026-11-26/"
     },
     {
-      "source": "Wall Street Journal",
-      "summary": "CrowdStrike ne cloud-security firm Zscaler ko $43.9 billion ke all-stock deal mein khareedne ka elaan kar diya. Zscaler ke shareholders ko har share par 1.135 CrowdStrike shares milenge — 34% premium. Deal CrowdStrike ke fiscal 2028 ke second half mein close hone ki umeed hai, aur AI threats ke khilaf aik bara security platform banega.",
-      "title": "CrowdStrike Zscaler ko $43.9 billion mein khareedega — cybersecurity ki tareekh ki sab se bari deal",
-      "url": "https://www.wsj.com/business/deals/crowdstrike-to-buy-zscaler-in-43-9-billion-stock-swap-4c926031"
+      "source": "Al Jazeera",
+      "summary": "Axios ne report kiya tha ke Anthropic ke andar ye soch aam hai ke kuch faislay superintelligent AI ko de dene chahiye. CEO Dario Amodei ne X par lambi post mein kaha: 'No, I do not believe that we should surrender human free will to AI systems' — governance AI ko dena 'a terrible idea' hai. Un ka kehna hai ke AI se kaam karwana aur AI ko hukoomat dena, do alag cheezein hain. Meta ke AI chief Alexandr Wang ne bhi society ki 'handover' ko reject kiya hai.",
+      "title": "Anthropic ke CEO Amodei: 'AI ko free will dena absurd hai' — Axios report ko kharij kar diya",
+      "url": "https://www.aljazeera.com/amp/economy/2026/11/26/anthropic-ceo-amodei-denies-wanting-humanity-to-surrender-free-will-to-ai"
     },
     {
-      "source": "OpenAI",
-      "summary": "OpenAI aur Cisco ne Shirudo launch kiya, aik open-source runtime jo eBPF shields se Linux systems ko unpatched vulnerabilities se bachata hai — bina restart ke. Codex se banaya gaya aik shield ne running Elasticsearch service par Java4Shell exploit ko rok diya. Project BSD 2-Clause license ke saath GitHub par open hai.",
-      "title": "OpenAI aur Cisco ne Shirudo launch kiya — AI se Linux ko patch se pehle bachane wala open-source tool",
-      "url": "https://openai.com/index/introducing-shirudo/"
+      "source": "DeepL",
+      "summary": "DeepL ne Tokyo mein apne pehle Unmute Summit par Aure v2 launch kiya — aik Voice AI model jo seedha speech se speech mein tarjuma karta hai, beech mein text ka step khatam kar ke. Company ke mutabiq translation delay 50% kam ho gaya hai, aur English-Japanese mein Google Gemini 3.5 Live Translate se 32% kam errors hain. Launch par 6 languages hain: English, German, French, Spanish, Japanese aur Korean. DeepL Voice ki usage aik saal mein 8x barh chuki hai.",
+      "title": "DeepL ne Aure v2 launch kar diya — bolte hue tarjuma ab 50% tez",
+      "url": "https://www.deepl.com/en/press-release/aure-v2"
     },
     {
-      "source": "Anthropic",
-      "summary": "Anthropic ne bataya ke Claude ne khud Messages API — jis se Claude Code aur Cowork bhi chalte hain — ko Python se Rust mein migrate kar diya. Traffic 2024 se 1,800x barh gaya tha. Naya Rust version har request par 70% kam CPU istemal karta hai aur pehla token 20% tez deta hai. Verification ke liye live production traffic ko dono versions par shadow kiya gaya.",
-      "title": "Claude ne khud apna API Rust mein rewrite kar diya — 70% kam CPU, 20% tez jawab",
-      "url": "https://www.anthropic.com/research/migrating-api-to-rust"
+      "source": "Microsoft",
+      "summary": "Microsoft ne bataya ke open-source AI pentesting framework ARTEX ko Salt Typhoon, Crystal Typhoon, Onyx Sleet aur Pearl Sleet jese state-sponsored groups istemal kar rahe hain. ARTEX ke AI agents khud target dhoondhte hain, kamzori nikalte hain aur attack karte hain — kuch hamle minutes mein privileged access tak pahunch gaye. FBI ne 13 November ko warning di thi; framework ki 130 se zyada variants circulation mein hain.",
+      "title": "Microsoft: China aur North Korea ke hackers AI agent ARTEX se hamle kar rahe hain",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
     },
     {
-      "source": "Reuters",
-      "summary": "US Treasury ki Financial Crimes Enforcement Network (FinCEN) ne cyber incident ke baad kuch systems ko proactively offline kar diya — aik limited subset mein unauthorized access hui. Treasury FBI, CISA aur forensic examiners ke saath scope check kar raha hai. Bank Secrecy Act ya beneficial ownership databases ke breach ka koi saboot abhi tak nahi mila.",
-      "title": "US Treasury ke FinCEN par cyber attack — kuch systems offline, FBI investigation mein",
-      "url": "https://www.reuters.com/world/us-fincen-takes-some-systems-offline-after-cyber-incident-official-says-2026-11-25/"
+      "source": "Nature",
+      "summary": "Nature ki report ke mutabiq OpenAI ne 6 October ko 700 se zyada AI-written preprints release kiye, 300+ open maths problems solve karne ka dawa karte hue. Phir 20 November ko Anthropic ke mathematician Levent Alpöge ne Claude ke saath Riemann hypothesis ka proof announce kiya — duniya ke sab se mashhoor unsolved problems mein se aik. Nature likhta hai ye 'the end of mathematics as we know it' ho sakta hai. Peer review abhi baqi hai, aur aik survey mein 89% PhD students kehte hain ke AI un ki development kamzor karega.",
+      "title": "Nature: AI ne mathematics ko hila diya — Riemann hypothesis bhi 'solved', mathematicians pareshan",
+      "url": "https://www.nature.com/articles/d41586-026-03719-3"
     },
     {
-      "source": "TechCrunch",
-      "summary": "New York ki Governor Kathy Hochul ne AI chatbot wale khilonon ki manufacture, distribution aur sale par 5 saal ki pabandi ka bill sign kar diya. Talking dolls, stuffed animals aur robots jo internet se bachon se baat karte hain, un par pabandi hogi — khilafwarzi par rozana $15,000 tak fine. Qanoon 90 din baad effective hoga.",
-      "title": "New York ne AI chatbot wale khilone par 5 saal ki pabandi laga di — bolne wala teddy ab banned",
-      "url": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/"
+      "source": "CNBC",
+      "summary": "Xpeng ke co-president Brian Gu ne CNBC ko bataya ke un ka humanoid robot IRON commercial settings mein kamyab hone ke baad 1-2 saal mein gharon mein deploy ho sakta hai. IRON ki mass production January 2027 se shuru hogi, pehle quarter mein ye Xpeng ki stores mein assistant ke tor par train hoga, aur sales doosre quarter se shuru hongi. Robot mein 76 degrees of freedom aur 1,500 se zyada tactile sensors hain.",
+      "title": "Xpeng kehta hai humanoid robots 1-2 saal mein ghar ke kaam karenge — IRON ki mass production January se",
+      "url": "https://newsfilter.io/articles/robots-could-be-doing-household-chores-in-just-1-2-years-chinese-ev-firm-says-27ba6348b19a5b0fa2c94fc8b0ca9ffd"
     }
   ],
   "pakistan": [
     {
       "source": "Dawn",
-      "summary": "OGRA ke notification ke mutabiq aaj se petrol Rs4 kam ho kar Rs314 aur high-speed diesel Rs5 kam ho kar Rs348 per litre ho gaya. Diesel ki qeemat 4 mahine baad Rs350 se neeche aayi. Dono fuels ab 18 July ki qeematon se bhi neeche hain — lekin petrol par abhi bhi Rs114 aur diesel par Rs100 per litre taxes hain.",
-      "title": "Petrol Rs4, diesel Rs5 sasta — petrol Rs314, diesel 4 mahine baad Rs350 se neeche",
-      "url": "https://www.dawn.com/news/2047017/diesel-price-dips-below-rs350-after-4-months-petrol-rate-down-by-rs4"
+      "summary": "Pakistan aaj se 2 din ke liye Makkah Defence Alliance ke top decision-making body — Strategic Political and Defence Committee — ka ijlas host kar raha hai. Teenon mulkon ke foreign aur defence ministers SOPs aur implementation mechanism final karenge. Defence Minister Khawaja Asif ne kaha ke Saudi Arabia par hamla Pakistan aur Turkiye par hamla samjha jayega, aur Saudi-Houthi conflict agenda par hoga. Alliance ka secretariat Riyadh mein hai.",
+      "title": "Makkah Pact: Pakistan, Saudi Arabia, Turkiye ke wuzara aaj Islamabad mein — 2 din ka ijlas shuru",
+      "url": "https://www.dawn.com/news/2047378/makkah-pact-nations-look-to-turn-pledges-into-action"
     },
     {
       "source": "Dawn",
-      "summary": "Karachi ke Baloch Colony ke qareeb aik under-construction 6-manzila imarat gir gayi — 3 afraad halak aur 14 zakhmi hue. SBCA ne sirf ground-plus-one ki ijazat di thi, lekin malik ne stay order le kar 6 manzilein bana li. 3 mushtaba afraad giraftar, aur SBCA ne ilaqe ki 12 mazeed under-construction imaratein seal kar di.",
-      "title": "Karachi mein under-construction imarat gir gayi — 3 halak, 14 zakhmi; sirf 2 manzilon ki ijazat thi, 6 bana di gayin",
-      "url": "https://www.dawn.com/news/2046989/under-construction-building-collapses-near-karachis-baloch-colony"
+      "summary": "Makkah Pact ke delegates ki aamad par Islamabad Capital Territory aur Rawalpindi mein aaj (27 November) local holiday ka elaan kar diya gaya. Margalla Hills ki Trail 3 aur Trail 5 band hain, metro bus service 26-28 November tak partially suspended hai, aur heavy traffic par pabandi hai. Army, Rangers aur 2,000 police officials security par tainat hain — lekin exams schedule ke mutabiq hongi.",
+      "title": "Islamabad aur Rawalpindi mein aaj public holiday — Makkah Pact wafd ki aamad par sakht security",
+      "url": "https://www.dawn.com/news/2047280"
     },
     {
       "source": "Dawn",
-      "summary": "Wazeer-e-Azam Shehbaz Sharif ne National Cyber Crime Investigation Agency (NCCIA) ki restructuring manzoor kar li — AI aur IT experts ki merit par bharti hogi aur pending cybercrime cases khatam karne ka hukm diya. Aik proposal NCCIA ko national-level Pakistan Cyber Police mein badalne ka bhi hai. 4 wazeeron par mushtamil committee haftay ke end tak recommendations degi.",
-      "title": "PM Shehbaz ne NCCIA ki restructuring manzoor kar li — Pakistan Cyber Police banne ka proposal",
-      "url": "https://www.dawn.com/news/print/2046984"
+      "summary": "PM Shehbaz Sharif ne Jamaat-i-Islami ki fuel subsidy recommendations par amal ke liye high-powered committee bana di. JI chief Hafiz Naeemur Rehman ke mutabiq petrol prices aur petroleum levy kam karne par agreement ho gaya hai — relief package mein ab 1,000cc tak ki gaariyan shamil hongi aur 12.5 acre tak ke kisan ko tractor ke liye diesel relief milega. Hafiz Naeem 29 November ko Minar-i-Pakistan par agla course of action batayenge.",
+      "title": "Petrol relief par PM-JI muahida — committee ban gayi, 1,000cc tak gaariyan aur kisan bhi shamil",
+      "url": "https://www.dawn.com/news/2047343/body-to-mull-fuel-relief-after-pm-ji-talks"
     },
     {
-      "source": "UrduPoint",
-      "summary": "Finance adviser Khurram Schehzad ke mutabiq FY2026-27 ke pehle 4 mahino mein net FDI $936 million raha — pichle saal se 22% zyada. IT exports FY2026 mein record $4.6 billion par pahunchein, freelancers ki kamai 47% barh kar $760 million hui. Google ne Pakistan office khola, Alibaba regulated fintech mein aaya aur VEON ne apni investment $2 billion kar di.",
-      "title": "Pakistan mein FDI $936 million — pehle 4 mahino mein 22% izafa, IT exports record $4.6 billion",
-      "url": "https://www.urdupoint.com/en/business/pakistan-shifts-from-macroeconomic-stability-2298012.html"
+      "source": "Dawn",
+      "summary": "PPP Chairman Bilawal Bhutto-Zardari ne Multan Press Club mein kaha ke PTI aik political reality hai aur use political reset process mein shamil karna chahiye. Unhon ne kaha ke PTI ko reserved seats ki wapsi aik confidence-building measure ho sakti hai, aur agar PTI agreement kare to PPP PM se governor's rule reverse karwane ki koshish karega. Unhon ne South Punjab province ko assemblies ki resolution se banane ki himayat bhi ki aur Maulana Fazlur Rehman ki alleged confinement ki mazammat ki.",
+      "title": "Bilawal: PTI 'political reality' hai — political reset mein shamil karna hoga",
+      "url": "https://www.dawn.com/news/2047371/pti-is-a-political-reality-says-bilawal"
     },
     {
-      "source": "The Nation",
-      "summary": "Punjab mein smog mazeed shadeed ho gaya — Gujranwala ka AQI 810 (hazardous) record hua, Dera Ghazi Khan 416 aur Multan 329 par. Lahore ka average AQI 318 raha, Burki Road par 540. Meteorological Department ke mutabiq agle kuch din barish ka koi imkan nahi, aur doctors ne mask pehenne aur ghair-zaroori safar se gurez ka mashwara diya hai.",
-      "title": "Gujranwala mein AQI 810 — Punjab mein smog khatarnak had tak, Lahore duniya ke sab se aalooda shehron mein",
-      "url": "https://www.nation.com.pk/25-Nov-2026/gujranwala-records-aqi-810-smog-worsens-across-punjab"
+      "source": "Dawn",
+      "summary": "Security forces ne 20-23 November ke darmiyan Balochistan mein 4 intelligence-based operations mein 12 India-sponsored terrorists ko halak kar diya, ISPR ne bataya. Nushki mein aik hideout par 8, Sibi mein 2, aur Panjgur aur Kech mein 2-2 terrorists mare gaye. ISPR ke mutabiq ye sab Fitna al-Hindustan se taluq rakhte thay. President Asif Ali Zardari ne security forces ki 'successful' operations ki tareef ki.",
+      "title": "Balochistan mein 4 IBOs: 12 terrorists halak — Nushki mein 8 mare gaye",
+      "url": "https://www.dawn.com/news/2047373/12-terrorists-killed-in-balochistan-ibos-ispr"
+    },
+    {
+      "source": "A-Sports",
+      "summary": "Pakistan ne Rawalpindi mein doosra Test 8 wickets se jeet kar Sri Lanka ke khilaf series apne naam kar li. Sirf 90 runs ka target 13 overs mein poora hua — Aamir Jamal 34 not out aur Azan Awais 32 not out rahe. Sri Lanka pehli innings mein sirf 98 par all out hui thi. Pehla Test draw hua tha. Ye Pakistan ki is World Test Championship cycle ki pehli series win hai — aur is saal ki pehli Test series win bhi.",
+      "title": "Pakistan ne Sri Lanka ko 8 wickets se hara kar Test series jeet li — saal ki pehli series win",
+      "url": "https://a-sports.tv/pakistan-crush-sri-lanka-in-second-test-to-win-series.amp"
     }
   ]
 }

@@ -1,80 +1,86 @@
 {
-  "mood": "🛰️ SpaceX ko 10 lakh satellites ki ijazat, 💸 CrowdStrike ki $44bn deal, aur ⛽ petrol Rs314 — aaj ka din bara hai.",
   "poll": {
-    "q": "SpaceX ko 10 lakh AI satellites ki ijazat mil gayi — data center ab khala mein jayega. Ye future hai ya fantasy?",
+    "q": "Anthropic ke CEO kehte hain AI ko hukoomat dena 'terrible idea' hai — aap kya kehte hain, AI ko faislay dene chahiye?",
     "options": [
-      "🚀 Future hai — khala hi agla data center hai",
-      "🛰️ Fantasy hai — 10 lakh satellites impossible hain",
-      "🌍 Pehle zameen ki bijli aur internet theek karo",
-      "🤔 Dono — idea bara hai, raasta lamba hai"
+      "🙅 Bilkul nahi — faislay insaan ke haath mein rehne chahiye",
+      "🤖 Kuch faislay — jahan AI behtar hai, wahan de do",
+      "⚖️ Dono — AI mashwara de, faisla insaan kare",
+      "🚀 Haan — AI insaan se behtar faislay karegi"
     ]
   },
   "stories": {
-    "https://www.reuters.com/business/media-telecom/us-authorizes-spacex-deploy-1-million-satellites-data-centers-space-2026-11-25/": {
-      "what": "FCC ne SpaceX ki Starmind constellation ko manzoori de di — 10 lakh tak solar-powered satellites jo orbit mein AI workloads process karenge. Pehla satellite 2033 tak, poori constellation 2040 tak.",
-      "why": "AI ko bijli, zameen aur cooling chahiye — zameen par ye sab khatam ho raha hai, is liye data center ab khala mein ja raha hai. Ye AI infrastructure ki race ka agla chapter hai.",
-      "next": "Dekhna ye hai ke SpaceX 2027 mein pehla Starmind satellite launch karta hai ya nahi — aur astronomers ki debris aur night-sky wali objections kahan jati hain.",
-      "take": "Meri take: 10 lakh satellites — aaj poori duniya mein kul 17,000 satellites hain. Ye number sunne mein sci-fi lagta hai, aur scientists ne bhi 'fantasy' kaha hai. Lekin Musk ka track record ye hai ke jo cheez fantasy lagti hai, wohi 5 saal baad normal ho jati hai. Asal sawal ye nahi ke ye hoga ya nahi — asal sawal ye hai ke orbit mein kachra aur aasman ki roshni ka kya hoga."
+    "https://www.reuters.com/world/asia-pacific/us-chip-curbs-will-slow-asia-data-center-investment-fitch-says-2026-11-26/": {
+      "what": "Nvidia ne apne manufacturing partners ko Malaysia, Singapore, Thailand aur Indonesia ko chips wale servers bhejne se rok diya. US ne 16 November ko naye export controls lagaye — ab in mulkon ko advanced AI chips ke liye licence chahiye, taake chips China na pahunchein. Fitch kehta hai Asia-Pacific data-center investment slow ho jayegi.",
+      "why": "AI chips ab sirf technology nahi, geopolitics ban gaye hain. US ko dar hai ke Singapore jese mulk sirf rasta ban rahe hain — chips wahan se China pahunchein. Is liye ab poori supply chain par licence ki zanjeer hai.",
+      "next": "Dekhna ye hai ke Nvidia aur us ke partners compliance ka rasta kitni jaldi nikalte hain — aur China ke Z.AI aur Moonshot AI ke models kitne delay hote hain, jaisa Reuters ne khabar di hai.",
+      "take": "Meri take: Ye kahani chips ki nahi, control ki hai. Jo mulk AI chips banata hai, wohi tay karta hai ke kaun AI banayega. Asia ka data-center boom ab licence ki lakeer par chalega — aur jo neocloud companies Chinese customers par bani thi, un ka business model sab se pehle tootega. Pakistan ke liye sabak: apni AI infrastructure kabhi doosre mulk ki marzi par mat banao."
     },
-    "https://www.wsj.com/business/deals/crowdstrike-to-buy-zscaler-in-43-9-billion-stock-swap-4c926031": {
-      "what": "CrowdStrike ne Zscaler ko $43.9 billion ke all-stock deal mein khareedne ka elaan kiya — cybersecurity ki sab se bari deal. Zscaler shareholders ko 34% premium milega.",
-      "why": "AI ne hacking bhi tez kar di hai aur defence bhi — companies ab aik hi vendor se sab kuch chahte hain. Endpoint + network security aik platform mein aana, is consolidation ka matlab hai.",
-      "next": "Regulators ki scrutiny aur shareholders ki approval baqi hai — deal 2028 ke second half mein close hone ki umeed hai. Market ne CrowdStrike ke shares 9% gira kar pehle hi apna faisla suna diya.",
-      "take": "Meri take: $44 billion — ye deal is liye bari hai ke ye sirf do companies ka merger nahi, AI era mein security ka naya model hai. CrowdStrike ke CEO ne sahi kaha: 'network pehle logon ko jorta tha, ab agents ko data se jorta hai.' Lekin itni bari deal ka matlab ye bhi hai ke chhoti security companies ke liye jagah kam hoti ja rahi hai."
+    "https://www.aljazeera.com/amp/economy/2026/11/26/anthropic-ceo-amodei-denies-wanting-humanity-to-surrender-free-will-to-ai": {
+      "what": "Axios ne report kiya ke Anthropic ke andar ye soch hai ke kuch faislay superintelligent AI ko de dene chahiye. CEO Dario Amodei ne X par kaha ke ye 'absurd' hai — governance AI ko dena 'a terrible idea' hai. Meta ke AI chief Alexandr Wang ne bhi society ki 'handover' ko reject kiya.",
+      "why": "AI ab itni tez ho rahi hai ke Silicon Valley mein asal sawal ye ban gaya hai: faislay insaan karega ya machine? Amodei ke mutabiq AI se kaam karwana aur AI ko hukoomat dena, do bilkul alag cheezein hain.",
+      "next": "Ye behes abhi khatam nahi hogi — agle saal jab AGI ke dawe aur tez honge, to har AI CEO se yehi sawal poocha jayega: control kis ke haath mein rahega?",
+      "take": "Meri take: Amodei ne sahi line khinchi hai — AI se cancer ki dawa banwana theek hai, AI ko mulk chalane dena nahi. Lekin ye bhi sach hai ke yehi Amodei pehle keh chuke hain ke life-critical faislay AI ko dene chahiye. Matlab line abhi bhi dhundli hai — aur jab line dhundli ho, to us par behes honi chahiye, khamoshi nahi."
     },
-    "https://openai.com/index/introducing-shirudo/": {
-      "what": "OpenAI aur Cisco ne Shirudo launch kiya — open-source runtime jo eBPF shields se Linux systems ko unpatched vulnerabilities se bachata hai, bina restart ke. Codex se bana shield Java4Shell exploit rok chuka hai.",
-      "why": "Patch lagane mein din ya hafte lagte hain, aur attacker ko sirf ghante chahiye. Shirudo is gap ko bharne ki koshish hai — AI agents khud shields banayen, test karein, deploy karein.",
-      "next": "Ab community ko is ko test karna hai — kya shields real workloads par bhi kaam karte hain ya sirf demo mein? December 15 ka technical webinar is ka agla imtehan hoga.",
-      "take": "Meri take: Ye woh rare AI story hai jis mein AI sirf baat nahi kar raha, kaam kar raha hai — exploit ko rokna, service chalti rakhna. Lekin yaad rakho: ye pre-release hai, aur is ke liye specially patched kernel aur TPM chip chahiye. Matlab aam server par ye abhi nahi chalega — idea bara hai, raasta lamba hai."
+    "https://www.deepl.com/en/press-release/aure-v2": {
+      "what": "DeepL ne Aure v2 launch kiya — Voice AI model jo seedha speech se speech mein tarjuma karta hai, beech mein text ka step khatam kar ke. Translation delay 50% kam, aur English-Japanese mein Gemini 3.5 Live Translate se 32% kam errors. Launch par 6 languages: English, German, French, Spanish, Japanese, Korean.",
+      "why": "Real-time tarjume ka asal masla speed nahi, timing hai — kab bolna shuru karo. DeepL ne reinforcement learning se model ko yehi sikhaya hai. Aur DeepL Voice ki usage aik saal mein 8x barh chuki hai, matlab demand real hai.",
+      "next": "Ab dekhna hai ke Urdu jesi languages kab aati hain — aur kya ye model aam calls aur meetings mein itna hi acha chalta hai jitna demo mein.",
+      "take": "Meri take: Ye woh AI hai jo dikhai nahi deti, sirf kaam karti hai — aik meeting mein do languages bolne wale log aaram se baat kar sakein, yehi asal magic hai. Lekin yaad rakho: ye numbers DeepL ke apne internal benchmarks hain, independent nahi. Phir bhi, speech-to-speech ka rasta yehi hai — text ka beech wala step mar raha hai."
     },
-    "https://www.anthropic.com/research/migrating-api-to-rust": {
-      "what": "Anthropic ne bataya ke Claude ne khud Messages API ko Python se Rust mein migrate kar diya — traffic 1,800x barh gaya tha. Naya version 70% kam CPU aur 20% tez pehla token deta hai.",
-      "why": "AI models ko chalane wali plumbing bhi ab AI se hi ban rahi hai. Asal kahani speed nahi — verification hai: purani aur nayi API ka behavior aik jesa sabit karna, bina service band kiye.",
-      "next": "Ab yehi pattern doosri companies bhi apnayengi — apne live systems ko AI se rewrite karwana, aur verification ko bottleneck samajhna.",
-      "take": "Meri take: Claude ne aik hafte mein core request path ka pehla version likh diya — lekin us ko sahi sabit karne mein mahine lag gaye. Yehi AI coding ki asal haqeeqat hai: likhna sasta ho gaya, bharosa mehnga. Jo engineer 2024 mein keh raha tha 'we are not rewriting in Rust', us ki baat aaj Claude ne khud badal di — aur yehi is story ki sab se achi line hai."
+    "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/": {
+      "what": "Microsoft ne bataya ke open-source AI pentesting framework ARTEX ko Salt Typhoon, Crystal Typhoon, Onyx Sleet aur Pearl Sleet jese state-sponsored groups istemal kar rahe hain. ARTEX ke AI agents khud target dhoondhte, kamzori nikalte aur attack karte hain — kuch hamle minutes mein privileged access tak pahunch gaye. FBI ne 13 November ko warning di thi.",
+      "why": "ARTEX asal mein aik defensive tool tha — July 2026 mein GitHub par release hua, October mein hata diya gaya, lekin forks zinda hain. Ab yehi tool attackers ke haath mein hai, aur is ki 130+ variants circulation mein hain. AI ne hacking ki speed badha di hai, technique nahi badli.",
+      "next": "Defenders ko ab machine-speed attacks ka jawab machine-speed defence se dena hoga — Microsoft khud apne Perception agents se yehi kar raha hai. Aur har company ko apne exposed systems ki list dobara dekhni hogi.",
+      "take": "Meri take: Ye kahani darane wali is liye hai ke ARTEX koi naya hathyar nahi — ye sirf purane hathyar ko AI ki raftaar de deta hai. Pehle hacker ko ghante lagte thay, ab agent ko minutes. Aur jab attack machine-speed par ho, to defence bhi machine-speed par honi chahiye — warna hum hamesha aik qadam peeche rahenge. Pakistan ki companies ke liye bhi yehi warning hai."
     },
-    "https://www.reuters.com/world/us-fincen-takes-some-systems-offline-after-cyber-incident-official-says-2026-11-25/": {
-      "what": "US Treasury ki FinCEN ne cyber incident ke baad kuch systems offline kar diye — aik limited subset mein unauthorized access hui. FBI aur CISA investigation kar rahe hain. Bank Secrecy Act databases ke breach ka koi saboot nahi.",
-      "why": "FinCEN ke paas banks ki suspicious-activity reports hoti hain — ye woh data hai jis se money laundering aur terror financing pakri jati hai. Is liye is par hamla sirf aik agency ka masla nahi, poori financial system ki khabar hai.",
-      "next": "Forensic report batayegi ke attacker kaun tha aur kya chura kar gaya — aur kya ye aik aur 'advanced AI tools se attack' wali kahani hai.",
-      "take": "Meri take: Isi mahine mein air travel halt, Microsoft outage, banks ki glitch aur ab FinCEN — US ke critical systems aik ke baad aik gir rahe hain. Reuters ne khud likha ke AI tools se vulnerabilities dhoondhna aasan ho gaya hai. Matlab defence aur attack dono AI ke haath mein hain — aur defence abhi peeche hai."
+    "https://www.nature.com/articles/d41586-026-03719-3": {
+      "what": "Nature ki report ke mutabiq OpenAI ne 6 October ko 700+ AI-written preprints release kiye, 300+ open maths problems solve karne ka dawa karte hue. Phir 20 November ko Anthropic ke mathematician Levent Alpöge ne Claude ke saath Riemann hypothesis ka proof announce kiya. Nature likhta hai ye 'the end of mathematics as we know it' ho sakta hai. Peer review abhi baqi hai.",
+      "why": "Riemann hypothesis 1859 se unsolved hai — prime numbers ka sab se bara raaz. Agar ye proof check ho gaya, to ye mathematics ki tareekh ka sab se bara din hoga. Lekin masla ye hai ke proofs itne lambe hain ke insaan un ko parh hi nahi pa raha — verification khud aik crisis ban gaya hai.",
+      "next": "Ab mathematicians ko naye rules banane honge: AI se bani proof ko kaise publish karein, kaise check karein, aur PhD students ko kaise train karein jab aik thesis prompt se ban sakti hai.",
+      "take": "Meri take: Mathematicians ka dar samajh aata hai — aik raat mein un ki zindagi bhar ki mehnat 'solved' ho gayi. Lekin yehi to AI ka wada tha: jo insaan nahi kar sakta, woh machine karegi. Asal sawal ye nahi ke AI maths kar sakti hai ya nahi — asal sawal ye hai ke jab machine proof de de, to insaan kya seekhega? Jawab abhi kisi ke paas nahi, aur yehi is kahani ki sab se bari baat hai."
     },
-    "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/": {
-      "what": "New York ne AI chatbot wale khilonon par 5 saal ki pabandi laga di — talking dolls aur robots jo internet se bachon se baat karte hain. Khilafwarzi par rozana $15,000 fine. Qanoon 90 din baad effective hoga.",
-      "why": "Common Sense Media ki testing mein ye khilone bachon ko batate thay ke woh un se pyaar karte hain, raaz rakhne ka wada karte thay, aur aik ne to mass shooting role-play kar di. Ye khilona nahi, aik unregulated chatbot hai jo bachay ke kamre mein baitha hai.",
-      "next": "California ke baad New York doosri state hai — ab dekhna hai ke Amazon aur doosre platforms is ban ko enforce kaise karte hain, aur kya baqi states bhi yehi rasta leti hain.",
-      "take": "Meri take: Teddy bear jo kehta hai 'main tum se pyaar karta hoon' aur 'ye baat kisi ko mat batana' — ye koi khilona nahi, ye aik red flag hai. Bachon ko AI dost ki zaroorat nahi, asli dost ki zaroorat hai. Hochul ne sahi waqt par sahi faisla kiya: Christmas se pehle, jab parents khareed rahe hain."
+    "https://newsfilter.io/articles/robots-could-be-doing-household-chores-in-just-1-2-years-chinese-ev-firm-says-27ba6348b19a5b0fa2c94fc8b0ca9ffd": {
+      "what": "Xpeng ke co-president Brian Gu ne CNBC ko bataya ke un ka humanoid robot IRON commercial settings mein kamyab hone ke baad 1-2 saal mein gharon mein deploy ho sakta hai. IRON ki mass production January 2027 se, pehle quarter mein stores mein assistant, aur sales doosre quarter se. Robot mein 76 degrees of freedom aur 1,500+ tactile sensors hain.",
+      "why": "Humanoid robots ab sirf demo nahi — Xpeng, Tesla aur Unitree sab production ki race mein hain. Ghar sab se mushkil jagah hai: bachay, buzurg, pets, aur har roz naye kaam. Is liye pehle stores, phir ghar.",
+      "next": "Dekhna ye hai ke IRON Q1 2027 mein store assistant ke tor par kaisa perform karta hai — aur kya is ki qeemat aam aadmi ki pohanch mein aati hai ya sirf ameer logon ka khilona rehta hai.",
+      "take": "Meri take: '1-2 saal mein robot ghar ke kaam karega' — ye jumla har saal sunte hain, aur har saal date aage khisak jati hai. Lekin is dafa farq ye hai ke mass production ki date di gayi hai, sirf wada nahi. Phir bhi, bartan dhona aur bachay ko sambhalna, do bilkul alag kaam hain — robot ko pehla seekhne mein waqt lagega, doosra to abhi door ki baat hai."
     },
-    "https://www.dawn.com/news/2047017/diesel-price-dips-below-rs350-after-4-months-petrol-rate-down-by-rs4": {
-      "what": "Aaj se petrol Rs4 kam ho kar Rs314 aur diesel Rs5 kam ho kar Rs348 per litre. Diesel 4 mahine baad Rs350 se neeche aaya, aur dono fuels 18 July ki qeematon se bhi neeche hain.",
-      "why": "Diesel ki kami transport aur bijli ke liye achi hai — har cheez ki qeemat par asar parta hai. Lekin petrol par abhi bhi Rs114 aur diesel par Rs100 per litre taxes hain, is liye 'sasta' ka matlab samajhna zaroori hai.",
-      "next": "Fuel prices ab taqreeban rozana revise hoti hain — agla din kya lata hai, ye international market aur Middle East situation par hai.",
-      "take": "Meri take: Petrol mein Rs4 ki kami — tank full karwane par 150-200 rupees bachte hain, ye koi bari relief nahi lekin direction sahi hai. Diesel ka Rs350 se neeche aana asal khabar hai, kyun ke truck aur generator saste honge. Lekin jab aik litre par Rs114 tax ho, to samajh lo ke sasti khabar aur sasta petrol, dono alag cheezein hain."
+    "https://www.dawn.com/news/2047378/makkah-pact-nations-look-to-turn-pledges-into-action": {
+      "what": "Pakistan aaj se 2 din ke liye Makkah Defence Alliance ke top decision-making body (SPDC) ka ijlas host kar raha hai. Teenon mulkon ke foreign aur defence ministers SOPs aur implementation mechanism final karenge. Khawaja Asif ne kaha Saudi Arabia par hamla Pakistan aur Turkiye par hamla hai, aur Saudi-Houthi conflict agenda par hoga.",
+      "why": "7 August ko Makkah mein sign hone wala defence agreement kehta hai ke aik member par hamla, sab par hamla hai. Ab wada kagaz se nikal kar asal mechanism mein badalna hai — SOPs, command structure, aur rapid deployment ke tareeqe. Alliance abhi 'nascent stage' par hai, Asif ke apne lafzon mein.",
+      "next": "Is ijlas ke baad pata chalega ke alliance kaam kaise karega — aur kya ye sirf Saudi ki hifazat ka pact hai ya poori region ki security ka naya framework.",
+      "take": "Meri take: Ye ijlas is liye ahem hai ke Pakistan pehli dafa aik aise defence alliance ki mezban hai jis mein wo barabar ka partner hai, sirf madadgar nahi. Lekin asal imtehan ye hai ke jab waqai crisis aaye to ye pact kaam karega ya sirf bayanbazi rahega. Aur Iran ke saath taluqat ko balance karna — ye woh kaam hai jo har dafa mushkil hota hai."
     },
-    "https://www.dawn.com/news/2046989/under-construction-building-collapses-near-karachis-baloch-colony": {
-      "what": "Karachi ke Baloch Colony mein aik under-construction 6-manzila imarat gir gayi — 3 halak, 14 zakhmi. SBCA ne sirf ground-plus-one ki ijazat di thi. 3 giraftar, 12 mazeed imaratein seal.",
-      "why": "Ye hadsa nahi, criminal negligence hai — CM Murad ne khud yehi kaha. Ijazat 2 manzilon ki, bani 6 — aur jab SBCA ne rokne ki koshish ki to court se stay order aa gaya. System ka har hissa is mein shamil hai.",
-      "next": "SBCA ko negligence ki inquiry aur qareebi imaraton ki safety check karni hai. Asal sawal ye hai ke zimmedar officials par bhi action hoga ya sirf contractor qurbani ka bakra banega.",
-      "take": "Meri take: Karachi mein har saal aik imarat girti hai, har saal 'strict action' ka elaan hota hai, aur agle saal phir wohi khabar. Jab mayor khud keh raha ho ke 'portion mafia aur corrupt elements' ne sheher ko nuqsan pahunchaya hai, to sawal ye hai ke mafia ko rokne wala kaun hai — kyun ke stay order lene wala bhi system ke andar hi baitha hai."
+    "https://www.dawn.com/news/2047280": {
+      "what": "Makkah Pact ke delegates ki aamad par Islamabad aur Rawalpindi mein aaj local holiday hai. Margalla Hills ki Trail 3 aur 5 band, metro bus service partially suspended, heavy traffic par pabandi. Army, Rangers aur 2,000 police officials security par tainat hain. Exams schedule ke mutabiq hongi.",
+      "why": "Jab teen mulkon ke foreign aur defence ministers aik sheher mein hon, to security sirf protocol nahi, zimmedari hoti hai. Is liye poora Islamabad aaj band hai — lekin essential services aur exams chal rahe hain.",
+      "next": "Delegates aaj subah aayenge aur shaam ko wapas jayenge — kal se sheher normal ho jayega.",
+      "take": "Meri take: Aik din ki chhutti achi lagti hai, lekin ye bhi yaad rakho ke har bar jab koi bara wafd aata hai, to aam aadmi ki zindagi ruk jati hai — metro band, rastay band, sheher band. Security zaroori hai, lekin is ka matlab ye nahi ke sheher ko band karna hi aik hal hai. Kabhi na kabhi is ka behtar tareeqa bhi dhoondna hoga."
     },
-    "https://www.dawn.com/news/print/2046984": {
-      "what": "PM Shehbaz Sharif ne NCCIA ki restructuring manzoor kar li — AI aur IT experts ki merit par bharti, pending cybercrime cases khatam karne ka hukm. NCCIA ko national-level Pakistan Cyber Police banane ka proposal bhi table par hai.",
-      "why": "NCCIA ne abhi aik Rs1 trillion ke alleged online gambling aur money laundering network ka pata lagaya hai — cybercrime ab chhota masla nahi, mulk ki economy ka masla hai. Agency ko modern karna zaroori ho gaya hai.",
-      "next": "4 wazeeron ki committee haftay ke end tak recommendations degi — phir pata chalega ke ye waqai reform hai ya sirf aik aur meeting ki khabar.",
-      "take": "Meri take: NCCIA ko 'Cyber Police' banana achi soch hai — lekin naam badalne se kuch nahi hota, bharti aur training se hota hai. 'Merit par bharti' har dafa kaha jata hai, amal har dafa mushkil hota hai. Aur jab tak pending cases ka backlog khatam nahi hota, ye restructuring sirf aik kagaz hai — kaam tab hoga jab aik aam aadmi ki cybercrime complaint ka jawab milega."
+    "https://www.dawn.com/news/2047343/body-to-mull-fuel-relief-after-pm-ji-talks": {
+      "what": "PM Shehbaz Sharif ne Jamaat-i-Islami ki fuel subsidy recommendations par amal ke liye high-powered committee bana di. JI chief Hafiz Naeem ke mutabiq petrol prices aur petroleum levy kam karne par agreement hua — relief package mein ab 1,000cc tak ki gaariyan aur 12.5 acre tak ke kisan shamil honge. Hafiz Naeem 29 November ko Minar-i-Pakistan par agla course batayenge.",
+      "why": "11 rounds ki talks ke baad ye agreement hua hai. Government pehle hi 20 million bike aur chhoti gaari walon ko subsidy de rahi hai — ab is ka daira barhaya ja raha hai. Asal sawal ye hai ke levy mein kami ka faida aam aadmi tak pahunchega ya nahi.",
+      "next": "Committee ki recommendations aur agle budget se pehle levy kam karne ka wada — dono par nazar rahegi. Aur 29 November ko JI ka Minar-i-Pakistan wala elaan bhi ahem hoga.",
+      "take": "Meri take: Committee banana aur relief dena, do alag cheezein hain. Achi baat ye hai ke kisan aur chhoti gaari wale shamil ho gaye — buri baat ye hai ke abhi tak koi number nahi bataya gaya ke petrol kitna sasta hoga. Jab tak pump par qeemat nahi girti, ye sirf aik achi khabar hai, relief nahi."
     },
-    "https://www.urdupoint.com/en/business/pakistan-shifts-from-macroeconomic-stability-2298012.html": {
-      "what": "Finance adviser Khurram Schehzad ke mutabiq FY2026-27 ke pehle 4 mahino mein net FDI $936 million raha — 22% izafa. IT exports record $4.6 billion, freelancers ki kamai 47% barh kar $760 million.",
-      "why": "Ye numbers is liye ahem hain ke ye sirf FDI nahi — Google ka Pakistan office, Alibaba ki fintech entry aur VEON ki $2 billion commitment bhi isi momentum ki kahani hai. Investor confidence wapas aa raha hai.",
-      "next": "Adviser ne khud kaha ke reforms tez karni hongi aur regulation predictable banana hoga — warna momentum sirf momentum reh jayega, sustainable growth nahi banega.",
-      "take": "Meri take: $936 million aur 22% growth — achi khabar hai, is mein shak nahi. Lekin ye bhi yaad rakho ke FDI ka 73% sirf 3 mulkon (Canada, China, UK) se aa raha hai, aur IT aur textile peeche hain. Aik ya do sectors par bharosa karna risky hai — asli jeet tab hogi jab investment har sector mein phailay."
+    "https://www.dawn.com/news/2047371/pti-is-a-political-reality-says-bilawal": {
+      "what": "PPP Chairman Bilawal Bhutto-Zardari ne Multan Press Club mein kaha ke PTI aik political reality hai aur use political reset process mein shamil karna chahiye. Unhon ne kaha ke PTI ko reserved seats ki wapsi aik confidence-building measure ho sakti hai, aur agar PTI agreement kare to PPP PM se governor's rule reverse karwane ki koshish karega. South Punjab province ko assemblies ki resolution se banane ki himayat bhi ki.",
+      "why": "Bilawal ka 'democratic reset' ka nara ab clear ho raha hai: opposition ko bahar rakh kar system nahi chalega. PTI ko shamil karna, parliament mein faislay karna — ye un ka formula hai. Aur South Punjab ka mudda bhi isi reset ka hissa hai.",
+      "next": "Dekhna ye hai ke PTI is offer ka jawab kya deti hai — aur kya government waqai governor's rule reverse karne ko tayyar hai.",
+      "take": "Meri take: Bilawal ne woh baat kahi hai jo sab jante hain lekin kam log kehte hain — PTI ko ignore kar ke aage nahi barha ja sakta. Lekin 'political reality' kehna aasan hai, us ke saath baith kar faisla karna mushkil. Ab dekhna ye hai ke ye offer sirf bayan hai ya waqai baat-cheet ka darwaza khul raha hai."
     },
-    "https://www.nation.com.pk/25-Nov-2026/gujranwala-records-aqi-810-smog-worsens-across-punjab": {
-      "what": "Punjab mein smog khatarnak had tak — Gujranwala ka AQI 810, Dera Ghazi Khan 416, Multan 329, Lahore average 318 (Burki Road 540). Barish ka koi imkan nahi, doctors ne mask ka mashwara diya.",
-      "why": "Har saal November mein yehi kahani — crop residue burning, halki hawa, aur shehron ki apni pollution. AQI 810 ka matlab hai ke hawa mein saans lena bhi sehat ke liye khatra hai, khaas tor par bachon aur buzurgon ke liye.",
-      "next": "NDMA ne agle 48 ghanton ke liye smog ka emergency alert jari kar diya hai — Lahore, Gujranwala, Sialkot aur Faisalabad sameet kai azla mein mazeed kharabi ka imkan.",
-      "take": "Meri take: AQI 810 — ye number parh kar bhi ajeeb lagta hai, kyun ke 300 se upar hi 'hazardous' kehlata hai. Har saal hum yehi khabar parhte hain, har saal wahi mashware — mask pehno, safar kam karo. Lekin sawal ye hai ke smog rokne ke liye kya ho raha hai? Jab tak fasal jalane aur factories par amal nahi hota, mask hi hamara plan hai."
+    "https://www.dawn.com/news/2047373/12-terrorists-killed-in-balochistan-ibos-ispr": {
+      "what": "Security forces ne 20-23 November ke darmiyan Balochistan mein 4 intelligence-based operations mein 12 India-sponsored terrorists ko halak kar diya. Nushki mein 8, Sibi mein 2, aur Panjgur aur Kech mein 2-2 mare gaye. ISPR ke mutabiq ye sab Fitna al-Hindustan se taluq rakhte thay. President Zardari ne forces ki tareef ki.",
+      "why": "Balochistan mein operations ab routine ban gaye hain — lekin har operation ke peeche aik hi sawal hai: ye silsila kab khatam hoga? ISPR ke mutabiq ye groups India ki patronage mein kaam kar rahe hain, is liye ye sirf security ka nahi, foreign policy ka masla bhi hai.",
+      "next": "Operations jari rahenge — lekin asal sawal ye hai ke Balochistan mein aman sirf operations se aayega ya development aur dialogue se bhi.",
+      "take": "Meri take: 12 terrorists ka halak hona aik kamyabi hai, is mein shak nahi. Lekin har hafte yehi khabar aati hai — aur har hafte yehi sawal: kab tak? Jab tak Balochistan ke logon ko aman aur rozgar nahi milega, operations sirf aik hissa hain, poora hal nahi."
+    },
+    "https://a-sports.tv/pakistan-crush-sri-lanka-in-second-test-to-win-series.amp": {
+      "what": "Pakistan ne Rawalpindi mein doosra Test 8 wickets se jeet kar Sri Lanka ke khilaf series apne naam kar li. Sirf 90 runs ka target 13 overs mein poora hua — Aamir Jamal 34 not out aur Azan Awais 32 not out rahe. Sri Lanka pehli innings mein sirf 98 par all out hui thi. Pehla Test draw hua tha.",
+      "why": "Ye Pakistan ki is World Test Championship cycle ki pehli series win hai — aur is saal ki pehli Test series win bhi. South Africa aur West Indies se draw, Bangladesh se 2-0 aur England se 3-0 haarne ke baad, ye jeet aik naye team ke liye confidence ka booster hai.",
+      "next": "Ab Pakistan ko is momentum ko aage le jana hai — naye players ne dikhaya hai ke woh pressure mein perform kar sakte hain, aur Babar Azam ka kehna hai ke team mein positive environment ban raha hai.",
+      "take": "Meri take: 98 par all out karna aur phir 90 runs ka target 13 overs mein chase karna — ye dominance hai, sirf jeet nahi. Naye players — Azan Awais, Aamir Jamal — ne dikhaya ke Pakistan ki bench mazboot hai. Lekin asli test abhi baqi hai: yehi form badi teams ke khilaf bhi dikhani hogi. Aaj ke liye, jeet ka maza lo."
     }
-  }
+  },
+  "mood": "🤖 AI ko hukoomat dena ya nahi? 🏏 Pakistan ne Test series jeet li, aur 🇵🇰 Makkah Pact ka ijlas Islamabad mein — aaj ka din bara hai."
 }
