@@ -1,79 +1,79 @@
 {
-  "updated_at": "2026-11-27T07:00:21+05:00",
+  "updated_at": "2026-11-28T07:01:02+05:00",
   "tech": [
     {
-      "source": "Reuters",
-      "summary": "Financial Times ki report ke mutabiq Nvidia ne Dell aur Supermicro jese manufacturing partners ko Malaysia, Singapore, Thailand aur Indonesia ko chips wale servers bhejne se rok diya. US ne 16 November ko naye export controls lagaye thay — ab in mulkon ko advanced AI chips ke liye licence chahiye, taake chips China na pahunchein. Fitch kehta hai Asia-Pacific mein data-center investment slow aur selective ho jayegi, aur Reuters ke mutabiq China ke Z.AI aur Moonshot AI ke flagship models delay ho sakte hain.",
-      "title": "Nvidia ne 4 Asian mulkon ko AI server shipments rok di — US chip curbs se Asia ka data-center boom slow hoga",
-      "url": "https://www.reuters.com/world/asia-pacific/us-chip-curbs-will-slow-asia-data-center-investment-fitch-says-2026-11-26/"
+      "source": "CNBC TV18",
+      "summary": "OpenAI CEO Sam Altman ne 25 November ko bataya ke company Private Inference test kar rahi hai — aik alpha feature jo prompts aur AI ke jawab ko us waqt bhi encrypted rakhta hai jab model un par kaam kar raha hota hai. Ye OpenAI ki Private Intelligence offering ka hissa hai, aur confidential computing istemal karta hai taake business ka sensitive data — finance, healthcare, legal — kisi ki nazar mein na aaye. Abhi sirf chhote se customer group ke saath test ho raha hai; models, pricing ya launch date ka elaan nahi hua.",
+      "title": "OpenAI ne Private Inference launch kar diya — aap ke prompts ab process hote hue bhi encrypted rahenge",
+      "url": "https://www.cnbctv18.com/technology/sam-altman-announces-openai-private-inference-whats-the-new-privacy-feature-and-how-does-it-work-20041890.htm"
+    },
+    {
+      "source": "TechCrunch",
+      "summary": "US Federal Communications Commission ne 25 November ko SpaceX ko Starmind naam ke orbital data center constellation ki mashroot ijazat de di — 10 lakh tak satellites jo khala mein AI compute karenge. Amazon, Viasat aur American Astronomical Society ne orbital debris aur research par asar ki wajah se mukhalfat ki thi, lekin FCC ne ijazat de di. Pehla satellite 2033 tak aur poora network 2040 tak deploy karna hoga. SpaceX ka kehna hai pehle demos 2027 mein shuru ho sakte hain.",
+      "title": "FCC ne SpaceX ko khala mein 10 lakh AI data centers ki ijazat de di — Starmind constellation",
+      "url": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/"
+    },
+    {
+      "source": "TechNode",
+      "summary": "Baidu ne ERNIE 5.5 Flash Preview ke weights 24-25 November ko release kar diye — 280 billion parameters wala mixture-of-experts model, jis mein se har token par sirf 14 billion active hote hain, aur context window 10 lakh tokens tak hai. Apache 2.0 licence ke tehat developers ise download kar ke apni infrastructure par chala sakte hain, SGLang aur vLLM ke through. Model coding, agent workflows aur 3D content ke liye target hai — lekin benchmarks abhi Baidu ke apne hain, independent verification baqi hai.",
+      "title": "Baidu ne ERNIE 5.5 Flash Preview ke weights khol diye — 280B model, Apache 2.0 licence, 1M-token context",
+      "url": "https://technode.com/2026/11/25/baidu-opens-ernie-5-5-flash-preview-weights-with-million-token-context/"
+    },
+    {
+      "source": "TechCrunch",
+      "summary": "Anthropic ne 23 November ko Claude Ship launch kiya — teen AI agents ka set jo GitHub pull requests ko review karta hai, failing CI checks aur merge conflicts fix karta hai, aur team ki likhi policy ke mutabiq routine changes ko approve bhi kar sakta hai. Code Review pehle se generally available tha; PR Steward aur Claude Approvals ab beta mein hain. Anthropic ke apne Claude Code team mein merged PRs June se September ke darmiyan dugne se zyada ho gaye, jabke reverts 40% se zyada kam hue. Filhal sirf Claude Team aur Enterprise plans ke liye hai.",
+      "title": "Anthropic ne Claude Ship launch kar diya — AI agents ab pull requests review, fix AUR approve bhi karenge",
+      "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/"
     },
     {
       "source": "Al Jazeera",
-      "summary": "Axios ne report kiya tha ke Anthropic ke andar ye soch aam hai ke kuch faislay superintelligent AI ko de dene chahiye. CEO Dario Amodei ne X par lambi post mein kaha: 'No, I do not believe that we should surrender human free will to AI systems' — governance AI ko dena 'a terrible idea' hai. Un ka kehna hai ke AI se kaam karwana aur AI ko hukoomat dena, do alag cheezein hain. Meta ke AI chief Alexandr Wang ne bhi society ki 'handover' ko reject kiya hai.",
-      "title": "Anthropic ke CEO Amodei: 'AI ko free will dena absurd hai' — Axios report ko kharij kar diya",
-      "url": "https://www.aljazeera.com/amp/economy/2026/11/26/anthropic-ceo-amodei-denies-wanting-humanity-to-surrender-free-will-to-ai"
+      "summary": "Nvidia ke board ne 23 November ko Jensen Huang ko president aur CEO ke tor par bahal kar diya — sirf 11 din baad jab unhon ne 12 November ko istifa diya tha. Board ne kaha ke US government ke senior officials se input ke baad un ki wapsi mein koi national security risk nahi. Khabar par Nvidia ke shares 33% se zyada barh gaye. Trump ne faisle ko saraha, jabke Congress mein kuch lawmakers ne abhi bhi sawalat uthaye hain — SEC aur DOJ ki investigations bhi chal rahi hain.",
+      "title": "Jensen Huang Nvidia ke CEO wapas — 11 din baad board ne unanimous vote se bahal kar diya, shares 33% upar",
+      "url": "https://www.aljazeera.com/economy/2026/11/23/nvidia-board-reinstates-jensen-huang-as-ceo"
     },
     {
-      "source": "DeepL",
-      "summary": "DeepL ne Tokyo mein apne pehle Unmute Summit par Aure v2 launch kiya — aik Voice AI model jo seedha speech se speech mein tarjuma karta hai, beech mein text ka step khatam kar ke. Company ke mutabiq translation delay 50% kam ho gaya hai, aur English-Japanese mein Google Gemini 3.5 Live Translate se 32% kam errors hain. Launch par 6 languages hain: English, German, French, Spanish, Japanese aur Korean. DeepL Voice ki usage aik saal mein 8x barh chuki hai.",
-      "title": "DeepL ne Aure v2 launch kar diya — bolte hue tarjuma ab 50% tez",
-      "url": "https://www.deepl.com/en/press-release/aure-v2"
-    },
-    {
-      "source": "Microsoft",
-      "summary": "Microsoft ne bataya ke open-source AI pentesting framework ARTEX ko Salt Typhoon, Crystal Typhoon, Onyx Sleet aur Pearl Sleet jese state-sponsored groups istemal kar rahe hain. ARTEX ke AI agents khud target dhoondhte hain, kamzori nikalte hain aur attack karte hain — kuch hamle minutes mein privileged access tak pahunch gaye. FBI ne 13 November ko warning di thi; framework ki 130 se zyada variants circulation mein hain.",
-      "title": "Microsoft: China aur North Korea ke hackers AI agent ARTEX se hamle kar rahe hain",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
-    },
-    {
-      "source": "Nature",
-      "summary": "Nature ki report ke mutabiq OpenAI ne 6 October ko 700 se zyada AI-written preprints release kiye, 300+ open maths problems solve karne ka dawa karte hue. Phir 20 November ko Anthropic ke mathematician Levent Alpöge ne Claude ke saath Riemann hypothesis ka proof announce kiya — duniya ke sab se mashhoor unsolved problems mein se aik. Nature likhta hai ye 'the end of mathematics as we know it' ho sakta hai. Peer review abhi baqi hai, aur aik survey mein 89% PhD students kehte hain ke AI un ki development kamzor karega.",
-      "title": "Nature: AI ne mathematics ko hila diya — Riemann hypothesis bhi 'solved', mathematicians pareshan",
-      "url": "https://www.nature.com/articles/d41586-026-03719-3"
-    },
-    {
-      "source": "CNBC",
-      "summary": "Xpeng ke co-president Brian Gu ne CNBC ko bataya ke un ka humanoid robot IRON commercial settings mein kamyab hone ke baad 1-2 saal mein gharon mein deploy ho sakta hai. IRON ki mass production January 2027 se shuru hogi, pehle quarter mein ye Xpeng ki stores mein assistant ke tor par train hoga, aur sales doosre quarter se shuru hongi. Robot mein 76 degrees of freedom aur 1,500 se zyada tactile sensors hain.",
-      "title": "Xpeng kehta hai humanoid robots 1-2 saal mein ghar ke kaam karenge — IRON ki mass production January se",
-      "url": "https://newsfilter.io/articles/robots-could-be-doing-household-chores-in-just-1-2-years-chinese-ev-firm-says-27ba6348b19a5b0fa2c94fc8b0ca9ffd"
+      "source": "Tech Times",
+      "summary": "Russia ke sab se bade bank Sber ne 26 November ko GigaChat 4 release kiya — 708 billion parameters wala open-weight model, MIT licence ke tehat, 10 lakh tokens ki context window ke saath. Sber ke apne numbers ke mutabiq SWE-bench Verified par 80.89% score hai, lekin DeepSWE coding test par sirf 35.40% — DeepSeek V4.1 Flash ke 74.34% ke muqable mein. Chhota 37B sibling noncommercial licence par hai, aur 708B chalane ke liye 16 H100 GPUs chahiye. Sber US sanctions ke tehat blocked hai, is liye download se pehle compliance check zaroori hai.",
+      "title": "Sber ne GigaChat 4 launch kar diya — 708B open-weight model, MIT licence, lekin coding scores mein bara gap",
+      "url": "https://www.techtimes.com/articles/331654/20261127/sber-releases-gigachat-4-1m-token-window-lists-35-coding-test-where-deepseek-gets-74.htm"
     }
   ],
   "pakistan": [
     {
       "source": "Dawn",
-      "summary": "Pakistan aaj se 2 din ke liye Makkah Defence Alliance ke top decision-making body — Strategic Political and Defence Committee — ka ijlas host kar raha hai. Teenon mulkon ke foreign aur defence ministers SOPs aur implementation mechanism final karenge. Defence Minister Khawaja Asif ne kaha ke Saudi Arabia par hamla Pakistan aur Turkiye par hamla samjha jayega, aur Saudi-Houthi conflict agenda par hoga. Alliance ka secretariat Riyadh mein hai.",
-      "title": "Makkah Pact: Pakistan, Saudi Arabia, Turkiye ke wuzara aaj Islamabad mein — 2 din ka ijlas shuru",
-      "url": "https://www.dawn.com/news/2047378/makkah-pact-nations-look-to-turn-pledges-into-action"
+      "summary": "Wazeer-e-Azam Shehbaz Sharif ne Omani safeer se mulaqat mein Pakistan-Oman taawun ko trade, investment, energy aur defence mein mazeed mazboot karne par zor diya. PM ne kaha ke taluqat mein positive momentum ko tangible results mein badalna hai. Alag se, PM ne PCSIR ko hidayat di ke wo research aur export growth mein apna kirdar barhaye — tamam laboratories ko international standards ke mutabiq accreditation hasil karni hogi, taake Pakistani products ki certification duniya bhar mein mani jaye.",
+      "title": "PM Shehbaz ne Oman ke saath taawun barhane par zor diya — trade, energy aur defence agenda par",
+      "url": "https://www.dawn.com/news/2047567"
     },
     {
       "source": "Dawn",
-      "summary": "Makkah Pact ke delegates ki aamad par Islamabad Capital Territory aur Rawalpindi mein aaj (27 November) local holiday ka elaan kar diya gaya. Margalla Hills ki Trail 3 aur Trail 5 band hain, metro bus service 26-28 November tak partially suspended hai, aur heavy traffic par pabandi hai. Army, Rangers aur 2,000 police officials security par tainat hain — lekin exams schedule ke mutabiq hongi.",
-      "title": "Islamabad aur Rawalpindi mein aaj public holiday — Makkah Pact wafd ki aamad par sakht security",
-      "url": "https://www.dawn.com/news/2047280"
+      "summary": "Foreign Office ne Juma ko kaha ke Libya ke qareeb migrant boat ke doobne ki khabron ki abhi koi independent verification nahi hui, aur Tripoli mein Pakistani embassy muamla 'actively pursue' kar rahi hai. Is haftay ki reports ke mutabiq Khyber Pakhtunkhwa ke Bajaur zila se kam az kam 25 afraad ke doobne ya lapata hone ka khadsha hai — boat 21 November ko Mediterranean mein doobi thi. Mutasireen ke khandanon ne agents se maloomat milne par ghaybana namaz-e-janaza bhi parhi.",
+      "title": "Libya boat haadsa: Foreign Office kehta hai abhi koi independent verification nahi — 25 Bajaur ke log lapata",
+      "url": "https://www.dawn.com/news/2047558"
     },
     {
       "source": "Dawn",
-      "summary": "PM Shehbaz Sharif ne Jamaat-i-Islami ki fuel subsidy recommendations par amal ke liye high-powered committee bana di. JI chief Hafiz Naeemur Rehman ke mutabiq petrol prices aur petroleum levy kam karne par agreement ho gaya hai — relief package mein ab 1,000cc tak ki gaariyan shamil hongi aur 12.5 acre tak ke kisan ko tractor ke liye diesel relief milega. Hafiz Naeem 29 November ko Minar-i-Pakistan par agla course of action batayenge.",
-      "title": "Petrol relief par PM-JI muahida — committee ban gayi, 1,000cc tak gaariyan aur kisan bhi shamil",
-      "url": "https://www.dawn.com/news/2047343/body-to-mull-fuel-relief-after-pm-ji-talks"
+      "summary": "Wazeer-e-Mansoobabandi Ahsan Iqbal ne Beijing mein China se Pakistani goods ke liye preferential zero-tariff access ki darkhwast ki — maqsad China ko annual exports $3 billion se barha kar $20-25 billion karna hai. Unhon ne Pakistan-China Knowledge Corridor ki bhi himayat mangi, jis mein 10 saal mein 10,000 Pakistani scholars ko PhD aur research ke mauqe milenge — AI, engineering aur biotechnology tarjeeh mein hain. CPEC ke doosre marhale mein industrial aur agricultural cooperation par focus hoga.",
+      "title": "Ahsan Iqbal ne China se zero-tariff access manga — exports $3bn se $20-25bn tak barhane ka target",
+      "url": "https://www.dawn.com/news/2047560"
     },
     {
       "source": "Dawn",
-      "summary": "PPP Chairman Bilawal Bhutto-Zardari ne Multan Press Club mein kaha ke PTI aik political reality hai aur use political reset process mein shamil karna chahiye. Unhon ne kaha ke PTI ko reserved seats ki wapsi aik confidence-building measure ho sakti hai, aur agar PTI agreement kare to PPP PM se governor's rule reverse karwane ki koshish karega. Unhon ne South Punjab province ko assemblies ki resolution se banane ki himayat bhi ki aur Maulana Fazlur Rehman ki alleged confinement ki mazammat ki.",
-      "title": "Bilawal: PTI 'political reality' hai — political reset mein shamil karna hoga",
-      "url": "https://www.dawn.com/news/2047371/pti-is-a-political-reality-says-bilawal"
+      "summary": "Pakistan ne International Atomic Energy Agency ke saath nuclear security mein taawun mazeed gehra karne ka azm zahir kiya, jab IAEA ke NSSC Network ki 15th annual meeting Islamabad mein 23-26 November ko khatm hui. Pakistan Nuclear Regulatory Authority ke headquarters par Pakistan-IAEA nuclear security taawun ke 20 saal manaye gaye, aur indigenous nuclear security technologies ki numaish bhi hui. Pakistan ne UNSC debate mein ye bhi kaha ke nuclear hathiyaron ke istemal ke faislay insani control mein rehne chahiye, AI ke hawale nahi.",
+      "title": "Pakistan aur IAEA ne nuclear security taawun gehra karne par ittefaq kiya — 20 saal ki sharakat ka jashn",
+      "url": "https://www.dawn.com/news/2047564"
     },
     {
       "source": "Dawn",
-      "summary": "Security forces ne 20-23 November ke darmiyan Balochistan mein 4 intelligence-based operations mein 12 India-sponsored terrorists ko halak kar diya, ISPR ne bataya. Nushki mein aik hideout par 8, Sibi mein 2, aur Panjgur aur Kech mein 2-2 terrorists mare gaye. ISPR ke mutabiq ye sab Fitna al-Hindustan se taluq rakhte thay. President Asif Ali Zardari ne security forces ki 'successful' operations ki tareef ki.",
-      "title": "Balochistan mein 4 IBOs: 12 terrorists halak — Nushki mein 8 mare gaye",
-      "url": "https://www.dawn.com/news/2047373/12-terrorists-killed-in-balochistan-ibos-ispr"
+      "summary": "SAMAJ ki nayi report ke mutabiq Pakistan ne 2006 mein marital rape exception khatam kar diya tha, lekin adalaton ne abhi tak tay nahi kiya ke shohar par biwi se zina-bil-jabr ka muqadma chal sakta hai ya nahi. August 2026 mein Lahore ki aik special court ne aik shohar ko 10 saal ki saza di thi — lekin ye sirf trial-level faisla hai, jabke 2025 mein Lahore High Court ne kaha tha ke shadi ke andar zabardasti rape nahi. Report mein legislators se mutalba hai ke shadi mein consent ko qanoon mein wazeh kiya jaye.",
+      "title": "Report: 20 saal baad bhi adalatein tay nahi kar sakin ke shohar par 'marital rape' ka muqadma chal sakta hai ya nahi",
+      "url": "https://www.dawn.com/news/2047555"
     },
     {
-      "source": "A-Sports",
-      "summary": "Pakistan ne Rawalpindi mein doosra Test 8 wickets se jeet kar Sri Lanka ke khilaf series apne naam kar li. Sirf 90 runs ka target 13 overs mein poora hua — Aamir Jamal 34 not out aur Azan Awais 32 not out rahe. Sri Lanka pehli innings mein sirf 98 par all out hui thi. Pehla Test draw hua tha. Ye Pakistan ki is World Test Championship cycle ki pehli series win hai — aur is saal ki pehli Test series win bhi.",
-      "title": "Pakistan ne Sri Lanka ko 8 wickets se hara kar Test series jeet li — saal ki pehli series win",
-      "url": "https://a-sports.tv/pakistan-crush-sri-lanka-in-second-test-to-win-series.amp"
+      "source": "Dawn",
+      "summary": "Pakistan Shaheens ne Doha mein Bangladesh A ko 5 wickets se hara kar ACC Men's Asia Cup Rising Stars Championship ke final mein jagah bana li. 233 runs ka target 45.2 overs mein poora hua — Hasan Nawaz (62) aur Shahzaib Khan (50) ne 110 runs ki partnership banai, jabke Sufyan Moqim ne 3 wickets liye. Bangladesh ki taraf se Shahadat Hossain ne naqabil-e-shikast 103 runs banaye. Defending champions Shaheens kal (Sunday) Sri Lanka A se final khelenge, jo India A ko hara kar aaye hain.",
+      "title": "Shaheens Asia Cup Rising Stars final mein — Bangladesh A ko 5 wickets se hara diya, kal Sri Lanka A se takra",
+      "url": "https://www.dawn.com/news/2047607/shaheens-beat-bangladesh-a-to-reach-asia-cup-rising-stars-final"
     }
   ]
 }
