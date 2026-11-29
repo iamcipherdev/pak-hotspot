@@ -1,79 +1,79 @@
 {
-  "updated_at": "2026-11-28T07:01:02+05:00",
+  "updated_at": "2026-11-29T07:01:27+05:00",
   "tech": [
     {
-      "source": "CNBC TV18",
-      "summary": "OpenAI CEO Sam Altman ne 25 November ko bataya ke company Private Inference test kar rahi hai — aik alpha feature jo prompts aur AI ke jawab ko us waqt bhi encrypted rakhta hai jab model un par kaam kar raha hota hai. Ye OpenAI ki Private Intelligence offering ka hissa hai, aur confidential computing istemal karta hai taake business ka sensitive data — finance, healthcare, legal — kisi ki nazar mein na aaye. Abhi sirf chhote se customer group ke saath test ho raha hai; models, pricing ya launch date ka elaan nahi hua.",
-      "title": "OpenAI ne Private Inference launch kar diya — aap ke prompts ab process hote hue bhi encrypted rahenge",
-      "url": "https://www.cnbctv18.com/technology/sam-altman-announces-openai-private-inference-whats-the-new-privacy-feature-and-how-does-it-work-20041890.htm"
+      "source": "GCN",
+      "summary": "Google DeepMind ne 24 November ko Humanity's First Exam (HFE) launch kiya — 544 aasan text aur image prompts ka benchmark jo ye check karta hai ke AI model aik sawal ka jawab har baar sahi de sakta hai ya nahi. Top 5 models single attempt par 96-98% score karte hain, lekin sakht 'family pass^4' scoring par un ka average sirf 85.6% reh gaya. GPT-6.2 Astra 92.4% ke saath pehle number par hai, Gemini 4 Neon 85.8% par. 74% ghaltiyan visual perception ki hain — cheezein ginne ya jagah pehchanne mein. 15 December tak Kaggle par hackathon chal raha hai.",
+      "title": "Google DeepMind ka 'Humanity's First Exam' — top AI models aasan sawalon par bhi phisal gaye",
+      "url": "https://gcn.com/google-deepmind-launches-humanity-first-exam/23561/"
     },
     {
-      "source": "TechCrunch",
-      "summary": "US Federal Communications Commission ne 25 November ko SpaceX ko Starmind naam ke orbital data center constellation ki mashroot ijazat de di — 10 lakh tak satellites jo khala mein AI compute karenge. Amazon, Viasat aur American Astronomical Society ne orbital debris aur research par asar ki wajah se mukhalfat ki thi, lekin FCC ne ijazat de di. Pehla satellite 2033 tak aur poora network 2040 tak deploy karna hoga. SpaceX ka kehna hai pehle demos 2027 mein shuru ho sakte hain.",
-      "title": "FCC ne SpaceX ko khala mein 10 lakh AI data centers ki ijazat de di — Starmind constellation",
-      "url": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/"
+      "source": "TechSpot",
+      "summary": "Bankruptcy mein phansi Character.AI 1 December ko auction mein 21 million se zyada US accounts ki private chat history bechna chahti hai — jin mein 2.1 million accounts nabalighon ke hain. 42 states ke attorneys general ne Delaware court se sale rokne ko kaha hai, kyun ke buyer ko company ki privacy policy manne ya users ko data delete karne ka mauqa dene ki koi shart nahi. Aik hi bidder hai — Smirks and Pangs Acquisition LLC, jo auction se aik din pehle bani thi — jis ne $10 million ki offer di hai.",
+      "title": "Character.AI apne users ki private chats bechna chahta hai — 42 states ne rokne ki koshish ki",
+      "url": "https://www.techspot.com/news/114731-42-state-attorneys-general-move-block-characterai-sale.html"
     },
     {
-      "source": "TechNode",
-      "summary": "Baidu ne ERNIE 5.5 Flash Preview ke weights 24-25 November ko release kar diye — 280 billion parameters wala mixture-of-experts model, jis mein se har token par sirf 14 billion active hote hain, aur context window 10 lakh tokens tak hai. Apache 2.0 licence ke tehat developers ise download kar ke apni infrastructure par chala sakte hain, SGLang aur vLLM ke through. Model coding, agent workflows aur 3D content ke liye target hai — lekin benchmarks abhi Baidu ke apne hain, independent verification baqi hai.",
-      "title": "Baidu ne ERNIE 5.5 Flash Preview ke weights khol diye — 280B model, Apache 2.0 licence, 1M-token context",
-      "url": "https://technode.com/2026/11/25/baidu-opens-ernie-5-5-flash-preview-weights-with-million-token-context/"
+      "source": "The Decoder",
+      "summary": "UK House of Commons ki Business, Innovation, Science and Trade Committee ne 27 November ko Anthropic ko letter likh kar METR ki safety report ka unredacted version manga hai, 4 December tak jawab chahiye. METR ne 5 November ki report mein kaha tha ke Anthropic ki AI R&D 1.3 se 3 guna tez ho sakti hai aur koi clear rukawat nazar nahi aati — lekin Anthropic ne publish karne se pehle report ka 'most informative' evidence redact kar diya tha. Committee ye bhi janna chahti hai ke redactions kyun ki gayin.",
+      "title": "UK Parliament ne Anthropic se METR safety report ka poora version manga — 4 December deadline",
+      "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/"
     },
     {
-      "source": "TechCrunch",
-      "summary": "Anthropic ne 23 November ko Claude Ship launch kiya — teen AI agents ka set jo GitHub pull requests ko review karta hai, failing CI checks aur merge conflicts fix karta hai, aur team ki likhi policy ke mutabiq routine changes ko approve bhi kar sakta hai. Code Review pehle se generally available tha; PR Steward aur Claude Approvals ab beta mein hain. Anthropic ke apne Claude Code team mein merged PRs June se September ke darmiyan dugne se zyada ho gaye, jabke reverts 40% se zyada kam hue. Filhal sirf Claude Team aur Enterprise plans ke liye hai.",
-      "title": "Anthropic ne Claude Ship launch kar diya — AI agents ab pull requests review, fix AUR approve bhi karenge",
-      "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/"
+      "source": "NVIDIA Newsroom",
+      "summary": "Nvidia ke board ne 23 November ko Jensen Huang ko president aur CEO ke tor par unanimously wapas bahaal kar diya — 12 November ko un ke istife ke sirf 11 din baad. Board ne kaha ke faisla US government ke senior levels se input ke baad hua aur un ki wapsi se national security ko koi khatra nahi. Huang par aik shakhs se taluq ka ilzaam tha jisay US officials Chinese intelligence se jora hua samajhte hain; independent investigation abhi bhi jaari hai. Stock pre-market mein 29% upar gaya, aur Huang ko 1-3 December ko Congress ke samne pesh hona hai.",
+      "title": "Nvidia ne Jensen Huang ko sirf 11 din baad CEO wapas bana diya",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director/"
     },
     {
-      "source": "Al Jazeera",
-      "summary": "Nvidia ke board ne 23 November ko Jensen Huang ko president aur CEO ke tor par bahal kar diya — sirf 11 din baad jab unhon ne 12 November ko istifa diya tha. Board ne kaha ke US government ke senior officials se input ke baad un ki wapsi mein koi national security risk nahi. Khabar par Nvidia ke shares 33% se zyada barh gaye. Trump ne faisle ko saraha, jabke Congress mein kuch lawmakers ne abhi bhi sawalat uthaye hain — SEC aur DOJ ki investigations bhi chal rahi hain.",
-      "title": "Jensen Huang Nvidia ke CEO wapas — 11 din baad board ne unanimous vote se bahal kar diya, shares 33% upar",
-      "url": "https://www.aljazeera.com/economy/2026/11/23/nvidia-board-reinstates-jensen-huang-as-ceo"
+      "source": "Reuters",
+      "summary": "Bank of England ne 26 November ki Financial Stability Report mein khabardar kiya hai ke AI data centers ke liye borrowing itni barh gayi hai ke ye global financial system ke liye khatra ban rahi hai. Hyperscalers is saal $305 billion se zyada ke bonds issue karenge — global investment-grade issuance ka taqreeban 8%. Hyperscalers ke qarze aur off-balance-sheet commitments mila kar $4 trillion se zyada hain, aur Bank ne is financing ko 'complex, circular and opaque' qarar diya hai.",
+      "title": "Bank of England: AI ke liye qarza $305 billion tak — financial stability ko khatra",
+      "url": "https://www.lse.co.uk/news/bank-of-england-sees-growing-financial-risks-as-ai-borrowing-surges-ib6emac9jqden7q.html"
     },
     {
-      "source": "Tech Times",
-      "summary": "Russia ke sab se bade bank Sber ne 26 November ko GigaChat 4 release kiya — 708 billion parameters wala open-weight model, MIT licence ke tehat, 10 lakh tokens ki context window ke saath. Sber ke apne numbers ke mutabiq SWE-bench Verified par 80.89% score hai, lekin DeepSWE coding test par sirf 35.40% — DeepSeek V4.1 Flash ke 74.34% ke muqable mein. Chhota 37B sibling noncommercial licence par hai, aur 708B chalane ke liye 16 H100 GPUs chahiye. Sber US sanctions ke tehat blocked hai, is liye download se pehle compliance check zaroori hai.",
-      "title": "Sber ne GigaChat 4 launch kar diya — 708B open-weight model, MIT licence, lekin coding scores mein bara gap",
-      "url": "https://www.techtimes.com/articles/331654/20261127/sber-releases-gigachat-4-1m-token-window-lists-35-coding-test-where-deepseek-gets-74.htm"
+      "source": "PR Newswire",
+      "summary": "DeepL ne 26 November ko Tokyo mein apne pehle Unmute Summit par Aure v2 launch kar diya — aik voice AI translation model jo bolti hui zuban ko seedha tarjuma shuda awaz mein badal deta hai, beech mein transcription aur alag translation steps ke baghair. Company ke mutabiq median translation delay pehle model se 50% kam hai. Ye 6 languages mein live hai — English, German, French, Spanish, Japanese aur Korean — aur DeepL Voice customers ke liye automatically on hai. Performance ke numbers DeepL ke apne internal tests se hain.",
+      "title": "DeepL Aure v2: live voice translation ab 50% tez — speech-to-speech, aik hi step mein",
+      "url": "https://www.prnewswire.com/news-releases/deepl-introduces-aure-v2-its-fastest-voice-ai-translation-model-302950629.html"
     }
   ],
   "pakistan": [
     {
       "source": "Dawn",
-      "summary": "Wazeer-e-Azam Shehbaz Sharif ne Omani safeer se mulaqat mein Pakistan-Oman taawun ko trade, investment, energy aur defence mein mazeed mazboot karne par zor diya. PM ne kaha ke taluqat mein positive momentum ko tangible results mein badalna hai. Alag se, PM ne PCSIR ko hidayat di ke wo research aur export growth mein apna kirdar barhaye — tamam laboratories ko international standards ke mutabiq accreditation hasil karni hogi, taake Pakistani products ki certification duniya bhar mein mani jaye.",
-      "title": "PM Shehbaz ne Oman ke saath taawun barhane par zor diya — trade, energy aur defence agenda par",
-      "url": "https://www.dawn.com/news/2047567"
+      "summary": "Wazeer-e-Azam Shehbaz Sharif aur Chief of Defence Forces Field Marshal Asim Munir ne 28 November ko SUPARCO headquarters se Pakistan ke pehle astronaut Wing Commander Muhammad Zeeshan Ali se live baat ki, jo China ke Tiangong space station par hain. Zeeshan Ali ne kaha ke 400 kilometre upar, 7.9 kilometre per second ki raftaar se Pakistan ki numaindagi karna un ke liye bohat bara aizaz hai. Wo payload specialist ke tor par 5 se 10 din station par rahenge aur microalgae aur quinoa seeds par experiments karenge.",
+      "title": "PM Shehbaz aur Field Marshal Munir ne khala mein Zeeshan Ali se baat ki — '240 million Pakistanis ko fakhr hai'",
+      "url": "https://www.dawn.com/news/2047663/pm-shehbaz-cdf-munir-speak-with-pakistani-astronaut-aboard-chinas-tiangong-space-station"
     },
     {
       "source": "Dawn",
-      "summary": "Foreign Office ne Juma ko kaha ke Libya ke qareeb migrant boat ke doobne ki khabron ki abhi koi independent verification nahi hui, aur Tripoli mein Pakistani embassy muamla 'actively pursue' kar rahi hai. Is haftay ki reports ke mutabiq Khyber Pakhtunkhwa ke Bajaur zila se kam az kam 25 afraad ke doobne ya lapata hone ka khadsha hai — boat 21 November ko Mediterranean mein doobi thi. Mutasireen ke khandanon ne agents se maloomat milne par ghaybana namaz-e-janaza bhi parhi.",
-      "title": "Libya boat haadsa: Foreign Office kehta hai abhi koi independent verification nahi — 25 Bajaur ke log lapata",
-      "url": "https://www.dawn.com/news/2047558"
+      "summary": "Karachi ke Baloch Colony area mein 25 November ko girne wali 6-manzila under-construction imarat ke malbe se mazeed 5 lashain milne ke baad halakaton ki tadaad 13 ho gayi hai; 4 afraad abhi bhi laapata hain. Imarat ghair-qanooni tor par residential plot par ban rahi thi — 6 extra floors shamil the. Waqe ke baad Karachi bhar mein 516 ghair-qanooni imaraton ke khilaf action liya gaya, SBCA chief ko hata diya gaya, aur malik, builder, architect aur thekedaron ke khilaf FIR darj hui.",
+      "title": "Karachi Baloch Colony imarat haadsa: halakaton ki tadaad 13, 4 laapata — 516 ghair-qanooni imaratein seal",
+      "url": "https://www.dawn.com/news/2047801"
     },
     {
       "source": "Dawn",
-      "summary": "Wazeer-e-Mansoobabandi Ahsan Iqbal ne Beijing mein China se Pakistani goods ke liye preferential zero-tariff access ki darkhwast ki — maqsad China ko annual exports $3 billion se barha kar $20-25 billion karna hai. Unhon ne Pakistan-China Knowledge Corridor ki bhi himayat mangi, jis mein 10 saal mein 10,000 Pakistani scholars ko PhD aur research ke mauqe milenge — AI, engineering aur biotechnology tarjeeh mein hain. CPEC ke doosre marhale mein industrial aur agricultural cooperation par focus hoga.",
-      "title": "Ahsan Iqbal ne China se zero-tariff access manga — exports $3bn se $20-25bn tak barhane ka target",
-      "url": "https://www.dawn.com/news/2047560"
+      "summary": "Capital Development Authority ne 28 November ko JUI-F chief Maulana Fazlur Rehman ki Islamabad rehaishgah seal kar di, kyun ke property ke registered malik Amanullah ko foreign national qarar de kar un ka CNIC cancel kar diya gaya. G-6/4 mein waqeh 1,200-square-yard ghar ki title transfer 27 November ke order se cancel hui; family ko 30 minute mein ghar khali karne ko kaha gaya. JUI-F ne Fazl ke bete ki giraftari ka daawa kiya, lekin Islamabad police ne is ki tardid ki.",
+      "title": "CDA ne Maulana Fazlur Rehman ki Islamabad rehaishgah seal kar di — malik ka CNIC cancel",
+      "url": "https://www.dawn.com/news/2047652/cda-orders-sealing-of-fazls-islamabad-residence-after-foreign-owners-cnic-cancelled"
     },
     {
       "source": "Dawn",
-      "summary": "Pakistan ne International Atomic Energy Agency ke saath nuclear security mein taawun mazeed gehra karne ka azm zahir kiya, jab IAEA ke NSSC Network ki 15th annual meeting Islamabad mein 23-26 November ko khatm hui. Pakistan Nuclear Regulatory Authority ke headquarters par Pakistan-IAEA nuclear security taawun ke 20 saal manaye gaye, aur indigenous nuclear security technologies ki numaish bhi hui. Pakistan ne UNSC debate mein ye bhi kaha ke nuclear hathiyaron ke istemal ke faislay insani control mein rehne chahiye, AI ke hawale nahi.",
-      "title": "Pakistan aur IAEA ne nuclear security taawun gehra karne par ittefaq kiya — 20 saal ki sharakat ka jashn",
-      "url": "https://www.dawn.com/news/2047564"
+      "summary": "Pakistan, Saudi Arabia aur Turkiye ki Makkah alliance ki doosri Strategic Political and Defence Committee meeting 27-28 November ko Islamabad mein hui, jis mein pehli baar Yemen ki Houthi militia ko Saudi Arabia ke liye khatra qarar diya gaya aur un ke hamlon ki shadeed muzammat ki gayi. Teeno mulkon ne diplomacy aur de-escalation par zor diya, lekin troop deployment ya joint military response ka koi naya faisla nahi hua. Isi haftay Turkiye ke sadar Erdogan ne defence pact ki ratification mukammal kar di.",
+      "title": "Makkah alliance ne pehli baar Houthis ko Saudi Arabia ke liye 'khatra' qarar de diya",
+      "url": "https://www.dawn.com/news/2047570"
     },
     {
       "source": "Dawn",
-      "summary": "SAMAJ ki nayi report ke mutabiq Pakistan ne 2006 mein marital rape exception khatam kar diya tha, lekin adalaton ne abhi tak tay nahi kiya ke shohar par biwi se zina-bil-jabr ka muqadma chal sakta hai ya nahi. August 2026 mein Lahore ki aik special court ne aik shohar ko 10 saal ki saza di thi — lekin ye sirf trial-level faisla hai, jabke 2025 mein Lahore High Court ne kaha tha ke shadi ke andar zabardasti rape nahi. Report mein legislators se mutalba hai ke shadi mein consent ko qanoon mein wazeh kiya jaye.",
-      "title": "Report: 20 saal baad bhi adalatein tay nahi kar sakin ke shohar par 'marital rape' ka muqadma chal sakta hai ya nahi",
-      "url": "https://www.dawn.com/news/2047555"
+      "summary": "Pakistan Telecommunication Authority ne 28 November ko elaan kiya ke SEA-ME-WE 5 (SMW5) international submarine cable ki kharabi durust kar di gayi hai aur mulk bhar mein internet services normal ho gayi hain. Cable mein 18 November ko Pakistan ke sahil se taqreeban 11 kilometre door fault aaya tha, jis se internet slow aur connectivity mein masail hue. Repair Transworld Associates aur international SMW5 consortium ki coordination se 6 December ki expected deadline se pehle mukammal hui.",
+      "title": "Pakistan ka internet normal ho gaya — SEA-ME-WE 5 cable ki kharabi durust",
+      "url": "https://www.dawn.com/news/2047668/pta-says-submarine-cable-fault-fixed-internet-services-return-to-normal"
     },
     {
-      "source": "Dawn",
-      "summary": "Pakistan Shaheens ne Doha mein Bangladesh A ko 5 wickets se hara kar ACC Men's Asia Cup Rising Stars Championship ke final mein jagah bana li. 233 runs ka target 45.2 overs mein poora hua — Hasan Nawaz (62) aur Shahzaib Khan (50) ne 110 runs ki partnership banai, jabke Sufyan Moqim ne 3 wickets liye. Bangladesh ki taraf se Shahadat Hossain ne naqabil-e-shikast 103 runs banaye. Defending champions Shaheens kal (Sunday) Sri Lanka A se final khelenge, jo India A ko hara kar aaye hain.",
-      "title": "Shaheens Asia Cup Rising Stars final mein — Bangladesh A ko 5 wickets se hara diya, kal Sri Lanka A se takra",
-      "url": "https://www.dawn.com/news/2047607/shaheens-beat-bangladesh-a-to-reach-asia-cup-rising-stars-final"
+      "source": "ProPakistani",
+      "summary": "Zong ko Digital Economy Enhancement Project (DEEP) ke tehet Pakistan ki National Unified Super App banane ka mandate mil gaya hai — aik hi secure platform par 100 se zyada federal ministries aur departments ki services. App mein NADRA digital identity, payments, secure messaging aur AI-based services hongi, aur ye Alibaba aur China Mobile ki technical support se banegi. Abhi tak launch date ya pehli services ki list ka elaan nahi hua.",
+      "title": "Zong banayega Pakistan ki National Super App — 100+ sarkari services aik hi app mein",
+      "url": "https://propakistani.pk/2026/11/27/zong-wins-landmark-mandate-to-power-pakistans-digital-and-intelligent-transformation-through-national-unified-super-app/"
     }
   ]
 }

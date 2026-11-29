@@ -1,86 +1,86 @@
 {
   "poll": {
-    "q": "FCC ne SpaceX ko khala mein 10 lakh AI data centers ki ijazat de di — aap kya kehte hain, ye future hai ya pagalpan?",
+    "q": "Pakistan ka pehla astronaut khala mein — aap ke liye is ka matlab kya hai?",
     "options": [
-      "🚀 Future hai — khala hi agla data center hai",
-      "🤔 Acha idea, lekin 10 lakh satellites zyada hain",
-      "🛰️ Debris ka khatra — pehle zameen sambhalo",
-      "🙅 Pagalpan hai — ye kabhi nahi banega"
+      "🚀 Historic moment — Pakistan space age mein aa gaya",
+      "🔬 Science par investment barhni chahiye, ye sirf shuruaat ho",
+      "🇵🇰 Fakhr hai, lekin zameen ke masail bhi hal karo",
+      "🤷 Sirf aik symbolic trip hai, zyada farq nahi parega"
     ]
   },
   "stories": {
-    "https://www.cnbctv18.com/technology/sam-altman-announces-openai-private-inference-whats-the-new-privacy-feature-and-how-does-it-work-20041890.htm": {
-      "what": "OpenAI ne Private Inference test karna shuru kar diya hai — prompts aur AI ke jawab us waqt bhi encrypted rehte hain jab model un par kaam kar raha hota hai. Ye Private Intelligence offering ka hissa hai, confidential computing par bana hai, aur abhi sirf chhote customer group ke saath alpha mein hai.",
-      "why": "Ab tak AI companies kehte the ke aap ka data process hone ke baad delete ho jata hai — lekin process hote hue wo khula hota tha. Banks, hospitals aur law firms ke liye yehi gap sab se bara masla tha. OpenAI ab wo gap band karne ki koshish kar raha hai, taake sensitive kaam bhi frontier models par ho sake.",
-      "next": "Dekhna ye hai ke performance overhead kitna hai, kaun se models support karte hain, aur pricing kya hogi — in teenon ke baghair ye feature sirf aik press release hi rahega.",
-      "take": "Meri take: Ye sahi direction hai, lekin abhi sirf wada hai. 'Confidential computing' sunne mein bohat acha lagta hai, magar jab tak independent audit aur real pricing samne na aaye, banks apna data OpenAI ko dene se pehle do baar sochenge. Privacy ka asal test trust nahi, verification hai."
+    "https://gcn.com/google-deepmind-launches-humanity-first-exam/23561/": {
+      "what": "Google DeepMind ne Humanity's First Exam launch kiya — 544 aasan prompts ka benchmark jo ye check karta hai ke AI model har baar sahi jawab de sakta hai ya nahi. Top models single attempt par 96-98% score karte hain, lekin sakht scoring par average sirf 85.6% reh gaya.",
+      "why": "Ab tak benchmarks sirf ye batate the ke AI mushkil sawal hal kar sakta hai ya nahi. HFE pehli baar ye measure kar raha hai ke AI roz-marra ke kaam mein kitna bharosemand hai — aur jawab ye hai ke itna nahi jitna hum samajhte the. 74% ghaltiyan dekhne-samajhne ki hain, sochne ki nahi.",
+      "next": "Kaggle hackathon 15 December tak chalega — dekhna ye hai ke community kin aasan sawalon se models ko phansati hai, aur agle saal ke models is gap ko kitna band karte hain.",
+      "take": "Meri take: Ye benchmark AI industry ke liye aik thappad hai. Hum 'AGI aa gaya' ke naray lagate hain, lekin model abhi bhi tasveer mein cheezein ginne mein ghalti karta hai. Reliability hi asal product hai — jo model har baar sahi kaam kare, wo hi jeetega, chahe wo sab se smart na ho."
     },
-    "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/": {
-      "what": "FCC ne SpaceX ko Starmind ki mashroot ijazat de di — khala mein 10 lakh tak satellites jo AI data centers ka kaam karenge. Pehla satellite 2033 tak, poora network 2040 tak. Amazon aur astronomers ne debris aur research par asar ki wajah se mukhalfat ki thi.",
-      "why": "Zameen par data centers ke liye bijli, zameen aur cooling ka masla barhta ja raha hai — 10 US states mein voters ne data center projects ko reject bhi kar diya. Musk ka jawab hai: data center hi khala mein bhej do, jahan solar energy muft hai aur cooling ka masla nahi.",
-      "next": "SpaceX ko pehle ye sabit karna hai ke satellite mein chips ko thanda kaise rakhenge aur launch cost itni kam kaise hogi ke ye economics sense kare. Pehle demos 2027 mein expected hain.",
-      "take": "Meri take: Idea sci-fi lagta hai, lekin FCC ki ijazat se ye ab sirf idea nahi raha. Phir bhi — 10 lakh satellites? Aaj poori duniya mein 17,000 satellites hain. Ye number itna bara hai ke ya to ye AI infrastructure ki sab se bari jeet hogi, ya orbital debris ki sab se bari galti. Dono mein se aik to hoga."
+    "https://www.techspot.com/news/114731-42-state-attorneys-general-move-block-characterai-sale.html": {
+      "what": "Bankruptcy mein phansi Character.AI 1 December ko auction mein 21 million se zyada US accounts ki private chat history bechna chahti hai — jin mein 2.1 million nabalighon ke hain. 42 states ke attorneys general ne court se sale rokne ko kaha hai.",
+      "why": "AI companion apps par logon ne saal bhar ki sab se private baatein ki hain — mental health, relationships, sab kuch. Ab wo data company ka 'asset' ban gaya hai, aur buyer ko na privacy policy manni hai na delete requests honor karni hain. Ye privacy ka sab se bara test case hai.",
+      "next": "Court 3-4 December ko sale hearing karega. Faisla ye tay karega ke kya bankruptcy ke zariye privacy ke waade toray ja sakte hain — is ka asar har AI app par parega.",
+      "take": "Meri take: Ye waqayi darawna hai. Aap ne aik app ko apni zindagi ki sab se private baatein batayein, aur ab wo data $10 million mein bik raha hai — aik aisi company ko jo auction se aik din pehle bani thi. Agar ye sale ho gayi, to har AI app ke 'we never sell your data' waade ki koi value nahi rahegi."
     },
-    "https://technode.com/2026/11/25/baidu-opens-ernie-5-5-flash-preview-weights-with-million-token-context/": {
-      "what": "Baidu ne ERNIE 5.5 Flash Preview ke weights Apache 2.0 licence par release kar diye — 280B parameters, sirf 14B active per token, aur 1 million tokens ki context window. Developers ise download kar ke apne servers par chala sakte hain.",
-      "why": "China ke labs ab open-weight race mein full speed hain: pehle DeepSeek, phir GLM, ab ERNIE. Apache 2.0 licence ka matlab hai commercial use bhi free — Baidu chahta hai ke developers us ka model apnaye, us ki cloud par nahi, apni marzi se.",
-      "next": "Asal test independent benchmarks honge — Baidu ke apne numbers par bharosa nahi karna chahiye. Aur ye bhi dekhna hai ke final ERNIE 5.5 Flash release bhi Apache 2.0 par aata hai ya licence wapas le li jati hai.",
-      "take": "Meri take: Open-weight models ki race mein China ab sirf peeche nahi, aage nikalne ki koshish kar raha hai. 280B model free mein milna chhoti baat nahi — lekin yaad rakho, 'free' model ka matlab ye nahi ke chalana bhi free hai. 14B active bhi kafi heavy hai, aur GPU bill aap ka hi hoga."
+    "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/": {
+      "what": "UK Parliament ki committee ne Anthropic se METR safety report ka poora, unredacted version manga hai — 4 December tak jawab chahiye. METR ne kaha tha ke Anthropic ki AI R&D 1.3 se 3 guna tez ho sakti hai, lekin company ne report ka sab se important evidence redact kar diya.",
+      "why": "AI labs khud kehte hain ke safety transparency zaroori hai, lekin jab independent evaluator un ke andar ja kar report likhta hai to us ka sab se ahem hissa kaat diya jata hai. Parliament ab ye dekhna chahti hai ke andar asal mein kya hai.",
+      "next": "4 December ko pata chalega ke Anthropic poora report deta hai ya phir ye ladai lambi hoti hai. Jo bhi ho, is se AI safety reporting ke rules badal sakte hain.",
+      "take": "Meri take: Agar safety report mein se safety ka evidence hi nikaal do, to wo report nahi, PR hai. Anthropic ko samajhna chahiye ke redaction se shak barhta hai, kam nahi hota. Parliament ka sawal bilkul sahi hai — agar kuch chhupane ko nahi, to dikhao."
     },
-    "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/": {
-      "what": "Anthropic ne Claude Ship launch kiya — teen AI agents jo GitHub pull requests ko review karte hain, CI failures aur merge conflicts fix karte hain, aur team ki policy ke mutabiq routine changes ko approve bhi kar sakte hain. Code Review GA hai, baqi do beta mein.",
-      "why": "AI coding tools ne code likhne ki speed 10x kar di, lekin review ki speed wahi purani hai — bottleneck ban gaya. Anthropic ka jawab: review aur approval bhi AI ko de do. Un ke apne team mein merged PRs dugne ho gaye aur reverts 40% kam hue.",
-      "next": "Sab se bara sawal trust ka hai: kya teams waqai AI ko merge ka button denge? Anthropic khud kehta hai pehle observe-only mode mein chalao. Pehle 6 mahine batayenge ke ye productivity hai ya aik bara security incident ka intezar.",
-      "take": "Meri take: Code likhwana aasan tha, us ki zimmedari lena mushkil hai. Jab AI approve kare aur production crash ho, to zimmedar kaun? 'AI ne approve kiya tha' koi jawab nahi hai. Ye tool sirf un teams ke liye hai jin ki policy file itni sakht ho ke AI ko bhi pata ho kahan rukna hai — aur aisi policy likhna khud aik kaam hai."
+    "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director/": {
+      "what": "Nvidia ke board ne Jensen Huang ko 11 din baad CEO wapas bana diya. Huang ne 12 November ko istifa diya tha, aur board ne pehle kaha tha ke wo wapas nahi aayenge — phir unanimous vote se unhein bahaal kar diya. Stock pre-market mein 29% upar gaya.",
+      "why": "Ye corporate governance ki history ke sab se ajeeb 11 din hain. Board ne pehle istifa qabool kiya, phir U-turn liya — US government ke input aur investors ke pressure ke baad. Investigation abhi bhi jaari hai, aur Huang ko December mein Congress ke samne pesh hona hai.",
+      "next": "Huang ko 1 December ko House committees aur 3 December ko Senate ke samne pesh hona hai — export controls aur China se mutaliq sawalat honge. Board ne chief compliance officer ki talash bhi shuru kar di hai.",
+      "take": "Meri take: Ye boardroom drama nahi, aik lesson hai — aik company jo aik hi shakhs par itni depend ho ke us ke baghair $1.5 trillion market value ghaib ho jaye, wo company nahi, cult hai. Huang wapas aa gaye, lekin Nvidia ko succession plan ki zaroorat ab koi nahi bhoolega."
     },
-    "https://www.aljazeera.com/economy/2026/11/23/nvidia-board-reinstates-jensen-huang-as-ceo": {
-      "what": "Nvidia ke board ne Jensen Huang ko 11 din baad CEO wapas bana diya — 12 November ko istife ke baad. Board ne kaha US government se input ke baad wapsi mein koi national security risk nahi. Khabar par shares 33% barh gaye.",
-      "why": "Huang ke baghair Nvidia ne $1.5 trillion market value kho di thi — board ko samajh aa gaya ke company aik shakhs ke baghair nahi chal sakti. Trump ne bhi board meeting mein 'represent' hone ka dawa kiya aur faisle ko saraha. Ye corporate governance ki kitaab mein sab se ajeeb chapter hai.",
-      "next": "SEC aur DOJ ki investigations abhi chal rahi hain, aur Congress ke sawalat baqi hain. Huang wapas aaye hain, lekin ye kahani khatm nahi hui — agli earnings aur investigation updates batayengi ke board ne sahi faisla kiya ya nahi.",
-      "take": "Meri take: Ye drama dikhata hai ke AI industry mein founder itna powerful ho gaya hai ke board bhi us ke samne bebas hai. 11 din mein istifa, phir wapsi — aur stock ne dono taraf react kiya. Investors ke liye sabak: Nvidia sirf chips ki company nahi, Jensen Huang ki company hai. Ye strength bhi hai, aur sab se bara risk bhi."
+    "https://www.lse.co.uk/news/bank-of-england-sees-growing-financial-risks-as-ai-borrowing-surges-ib6emac9jqden7q.html": {
+      "what": "Bank of England ne khabardar kiya hai ke AI data centers ke liye borrowing itni barh gayi hai ke ye global financial system ke liye khatra hai. Hyperscalers is saal $305 billion se zyada ke bonds issue karenge, aur un ke qarze aur commitments mila kar $4 trillion se zyada hain.",
+      "why": "AI boom ka aik bara hissa qarze par chal raha hai — aur Bank ke mutabiq ye financing 'complex, circular and opaque' hai, matlab companies aik doosre ko paisa de kar aik doosre ki growth dikha rahi hain. Agar AI se expected profits na aaye, to ye stress sirf tech tak mehdood nahi rahega.",
+      "next": "Dekhna ye hai ke regulators is par kya action lete hain, aur hyperscalers ki agle saal ki bond issuance kitni hoti hai. Ye 2026 ki sab se bari economic kahani ban sakti hai.",
+      "take": "Meri take: Har boom mein koi na koi kehta hai 'is baar farq hai' — aur har baar qarza hi wohi purana khel hota hai. AI real hai, lekin $4 trillion ka leverage real risk bhi hai. Jo log sirf AI ki taqat dekh rahe hain, unhein ye bhi dekhna chahiye ke is ki buniyad kitni mazboot hai."
     },
-    "https://www.techtimes.com/articles/331654/20261127/sber-releases-gigachat-4-1m-token-window-lists-35-coding-test-where-deepseek-gets-74.htm": {
-      "what": "Sber ne GigaChat 4 release kiya — 708B parameters, MIT licence, 1M-token context. Lekin apne hi numbers ke mutabiq DeepSWE coding test par sirf 35.40% — DeepSeek V4.1 Flash ke 74.34% ke muqable mein. 708B chalane ke liye 16 H100 GPUs chahiye.",
-      "why": "Sber ne khud apni kamzoriyan table mein dikhayi — ye honesty launch announcements mein nahi milti. Lekin asal sawal ye hai: 1M-token context ka faida kya jab model coding mein aadha score kare? Context window bara hona aur use samajhna, do alag cheezein hain.",
-      "next": "Independent benchmarks ka intezar hai — Sber ke apne numbers par koi faisla nahi karna chahiye. Aur US users ke liye sanctions ka sawal bhi hai: Sber blocked entity hai, download se pehle legal check lazmi hai.",
-      "take": "Meri take: MIT licence par 708B model milna bari baat hai, lekin 'bara model' ka matlab 'acha model' nahi hota. Sber ne benchmarks mein khud apni haar dikha di — is honesty ki tareef banti hai. Lekin practical baat ye hai: jo model 16 H100 mangta hai aur coding mein DeepSeek se aadha hai, wo zyada tar developers ke liye sirf aik headline hai, tool nahi."
+    "https://www.prnewswire.com/news-releases/deepl-introduces-aure-v2-its-fastest-voice-ai-translation-model-302950629.html": {
+      "what": "DeepL ne Aure v2 launch kar diya — aik voice translation model jo bolti hui zuban ko seedha tarjuma shuda awaz mein badal deta hai, beech ke steps ke baghair. Company ke mutabiq delay pehle model se 50% kam hai, aur ye 6 languages mein DeepL Voice customers ke liye live hai.",
+      "why": "Live translation ka asal masla accuracy nahi, delay hai — jab tarjuma 5 second baad aaye to baat-cheet natural nahi rehti. Aure v2 teen steps ko aik model mein mila kar is delay ko aadha karne ka daawa karta hai.",
+      "next": "Asal test real meetings mein hoga — DeepL ke apne benchmarks par bharosa nahi karna chahiye. Agar delay waqayi itna kam hai, to ye multilingual meetings ke liye game-changer hai.",
+      "take": "Meri take: Ye woh feature hai jo demo mein kamaal aur real life mein 'meh' ho sakta hai. Phir bhi direction sahi hai — translation ko invisible banana hi asal goal hai. Aur aik cheez: DeepL ne ye model sirf 15 din mein Aure ke baad launch kiya, matlab AI race mein ab haftay bhi saal lagte hain."
     },
-    "https://www.dawn.com/news/2047567": {
-      "what": "PM Shehbaz Sharif ne Omani safeer se mulaqat mein Pakistan-Oman taawun ko trade, investment, energy aur defence mein barhane par zor diya. Alag se PM ne PCSIR ko hidayat di ke wo export growth mein kirdar barhaye aur tamam labs international accreditation hasil karein.",
-      "why": "Oman ke saath taluqat purane aur mazboot hain, lekin trade abhi bhi potential se kam hai. PCSIR ki baat is liye ahem hai: Pakistani products ko duniya mein bechne ke liye internationally-recognised certification chahiye — bina is ke exports hamesha sasti qeemat par bikengi.",
-      "next": "Dekhna ye hai ke PCSIR ki accreditation ka kaam kab shuru hota hai, aur Oman ke saath 'tangible results' ki baat sirf bayan tak rehti hai ya koi deal bhi hoti hai.",
-      "take": "Meri take: Har mulaqat mein 'taawun barhane' ki baat hoti hai, lekin asal sawal ye hai ke is baar kya alag hoga? PCSIR ki accreditation wali hidayat achi hai — ye woh kaam hai jo 10 saal pehle ho jana chahiye tha. Export tabhi barhega jab hamari labs ki report duniya mane, warna hum hamesha kachha maal bechte rahenge."
+    "https://www.dawn.com/news/2047663/pm-shehbaz-cdf-munir-speak-with-pakistani-astronaut-aboard-chinas-tiangong-space-station": {
+      "what": "PM Shehbaz Sharif aur Field Marshal Asim Munir ne SUPARCO se Pakistan ke pehle astronaut Zeeshan Ali se live baat ki. Zeeshan Ali 400 kilometre upar Tiangong space station par hain, aur 5 se 10 din wahan rahenge — microalgae aur quinoa par experiments karenge.",
+      "why": "Ye sirf aik space trip nahi hai — Pakistan pehli baar human spaceflight club mein shamil hua hai, aur wo bhi China ke saath partnership mein. PM ne kaha ke ye 240 million Pakistanis ke liye fakhr ka lamha hai, aur naujawanon ke liye science ki taraf aik 'beacon of light' hai.",
+      "next": "Zeeshan Ali Shenzhou-23 crew ke saath wapas aayenge. Asal sawal ye hai ke kya Pakistan is momentum ko apni space programme mein real investment mein badlega, ya ye aik photo-op reh jayega.",
+      "take": "Meri take: Aaj ka din waqayi historic hai — pehla Pakistani khala mein, aur wo bhi live baat kar raha hai. Lekin khushi ke saath aik sawal bhi hai: jab tak hum apne bachon ko science parhane aur research fund karne mein serious nahi hote, aik astronaut se doosra astronaut nahi banega. Zeeshan Ali ne darwaza khola hai, ab humein us se guzarna hai."
     },
-    "https://www.dawn.com/news/2047558": {
-      "what": "Foreign Office ne kaha ke Libya ke qareeb migrant boat ke doobne ki khabron ki abhi koi independent verification nahi hui — Tripoli mein embassy muamla pursue kar rahi hai. Reports ke mutabiq Bajaur se kam az kam 25 log lapata hain; boat 21 November ko doobi thi.",
-      "why": "Ye kahani har saal repeat hoti hai: naujawan Europe ke sapne mein agents ko lakhon de kar samundar mein jaan daal dete hain. April mein bhi 80 se zyada migrants lapata hue the, jin mein 20 Pakistani the. FIA crackdown karta hai, lekin agents ka network phir bhi chal raha hai.",
-      "next": "Embassy ki verification ka intezar hai — families ko sach janne ka haq hai. Aur asal sawal ye hai ke human smuggling ke agents par kab koi permanent rok lagegi, sirf haadse ke baad crackdown nahi.",
-      "take": "Meri take: 25 families ne ghaybana janaza parh liya, aur hukoomat abhi 'verify' kar rahi hai. Ye sirf aik haadsa nahi, aik system ki nakami hai — jab tak gaon mein rozgar nahi, log samundar mein jaan lagate rahenge. Agents ko pakarna zaroori hai, lekin asal ilaaj ye hai ke naujawan ko ghar par koi raasta nazar aaye."
+    "https://www.dawn.com/news/2047801": {
+      "what": "Karachi ke Baloch Colony mein girne wali 6-manzila under-construction imarat se 5 mazeed lashain mili hain — halakaton ki tadaad 13 ho gayi, 4 afraad abhi laapata hain. Imarat ghair-qanooni tor par residential plot par ban rahi thi. Waqe ke baad 516 ghair-qanooni imaraton ke khilaf action liya gaya.",
+      "why": "Ye aik haadsa nahi, aik system ki nakami hai. Imarat ko basement + ground + 1 floor ki approval thi, lekin 6 extra floors bana diye gaye — aur kisi ne roka nahi. SBCA chief hata diya gaya, 16 officers suspend hue, lekin ye sab haadse ke baad hua.",
+      "next": "Rescue operation abhi jaari hai, 4 laapata afraad ki talash hai. FIR mein malik, builder, architect aur thekedar nominated hain. Asal test ye hai ke kya action sirf is haadse tak mehdood rahega ya Karachi ki ghair-qanooni construction ka asal ilaj hoga.",
+      "take": "Meri take: 13 log mar gaye, aur hum phir wohi purani kahani sun rahe hain — action, suspension, FIR. Lekin asal sawal ye hai: 6 extra floors bante hue koi inspector kahan tha? Jab tak ghair-qanooni construction par rishwat ka system khatam nahi hota, ye list har saal lambi hoti rahegi. 516 imaratein seal karna action nahi, admission hai ke system pehle se fail tha."
     },
-    "https://www.dawn.com/news/2047560": {
-      "what": "Ahsan Iqbal ne Beijing mein China se Pakistani goods ke liye zero-tariff access manga — exports $3bn se $20-25bn tak barhane ka target. Pakistan-China Knowledge Corridor ke liye bhi himayat mangi: 10 saal mein 10,000 scholars ko PhD aur research ke mauqe, AI aur engineering tarjeeh mein.",
-      "why": "China duniya ka sab se bara importer hai — $3 trillion saalana. Pakistan ki exports China ko sirf $3bn hain, jabke imports is se kai guna zyada. Zero-tariff access ka matlab hai hamari cheezein Chinese market mein muqabla kar sakein. Knowledge Corridor ka matlab hai ke agli nasal ke researchers China se seekh kar wapas aayein.",
-      "next": "China ki taraf se jawab abhi baqi hai. Aur asal test ye hoga ke Pakistan ke paas bechne ke liye kya hai — zero tariff ka faida sirf tab hai jab hamari industry woh cheezein bana sake jo China khareedna chahe.",
-      "take": "Meri take: $3bn se $25bn ka target sunne mein bohat acha lagta hai, lekin ye 8x jump hai — sirf tariff se nahi, industry se hoga. Agar hamari factories wahi purani cheezein banati rahin to zero tariff bhi kuch nahi dega. Knowledge Corridor wala hissa sab se ahem hai: 10,000 scholars agar wapas aakar kaam karein to ye deal asal mein kaam ki hai, warna ye sirf aik aur MoU hai."
+    "https://www.dawn.com/news/2047652/cda-orders-sealing-of-fazls-islamabad-residence-after-foreign-owners-cnic-cancelled": {
+      "what": "CDA ne JUI-F chief Maulana Fazlur Rehman ki Islamabad rehaishgah seal kar di, kyun ke property ke malik Amanullah ko foreign national qarar de kar un ka CNIC cancel kar diya gaya. Family ko 30 minute mein ghar khali karne ko kaha gaya. JUI-F ne Fazl ke bete ki giraftari ka daawa kiya, police ne tardid ki.",
+      "why": "Ye sirf aik property ka masla nahi — ye hukumat aur JUI-F ke darmiyan barhti hui kashidgi ka taza tareen chapter hai. Fazl ne haal hi mein hukumat ke khilaf sakht bayanat diye the, aur ab un ke ghar par action hua hai. Timing par sawal uthna lazmi hai.",
+      "next": "Bilawal Bhutto ne DPM Dar se is raid aur family ke saath salook ka review karne ko kaha hai. Dekhna ye hai ke ye muamla adalat mein jata hai ya siyasi sulah-safai hoti hai.",
+      "take": "Meri take: CNIC cancel karna aur ghar seal karna — agar ye sab qanooni hai to theek hai, lekin timing aur tareeqa dono par sawal banta hai. 30 minute mein family ko ghar se nikalna, wo bhi aik siyasi mukhalif ke ghar se, ye qanoon se zyada message lagta hai. Qanoon sab par barabar lagna chahiye, warna ye insaaf nahi, dabao hai."
     },
-    "https://www.dawn.com/news/2047564": {
-      "what": "Pakistan aur IAEA ne nuclear security taawun gehra karne par ittefaq kiya — NSSC Network ki 15th annual meeting Islamabad mein khatm hui. PNRA headquarters par 20 saal ki Pakistan-IAEA sharakat manai gayi, aur indigenous nuclear security technologies ki numaish hui. Pakistan ne UNSC mein kaha ke nuclear faislay insani control mein rehne chahiye, AI ke hawale nahi.",
-      "why": "Pakistan ke liye IAEA ke saath ye taawun sirf technical nahi, diplomatic bhi hai — ye dikhata hai ke Pakistan ka nuclear programme responsible aur transparent hai. Aur AI ko nuclear command se door rakhne ki baat aaj ki duniya mein bohat ahem hai, jab AI har jagah ghus raha hai.",
-      "next": "Is taawun se Pakistan ki nuclear security training aur technology mein mazeed behtari expected hai. UNSC mein Pakistan ka stance — AI ko nuclear faislon se door rakho — agle saalon mein aik bari global debate banega.",
-      "take": "Meri take: Ye khabar kam log parhte hain, lekin is ki ahmiyat bari hai. Pakistan ne duniya ko kaha: nuclear button AI ke hawale nahi hoga. Aik aise waqt mein jab har company AI ko har faisla dene par tuli hai, ye woh line hai jo kisi ko bhi cross nahi karni chahiye. Is par Pakistan ka stance bilkul sahi hai."
+    "https://www.dawn.com/news/2047570": {
+      "what": "Pakistan, Saudi Arabia aur Turkiye ki Makkah alliance ki meeting Islamabad mein hui, jis mein pehli baar Houthi militia ko Saudi Arabia ke liye khatra qarar diya gaya. Teeno mulkon ne diplomacy par zor diya, lekin troop deployment ka koi naya faisla nahi hua. Turkiye ke sadar Erdogan ne pact ki ratification mukammal kar di.",
+      "why": "Ye alliance August mein bana tha — 'aik par hamla, sab par hamla' ka waada. Ab pehli baar is ne kisi khaas group ko naam le kar khatra kaha hai, jo is ke iradon ko zyada wazeh karta hai. Lekin sath hi ye bhi wazeh hai ke teeno mulk jung nahi, diplomacy chahte hain.",
+      "next": "Alliance ka secretariat Riyadh mein functional ho raha hai. Asal test tab hoga jab Saudi Arabia par agla bara hamla ho — kya alliance sirf bayan dega ya asal mein kuch karega?",
+      "take": "Meri take: Alliance ki taqat us ke waade mein hai, aur us ki kamzori bhi usi mein. 'Sab aik hain' kehna aasan hai, lekin jab asal faisla karna pare to har mulk apne mafaad pehle dekhta hai. Phir bhi, teeno mulkon ka aik table par baithna khud aik message hai — aur is dafa message Houthis ko bhi mil gaya hoga."
     },
-    "https://www.dawn.com/news/2047555": {
-      "what": "SAMAJ ki report ke mutabiq Pakistan ne 2006 mein marital rape exception khatam kar diya tha, lekin adalaton ne abhi tak tay nahi kiya ke shohar par biwi se zina-bil-jabr ka muqadma chal sakta hai ya nahi. August 2026 mein Lahore court ne aik shohar ko 10 saal ki saza di, lekin 2025 mein Lahore High Court ne kaha tha ke shadi mein zabardasti rape nahi. Report legislators se consent ko qanoon mein wazeh karne ka mutalba karti hai.",
-      "why": "Qanoon mein exception khatam ho gaya, lekin adalaton ke faislay aik doosre se takra rahe hain — trial court saza deta hai, High Court kehta hai rape nahi. Is confusion ka nuksan un auraton ko hota hai jo insaaf ke liye aati hain. WHO ke mutabiq Pakistan mein lifetime intimate partner violence 24.8% hai.",
-      "next": "Report ka mutalba hai ke parliament shadi mein consent ko qanoon mein wazeh kare. Jab tak qanoon wazeh nahi hota, har case mein judge ki apni interpretation chalegi — aur insaaf lottery ban jayega.",
-      "take": "Meri take: Ye woh khabar hai jo parh kar khamoshi chha jati hai. 20 saal ho gaye qanoon badle hue, aur abhi tak ye tay nahi ke shadi ke andar zabardasti jurm hai ya nahi? Ye qanoon ki nakami nahi, himmat ki kami hai. Aur sath wali khabar — har chhathi aurat ki shadi bachpan mein — ye dono mil kar batati hain ke auraton ke huqooq par sirf qanoon banana kafi nahi, us par amal bhi chahiye."
+    "https://www.dawn.com/news/2047668/pta-says-submarine-cable-fault-fixed-internet-services-return-to-normal": {
+      "what": "PTA ne elaan kiya ke SEA-ME-WE 5 submarine cable ki kharabi durust ho gayi hai aur Pakistan bhar mein internet services normal ho gayi hain. Fault 18 November ko sahil se 11 kilometre door aaya tha, aur repair 6 December ki deadline se pehle mukammal hui.",
+      "why": "10 din tak Pakistan ka internet slow raha — freelancers, students, businesses sab mutasir hue. Aik cable ki kharabi se poora mulk mutasir hona ye batata hai ke hamari internet infrastructure kitni fragile hai.",
+      "next": "PTA ne kaha hai ke services normal hain. Asal sawal ye hai ke kya is dafa koi backup plan banega, ya agle fault par phir wohi 10 din ki takleef hogi.",
+      "take": "Meri take: Internet wapas aana achi khabar hai, lekin 10 din ki takleef ko bhoolna nahi chahiye. Aik mulk jis ki economy freelancers aur IT exports par chal rahi hai, wo aik cable par depend nahi reh sakta. PTA ko ab ye batana chahiye ke agla fault aaye to plan B kya hai — warna ye khabar har saal dohrani paregi."
     },
-    "https://www.dawn.com/news/2047607/shaheens-beat-bangladesh-a-to-reach-asia-cup-rising-stars-final": {
-      "what": "Pakistan Shaheens ne Doha mein Bangladesh A ko 5 wickets se hara kar Asia Cup Rising Stars final mein jagah bana li. Hasan Nawaz (62) aur Shahzaib Khan (50) ne 110 runs ki partnership banai, Sufyan Moqim ne 3 wickets liye. Kal (Sunday) final mein Sri Lanka A se takra hoga.",
-      "why": "Shaheens defending champions hain, aur semi-final mein dono openers jaldi out hone ke baad bhi team ne chase poora kiya — yehi woh temperament hai jo young players ko senior team ke liye tayyar karta hai. Hasan Nawaz ka all-round performance (62 runs + 2 wickets) khaas tha.",
-      "next": "Final kal dopahar 3 baje PKT, Sri Lanka A ke khilaf — Sri Lanka ne India A ko hara kar final mein jagah banai hai. Jeet gaye to title defend ho jayega.",
-      "take": "Meri take: Shaheens ka ye run sirf aik tournament nahi, Pakistan cricket ki pipeline ka test hai. Hasan Nawaz aur Sufyan Moqim jese larke agar aise pressure chases jeetna seekh lein to senior team ki middle-order ki pareshani khatm ho sakti hai. Kal ka final dekho — Sri Lanka A ne India A ko 318 chase kar ke haraya hai, halka mat lena."
+    "https://propakistani.pk/2026/11/27/zong-wins-landmark-mandate-to-power-pakistans-digital-and-intelligent-transformation-through-national-unified-super-app/": {
+      "what": "Zong ko Pakistan ki National Unified Super App banane ka mandate mil gaya hai — aik hi platform par 100 se zyada federal services, NADRA identity, payments aur AI services ke saath. Ye DEEP programme ke tehet banegi, Alibaba aur China Mobile ki support se.",
+      "why": "Har sarkari kaam ke liye alag portal, alag app, alag line — ye Pakistan ki digital zindagi ki sab se bari pareshani hai. Aik super app is ko khatam kar sakta hai, agar waqayi kaam kare to. Lekin abhi tak na launch date hai, na pehli services ki list.",
+      "next": "Dekhna ye hai ke app kab launch hoti hai aur pehle kin services ke saath aati hai. Data kahan store hoga aur kis ki access hogi — ye sawal bhi abhi unanswered hai.",
+      "take": "Meri take: Idea bohat acha hai, lekin Pakistan mein sarkari apps ki history achi nahi hai — bade elaan, phir aik aadhi kaam karne wali app. Zong ke paas infrastructure hai, lekin asal test ye hoga ke kya app waqayi aik aam aadmi ke liye aasan hogi, ya sirf aik aur press release. Main umeed karta hoon ke pehli wali ho."
     }
   },
-  "mood": "🚀 SpaceX khala mein data center bana raha hai, aur 🏏 Shaheens final mein — aaj ka din sci-fi aur cricket, dono ka hai."
+  "mood": "🚀 Pehla Pakistani astronaut khala mein, aur internet bhi wapas — aaj ka mood: upar dekhna, neeche sudharna."
 }
