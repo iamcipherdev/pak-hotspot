@@ -1,79 +1,79 @@
 {
-  "updated_at": "2026-11-29T07:01:27+05:00",
+  "updated_at": "2026-11-30T07:01:26+05:00",
   "tech": [
     {
-      "source": "GCN",
-      "summary": "Google DeepMind ne 24 November ko Humanity's First Exam (HFE) launch kiya — 544 aasan text aur image prompts ka benchmark jo ye check karta hai ke AI model aik sawal ka jawab har baar sahi de sakta hai ya nahi. Top 5 models single attempt par 96-98% score karte hain, lekin sakht 'family pass^4' scoring par un ka average sirf 85.6% reh gaya. GPT-6.2 Astra 92.4% ke saath pehle number par hai, Gemini 4 Neon 85.8% par. 74% ghaltiyan visual perception ki hain — cheezein ginne ya jagah pehchanne mein. 15 December tak Kaggle par hackathon chal raha hai.",
-      "title": "Google DeepMind ka 'Humanity's First Exam' — top AI models aasan sawalon par bhi phisal gaye",
-      "url": "https://gcn.com/google-deepmind-launches-humanity-first-exam/23561/"
+      "source": "Al Jazeera",
+      "summary": "OpenAI ne California federal court mein Apple ke khilaf counterclaims file kar diye — ilzaam hai ke Apple ne us ke trade secrets churaye aur hardware suppliers par dabao daal kar OpenAI ke AI devices ka kaam roka. Apple ne July mein OpenAI par case kiya tha ke us ke do ex-employees secrets le kar gaye. OpenAI kehta hai Apple employees ko 'trap' karta hai — personal iCloud aur iMessage par kaam karwa kar, phir jaane par data wapas lene nahi deta. Apple ne ilzaam ko 'distraction' kaha. Dono ne jury trial manga hai; asal case ki hearing July 2027 mein hai.",
+      "title": "OpenAI ne Apple par ulta case kar diya — trade secrets aur suppliers ka jhagda",
+      "url": "https://www.aljazeera.com/amp/economy/2026/11/27/openai-countersues-apple-over-trade-secrets-as-ai-race-heats-up"
     },
     {
-      "source": "TechSpot",
-      "summary": "Bankruptcy mein phansi Character.AI 1 December ko auction mein 21 million se zyada US accounts ki private chat history bechna chahti hai — jin mein 2.1 million accounts nabalighon ke hain. 42 states ke attorneys general ne Delaware court se sale rokne ko kaha hai, kyun ke buyer ko company ki privacy policy manne ya users ko data delete karne ka mauqa dene ki koi shart nahi. Aik hi bidder hai — Smirks and Pangs Acquisition LLC, jo auction se aik din pehle bani thi — jis ne $10 million ki offer di hai.",
-      "title": "Character.AI apne users ki private chats bechna chahta hai — 42 states ne rokne ki koshish ki",
-      "url": "https://www.techspot.com/news/114731-42-state-attorneys-general-move-block-characterai-sale.html"
+      "source": "PYMNTS",
+      "summary": "Google DeepMind ke naye chief Koray Kavukcuoglu ne Financial Times ko bataya ke 'recursive self-improvement' — AI systems ka khud apni development mein madad karna — Gemini models ki recent capability jump aur tez release cycle ki wajah hai. Pichle kuch mahino mein chaar naye Gemini variants aaye: Argon, Carbon, Hydrogen aur Neon. Kavukcuoglu ne kaha AGI ab bhi DeepMind ka 'north star' hai, lekin human oversight kabhi poori tarah khatam nahi hogi — 'rogue superintelligence' ka khadsha ab bhi hai.",
+      "title": "DeepMind kehta hai AI ab khud ko behtar bana raha hai — Gemini ki raftaar ka raaz",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/google-says-self-improvement-driving-ai-advances/"
     },
     {
-      "source": "The Decoder",
-      "summary": "UK House of Commons ki Business, Innovation, Science and Trade Committee ne 27 November ko Anthropic ko letter likh kar METR ki safety report ka unredacted version manga hai, 4 December tak jawab chahiye. METR ne 5 November ki report mein kaha tha ke Anthropic ki AI R&D 1.3 se 3 guna tez ho sakti hai aur koi clear rukawat nazar nahi aati — lekin Anthropic ne publish karne se pehle report ka 'most informative' evidence redact kar diya tha. Committee ye bhi janna chahti hai ke redactions kyun ki gayin.",
-      "title": "UK Parliament ne Anthropic se METR safety report ka poora version manga — 4 December deadline",
-      "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/"
+      "source": "Wikipedia",
+      "summary": "Anthropic ke mathematician Levent Alpöge ne 20 November ko daawa kiya ke unhon ne Claude ke saath mil kar Riemann Hypothesis ka proof dhoond liya — 1859 se hal na hone wala maths ka sab se bara masla. Proof Lean programming language mein hai, taqreeban 17 million lines ka. Independent checks mein Andrew Sutherland aur Lean FRO / Mathlib Initiative ne proof ko correct qarar diya hai, lekin mathematicians ne abhi tak poora proof samjha nahi hai — aur 250,000 pages wali baat khud Alpöge ne mazaaq batayi.",
+      "title": "Claude ki madad se 167 saal purana Riemann Hypothesis hal? Mathematicians hairan",
+      "url": "https://en.wikipedia.org/wiki/Alp%C3%B6ge_proof_of_the_Riemann_hypothesis"
     },
     {
-      "source": "NVIDIA Newsroom",
-      "summary": "Nvidia ke board ne 23 November ko Jensen Huang ko president aur CEO ke tor par unanimously wapas bahaal kar diya — 12 November ko un ke istife ke sirf 11 din baad. Board ne kaha ke faisla US government ke senior levels se input ke baad hua aur un ki wapsi se national security ko koi khatra nahi. Huang par aik shakhs se taluq ka ilzaam tha jisay US officials Chinese intelligence se jora hua samajhte hain; independent investigation abhi bhi jaari hai. Stock pre-market mein 29% upar gaya, aur Huang ko 1-3 December ko Congress ke samne pesh hona hai.",
-      "title": "Nvidia ne Jensen Huang ko sirf 11 din baad CEO wapas bana diya",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director/"
+      "source": "Nasdaq",
+      "summary": "Claude banane wali Anthropic ne Nasdaq par record IPO kiya — $83 per share par $81.3 billion raise, tareekh ka sab se bara IPO. Shares $111.50 par khule, 34% upar, company ki value taqreeban $2 trillion ho gayi. Lekin khushi zyada der nahi chali: aadhe ghante mein share $97 par aa gaya, aur agle din $88 tak gir gaya. Phir bhi company ki Q3 revenue 1,127% barh kar $17 billion hui, aur run-rate $81 billion tak pahunch gaya hai.",
+      "title": "Anthropic ka IPO: $2 trillion valuation, 34% pop — phir aadhi kamai gayab",
+      "url": "https://www.nasdaq.com/articles/anthropic-stock-already-gave-back-most-its-ipo-pop-heres-why-im-buyer"
     },
     {
-      "source": "Reuters",
-      "summary": "Bank of England ne 26 November ki Financial Stability Report mein khabardar kiya hai ke AI data centers ke liye borrowing itni barh gayi hai ke ye global financial system ke liye khatra ban rahi hai. Hyperscalers is saal $305 billion se zyada ke bonds issue karenge — global investment-grade issuance ka taqreeban 8%. Hyperscalers ke qarze aur off-balance-sheet commitments mila kar $4 trillion se zyada hain, aur Bank ne is financing ko 'complex, circular and opaque' qarar diya hai.",
-      "title": "Bank of England: AI ke liye qarza $305 billion tak — financial stability ko khatra",
-      "url": "https://www.lse.co.uk/news/bank-of-england-sees-growing-financial-risks-as-ai-borrowing-surges-ib6emac9jqden7q.html"
+      "source": "Business Standard",
+      "summary": "President Donald Trump ne kaha hai ke SEC Chairman Paul Atkins jald 'Super Intelligence' term ko laazmi kar denge — un ke mutabiq 'AI' ki jagah yehi sahi lafz hai. September mein unhon ne executive order sign kiya tha jis mein federal agencies ko 'Super Intelligence' aur 'SI' istemal karne ka hukum diya gaya. SEC ne abhi koi formal rule announce nahi kiya, aur binding requirement ke liye rulemaking process se guzarna parega — jismein First Amendment par litigation ka risk bhi hai.",
+      "title": "Trump kehte hain SEC 'AI' ki jagah 'Super Intelligence' laazmi karegi",
+      "url": "https://www.business-standard.com/world-news/sec-plans-to-mandate-use-of-super-intelligence-term-for-ai-says-trump-126112900115_1.html"
     },
     {
-      "source": "PR Newswire",
-      "summary": "DeepL ne 26 November ko Tokyo mein apne pehle Unmute Summit par Aure v2 launch kar diya — aik voice AI translation model jo bolti hui zuban ko seedha tarjuma shuda awaz mein badal deta hai, beech mein transcription aur alag translation steps ke baghair. Company ke mutabiq median translation delay pehle model se 50% kam hai. Ye 6 languages mein live hai — English, German, French, Spanish, Japanese aur Korean — aur DeepL Voice customers ke liye automatically on hai. Performance ke numbers DeepL ke apne internal tests se hain.",
-      "title": "DeepL Aure v2: live voice translation ab 50% tez — speech-to-speech, aik hi step mein",
-      "url": "https://www.prnewswire.com/news-releases/deepl-introduces-aure-v2-its-fastest-voice-ai-translation-model-302950629.html"
+      "source": "SXF Brief",
+      "summary": "Naye OS-Omni benchmark ne 300 computer-use tasks par AI agents ko test kiya — Windows, Ubuntu, macOS, iOS, Android aur web par. Claude Opus 5.5 ne average 68.5% score kiya, jab ke human reference 77.3% tha. Linux par agents insaanon se bhi behtar rahe, lekin iOS aur macOS par best scores human level se 25 percentage points se zyada peeche hain. Matlab: agent har platform par aik jesa kaam nahi karta — jis device par deploy karna hai, usi par test karo.",
+      "title": "OS-Omni benchmark: AI agents Linux par tez, iPhone/Mac par abhi peeche",
+      "url": "https://sxf.si/brief/"
     }
   ],
   "pakistan": [
     {
       "source": "Dawn",
-      "summary": "Wazeer-e-Azam Shehbaz Sharif aur Chief of Defence Forces Field Marshal Asim Munir ne 28 November ko SUPARCO headquarters se Pakistan ke pehle astronaut Wing Commander Muhammad Zeeshan Ali se live baat ki, jo China ke Tiangong space station par hain. Zeeshan Ali ne kaha ke 400 kilometre upar, 7.9 kilometre per second ki raftaar se Pakistan ki numaindagi karna un ke liye bohat bara aizaz hai. Wo payload specialist ke tor par 5 se 10 din station par rahenge aur microalgae aur quinoa seeds par experiments karenge.",
-      "title": "PM Shehbaz aur Field Marshal Munir ne khala mein Zeeshan Ali se baat ki — '240 million Pakistanis ko fakhr hai'",
-      "url": "https://www.dawn.com/news/2047663/pm-shehbaz-cdf-munir-speak-with-pakistani-astronaut-aboard-chinas-tiangong-space-station"
+      "summary": "Pakistan ne Saudi Arabia ki difa mazboot karne ke liye apne fauji dastay bhej diye hain — ISPR ke mutabiq deployment 'emerging security concerns' ke darmiyan Kingdom ki defensive capabilities barhayegi. Hafta ko send-off ceremony mein Wazir-e-Difa Khawaja Asif aur Saudi safeer mojood the. PM Shehbaz Sharif ne zor diya ke Makkah Joint Defence Agreement 'kisi mulk ke khilaf nahi' aur sirf difai hai. Saudi-led coalition ne kaha Houthis maan jayein to Yemen jang 'kal hi' khatam ho sakti hai.",
+      "title": "Pakistani fauj Saudi Arabia rawana — Makkah pact ke tehat difa mazboot",
+      "url": "https://www.dawn.com/news/2048025"
     },
     {
       "source": "Dawn",
-      "summary": "Karachi ke Baloch Colony area mein 25 November ko girne wali 6-manzila under-construction imarat ke malbe se mazeed 5 lashain milne ke baad halakaton ki tadaad 13 ho gayi hai; 4 afraad abhi bhi laapata hain. Imarat ghair-qanooni tor par residential plot par ban rahi thi — 6 extra floors shamil the. Waqe ke baad Karachi bhar mein 516 ghair-qanooni imaraton ke khilaf action liya gaya, SBCA chief ko hata diya gaya, aur malik, builder, architect aur thekedaron ke khilaf FIR darj hui.",
-      "title": "Karachi Baloch Colony imarat haadsa: halakaton ki tadaad 13, 4 laapata — 516 ghair-qanooni imaratein seal",
-      "url": "https://www.dawn.com/news/2047801"
+      "summary": "PPP Chairman Bilawal Bhutto-Zardari ne National Party ke wafad se mulaqat kar ke naye administrative units par referendum ke khilaf himayat mangi — un ka moqaf hai ke naye soobe referendum se nahi, Aaeen ke tareeqe se banne chahiye, jis mein mutalqa soobon ki razamandi lazmi hai. PPP ke Nayyar Bukhari ne kaha hukumat ne masla 'mishandle' kiya, aur Nawaz Sharif ki khamoshi par sawal uthaye. Masla kal se shuru hone wale National Assembly session mein bhi aane ka imkaan hai.",
+      "title": "Bilawal ne naye soobon par referendum ke khilaf National Party ki himayat mangi",
+      "url": "https://www.dawn.com/news/print/2048015"
     },
     {
       "source": "Dawn",
-      "summary": "Capital Development Authority ne 28 November ko JUI-F chief Maulana Fazlur Rehman ki Islamabad rehaishgah seal kar di, kyun ke property ke registered malik Amanullah ko foreign national qarar de kar un ka CNIC cancel kar diya gaya. G-6/4 mein waqeh 1,200-square-yard ghar ki title transfer 27 November ke order se cancel hui; family ko 30 minute mein ghar khali karne ko kaha gaya. JUI-F ne Fazl ke bete ki giraftari ka daawa kiya, lekin Islamabad police ne is ki tardid ki.",
-      "title": "CDA ne Maulana Fazlur Rehman ki Islamabad rehaishgah seal kar di — malik ka CNIC cancel",
-      "url": "https://www.dawn.com/news/2047652/cda-orders-sealing-of-fazls-islamabad-residence-after-foreign-owners-cnic-cancelled"
+      "summary": "Wazir-e-Khazana Muhammad Aurangzeb ne bataya ke freelancers ki export earnings pehle 4 mahino mein 47% barh kar taqreeban $760 million ho gayi — October mein aik mahine ka record $210 million kamaya. Unhon ne kaha IT exports $100 billion tak ja sakti hain; FY26 mein IT exports record $4.6 billion aur freelancers ne $1.76 billion kamaye. Saylani IT Park ki inauguration par unhon ne kaha naujawanon ko sirf naukri nahi, skills chahiye — aur AI ke daur mein cyber threats se bhi khabardar kiya.",
+      "title": "Freelancers ne 4 mahine mein $760 million kamaye — IT exports ka $100bn target",
+      "url": "https://www.dawn.com/news/print/2048013"
+    },
+    {
+      "source": "Geo Super",
+      "summary": "Pakistan Shaheens ACC Men's Asia Cup Rising Stars 2026 ka final Sri Lanka A se aik wicket se haar gaye — 217 ka target Sri Lanka ne 220-9 bana kar jeet liya, Nishan Madushka ke 87 runs ki badolat. Shaheens poora tournament unbeaten rahe the, sirf final haara. PCB Chairman Mohsin Naqvi ne Doha mein team ki performance par Rs 5 crore ka cash reward announce kar diya: 'Hum apne larkon par fakhar karte hain.'",
+      "title": "Shaheens final ek wicket se haare — phir bhi Naqvi ne Rs 5 crore inaam de diya",
+      "url": "https://www.geosuper.tv/latest/61676-mohsin-naqvi-announces-pkr-5-crore-reward-for-pakistan-shaheens"
     },
     {
       "source": "Dawn",
-      "summary": "Pakistan, Saudi Arabia aur Turkiye ki Makkah alliance ki doosri Strategic Political and Defence Committee meeting 27-28 November ko Islamabad mein hui, jis mein pehli baar Yemen ki Houthi militia ko Saudi Arabia ke liye khatra qarar diya gaya aur un ke hamlon ki shadeed muzammat ki gayi. Teeno mulkon ne diplomacy aur de-escalation par zor diya, lekin troop deployment ya joint military response ka koi naya faisla nahi hua. Isi haftay Turkiye ke sadar Erdogan ne defence pact ki ratification mukammal kar di.",
-      "title": "Makkah alliance ne pehli baar Houthis ko Saudi Arabia ke liye 'khatra' qarar de diya",
-      "url": "https://www.dawn.com/news/2047570"
+      "summary": "Pakistan Railways ne paanch divisions ko hukum diya hai ke Jaffar Express, Allama Iqbal Express, Hazara Express, Zakria Express aur Khyber Mail ko 10 December tak mechanically 100% fit kar dein — haadson aur derailments rokne ke liye. Wazir Hanif Abbasi ne kaha health survey mein mechanical aur electrical khamiyan mili thi. Saath hi 31 December tak tamam 'dummy' coaches (kharab braking wale) fit karne aur 4,500 freight wagons ko 3 mahine mein theek karne ki deadline bhi di gayi hai.",
+      "title": "Railways: paanch express trains 10 December tak '100% fit' karne ka hukum",
+      "url": "https://www.dawn.com/news/2047952/railways-directed-to-make-five-trains-fit-by-dec-10"
     },
     {
       "source": "Dawn",
-      "summary": "Pakistan Telecommunication Authority ne 28 November ko elaan kiya ke SEA-ME-WE 5 (SMW5) international submarine cable ki kharabi durust kar di gayi hai aur mulk bhar mein internet services normal ho gayi hain. Cable mein 18 November ko Pakistan ke sahil se taqreeban 11 kilometre door fault aaya tha, jis se internet slow aur connectivity mein masail hue. Repair Transworld Associates aur international SMW5 consortium ki coordination se 6 December ki expected deadline se pehle mukammal hui.",
-      "title": "Pakistan ka internet normal ho gaya — SEA-ME-WE 5 cable ki kharabi durust",
-      "url": "https://www.dawn.com/news/2047668/pta-says-submarine-cable-fault-fixed-internet-services-return-to-normal"
-    },
-    {
-      "source": "ProPakistani",
-      "summary": "Zong ko Digital Economy Enhancement Project (DEEP) ke tehet Pakistan ki National Unified Super App banane ka mandate mil gaya hai — aik hi secure platform par 100 se zyada federal ministries aur departments ki services. App mein NADRA digital identity, payments, secure messaging aur AI-based services hongi, aur ye Alibaba aur China Mobile ki technical support se banegi. Abhi tak launch date ya pehli services ki list ka elaan nahi hua.",
-      "title": "Zong banayega Pakistan ki National Super App — 100+ sarkari services aik hi app mein",
-      "url": "https://propakistani.pk/2026/11/27/zong-wins-landmark-mandate-to-power-pakistans-digital-and-intelligent-transformation-through-national-unified-super-app/"
+      "summary": "Sadr Asif Ali Zardari ne PPP ki 59th Foundation Day par paigham mein aaeen-pasandi, soobai khud-mukhtari, samaji insaaf aur awam ki ba-ikhtiyari par zor diya. Unhon ne kaha aaj Pakistan ko naye challenges ka samna hai — Khaleej mein jang, aur foreign-sponsored dehshatgardi ab bhi bara khatra hai. Unhon ne kaha challenges ka hal 'siyasi muqabla' nahi, 'qaumi ittefaq' hai — aur tamam masail Aaeen ke framework mein hal hone chahiye.",
+      "title": "PPP ki 59th Foundation Day: Zardari ne aaeen aur wafaqiyat par zor diya",
+      "url": "https://www.dawn.com/news/2048009"
     }
   ]
 }
