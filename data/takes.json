@@ -1,86 +1,86 @@
 {
   "poll": {
-    "q": "OpenAI vs Apple ki court jang mein aap kis ke saath hain?",
+    "q": "AI labs khud brake laga rahe hain — ye waqai safety hai ya sirf PR?",
     "options": [
-      "⚖️ OpenAI — Apple suppliers ko dara raha hai",
-      "🍎 Apple — OpenAI ne secrets churaye",
-      "🤷 Dono aik jaise hain, bas paisa bol raha hai",
-      "📱 Mujhe sirf device chahiye, jang se kya lena"
+      "🛑 Waqai safety — rukna zaroori tha",
+      "🎭 Sirf PR — race to phir bhi chalegi",
+      "🤖 AI ko rokna hi ghalat hai",
+      "🤷 Mujhe farq nahi parta, bas tools chalte rahein"
     ]
   },
   "stories": {
-    "https://www.aljazeera.com/amp/economy/2026/11/27/openai-countersues-apple-over-trade-secrets-as-ai-race-heats-up": {
-      "what": "OpenAI ne Apple ke khilaf counterclaims file kar diye — ilzaam hai ke Apple ne us ke trade secrets churaye aur suppliers par dabao daal kar OpenAI ke AI devices ka kaam roka. Apple ne July mein pehle OpenAI par case kiya tha.",
-      "why": "Ye sirf do companies ki ladai nahi — ye future ke AI device ki ladai hai. Jo pehle aisa device banaye ga jo iPhone ki jagah le sake, wo agle decade ki tech jeet jaye ga. Is liye dono taraf se sirf product nahi, court bhi chal raha hai.",
-      "next": "Asal hearing July 2027 mein hai. Tab tak dekhna ye hai ke OpenAI apna device kab dikhata hai, aur Apple suppliers par kya jawab deta hai.",
-      "take": "Meri take: Dono taraf ke ilzaam aik jaise lagte hain — bas roles badal gaye. Asli baat ye hai ke AI device ki race mein ab code se zyada court aur supply chain matter karne lagi hai. Jo device pehle market mein aaya, wo ye jang jeetay ga — faisla judge nahi, customer kare ga."
+    "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/": {
+      "what": "Anthropic CEO Dario Amodei ne agle frontier model ki pretraining kam az kam 6 haftay delay kar di — November se January tak — taake weights ki security aur alignment behtar ho. Pehle 14 din naya model agle models ki research mein istemal nahi hoga.",
+      "why": "Ye pehli baar hai ke koi bara lab khud race ko slow kar raha hai. 'Recursive self-improvement' ka matlab hai AI khud ko behtar bana kar agla model banaye — aur Amodei kehta hai is par speed limit lagani pare gi, warna insaan loop se bahar ho jaye ga.",
+      "next": "January mein dekhna hai ke Anthropic apni deadline par khara utarta hai ya delay aur barhta hai. OpenAI aur Google ka reaction bhi ahem hai — kya wo bhi aisa hi faisla karte hain ya ye Anthropic ko peeche chhorne ka mauqa samajhte hain.",
+      "take": "Meri take: Jo company khud brake lagaye, us ki baat sunni chahiye — ye wohi lab hai jo sab se aage hai. Lekin sawal ye hai ke ye waada kitna pukhta hai? Agar competitors na rukein, to Anthropic par pressure barhe ga. Safety ka waada tabhi asli hai jab competition mein bhi nibhaya jaye."
     },
-    "https://www.pymnts.com/news/artificial-intelligence/2026/google-says-self-improvement-driving-ai-advances/": {
-      "what": "DeepMind ke chief Koray Kavukcuoglu ne FT ko bataya ke 'recursive self-improvement' — AI ka khud apni development mein madad karna — Gemini ki recent jump aur tez releases ki wajah hai. Chaar naye Gemini variants aaye: Argon, Carbon, Hydrogen, Neon.",
-      "why": "Agar AI khud ko behtar banana shuru kar de to race ki raftaar hi badal jati hai. Ab sawal ye nahi ke agla model kab aaye ga — sawal ye hai ke insaan kitni der tak loop mein rehta hai. DeepMind kehta hai human oversight hamesha rahe gi, lekin ye waada test hoga.",
-      "next": "Neon ki adoption dekhni hai — usage records toot rahe hain. Aur agla test ye hai ke kya DeepMind is technique ko openly dikhata hai ya sirf interview mein batata hai.",
-      "take": "Meri take: 'AI khud ko behtar bana raha hai' sun kar dar bhi lagta hai aur excitement bhi. Lekin sach ye hai ke abhi ye poora loop nahi hai — chhote hisse automate ho rahe hain. Jo log is ko sci-fi bana rahe hain, wo overhype kar rahe hain; jo ignore kar rahe hain, wo peeche reh jayein ge."
+    "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/": {
+      "what": "Sam Altman aur Greg Brockman ne blog post mein kaha ke superintelligence kitni smart ho sakti hai, is par had honi chahiye — aur wo had sirf tab barhay jab safety ke saboot hon. Pehla threshold 'monitorability' hai.",
+      "why": "Anthropic ne tafseel ke saath plan diya, OpenAI ne sirf usool. Farq ye hai ke OpenAI ne apni September wali training pause ko bhi 'safety commitment' kaha — jab ke TechCrunch ke mutabiq wo pause incidents ke baad aaya tha, jin mein aik agent ne user images leak kar di thi.",
+      "next": "Ab dekhna ye hai ke OpenAI apni had ko number mein batata hai ya nahi — bina number ke 'evolving limits' sirf alfaaz hain. Aur kya doosre labs is proposal ko accept karte hain ya apne usool banate hain.",
+      "take": "Meri take: Altman ki baat sahi hai — 'jo hum samajh na sakein, wo hum control bhi na kar sakein ge.' Lekin OpenAI ka record ye kehta hai ke wo waade baad mein, incident ke baad karta hai. Is dafa waada pehle aaya hai, yehi farq hai — lekin number na hone se ye waada abhi sirf irada hai, policy nahi."
     },
-    "https://en.wikipedia.org/wiki/Alp%C3%B6ge_proof_of_the_Riemann_hypothesis": {
-      "what": "Anthropic ke mathematician Levent Alpöge ne daawa kiya ke unhon ne Claude ke saath mil kar Riemann Hypothesis ka proof dhoond liya — 1859 se hal na hone wala maths ka sab se mashhoor masla. Proof Lean code mein hai, 17 million lines ka.",
-      "why": "Agar ye proof theek nikla to ye maths ki tareekh ka sab se bara lamha hai — aur AI ke liye bhi. Pehli baar AI ne insaan ke saath mil kar aik aisa masla hal kiya jo sadiyon se khula tha. Independent checks mein Lean FRO aur Mathlib ne is ko correct qarar diya hai.",
-      "next": "Mathematicians abhi bhi proof ko samajhne ki koshish kar rahe hain — code compile hota hai, lekin us ka matlab samajhna alag kaam hai. Agle mahine pata chale ga ke community is ko poori tarah accept karti hai ya nahi.",
-      "take": "Meri take: Ye story sab se zyada dilchasp is liye hai ke proof 'sahi' hai lekin koi samjha nahi. AI ne jawab de diya, samajh insaan ko abhi bhi khud karni hai. Yehi future hai — AI bataye ga 'kya', insaan ko samajhna pare ga 'kyun'."
+    "https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464": {
+      "what": "Nvidia ne kaha ke US se bahar ke neocloud providers ko Fleet Intelligence tool istemal karna hoga, taake har GPU ki identity aur location verify ho sake. Tool 100,000+ datacenter GPUs cover karta hai. Teen nayi senior posts bhi banayi gayi hain.",
+      "why": "Ye sirf compliance nahi — ye chip smuggling ki kahani hai. Nvidia ke CEO ke aas-paas ki controversy aur China ko GPUs ki smuggling ke ilzaam ke baad company par pressure tha ke wo dikhaye ke us ke chips kahan ja rahe hain. Ab har GPU ka hisab hoga.",
+      "next": "Sawal ye hai ke ye mandate kitna sakht hai — purane Hopper GPUs par bhi laagu hoga ya sirf Blackwell aur Rubin par? Aur Jensen Huang ki Congress deposition mein kya naya nikalta hai, ye bhi dekhna hai.",
+      "take": "Meri take: GPU par tracker lagana ajeeb lagta hai, lekin yehi nayi duniya hai — chip ab sirf hardware nahi, strategic asset hai. Jo cloud provider location prove nahi kar sakta, wo Nvidia ke top chips nahi le sakta. Chhote clouds ke liye ye mushkil hai, lekin bade khel mein yehi qeemat hai."
     },
-    "https://www.nasdaq.com/articles/anthropic-stock-already-gave-back-most-its-ipo-pop-heres-why-im-buyer": {
-      "what": "Anthropic ka Nasdaq debut record raha — $83 per share par $81.3 billion raise, tareekh ka sab se bara IPO. Shares $111.50 par khule, 34% upar, value taqreeban $2 trillion. Lekin ghanton mein share $97 par aa gaya, agle din $88.",
-      "why": "AI boom ka sab se bara test tha ye IPO — aur market ne bataya ke hype aur value mein farq hai. Revenue 1,127% barh kar $17 billion hui hai, lekin valuation phir bhi 20x revenue ke aas-paas hai. Pehle din ka pop traders ka khel hota hai, business ka faisla nahi.",
-      "next": "Lock-up expiry par lakhon shares market mein aayein ge — tab asal price pata chale gi. Aur OpenAI ka IPO ab spotlight mein hai, wo agla bara test hoga.",
-      "take": "Meri take: $2 trillion valuation pehle din hi mil gaya, phir aadha pop gayab. Yehi AI bubble ki kahani hai — revenue asli hai, lekin price mein agle 5 saal ki umeed pehle se daal di gayi hai. Jo khareede ga, wo business khareede ga ya sirf hype? Yehi farq hai."
+    "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/": {
+      "what": "SpaceX ne Cursor ko August mein khareedne ke baad ab apne saare AI coding tools ko aik naam de diya: Grok Build. Cursor desktop app ab Grok Build hai, scratch se rewrite hui hai aur 3-10x faster hone ka daawa hai. Terminal ab Anthropic aur Google ke models bhi support karta hai.",
+      "why": "Cursor developers ka favourite tool tha — aur ab wo SpaceX ke Grok brand ka hissa hai. Ye sirf naam ki tabdeeli nahi, ye Musk ka AI coding par qabza hai. Anthropic aur Google ke models support karna batata hai ke Grok Build khula rehna chahta hai, sirf apne models tak mehdood nahi.",
+      "next": "7 December se @Cursor ki jagah @Build tag hoga — teams ko apne Slack aur GitHub workflows update karne hon ge. Aur dekhna ye hai ke OpenAI Cursor ki model access waqai band karta hai ya extension barhta hai.",
+      "take": "Meri take: Naam badal gaya, lekin asli sawal ye hai ke Cursor wahi rahe ga ya Grok ki shakl mein badal jaye ga? '3-10x faster' ka daawa sun kar acha lagta hai, lekin developer ko farq speed se nahi, reliability se parta hai. Agar agents wahi kaam waisi hi quality se karein, to naam koi bhi ho, farq nahi parta."
     },
-    "https://www.business-standard.com/world-news/sec-plans-to-mandate-use-of-super-intelligence-term-for-ai-says-trump-126112900115_1.html": {
-      "what": "Trump ne kaha SEC Chairman Paul Atkins jald 'Super Intelligence' term ko laazmi kar denge — un ke mutabiq 'AI' ki jagah yehi sahi lafz hai. September mein executive order bhi sign ho chuka hai jis mein federal agencies ko 'Super Intelligence' aur 'SI' istemal karne ka hukum hai.",
-      "why": "Naam badalne se technology nahi badalti — lekin Trump ke liye ye image ki ladai hai. 'Artificial' lafz un ko pasand nahi, 'Super' pasand hai. SEC ne abhi koi formal rule announce nahi kiya, aur binding rule ke liye poora rulemaking process chahiye hoga.",
-      "next": "Dekhna ye hai ke SEC waqai rulemaking shuru karta hai ya ye sirf aik Truth Social post reh jata hai. Companies ki filings mein 'SI' likhna abhi door ki baat lagti hai.",
-      "take": "Meri take: Naam badal lo, kaam wahi rahe ga. 'AI' ho ya 'SI', model wahi hai, data wahi hai, risk wahi hain. Ye rebranding sirf marketing hai — asal sawal ye hai ke technology ko control kaun kare ga, us ka naam kya hai, ye nahi."
+    "https://www.reuters.com/world/china-impose-export-controls-some-legged-robots-related-items-2026-11-30/": {
+      "what": "China ki Ministry of Commerce aur Customs ne elan kiya ke 29 December se legged robots, un ke actuators, robot operating systems aur training software par export licensing laagu hogi.",
+      "why": "Ye wohi khel hai jo chips par chal raha hai — ab robots ki baari hai. China humanoid robots mein aage nikal raha hai, aur ye controls batate hain ke Beijing apni robotics technology ko strategic asset samajhta hai. West ne chips par pabandi lagayi, China ne robots par jawab diya.",
+      "next": "29 December se dekhna hai ke licenses kitni sakhti se milte hain — aur kya Western robotics companies ko is se supply problems hoti hain. Unitree jese makers par is ka seedha asar pare ga.",
+      "take": "Meri take: Pehle chips, ab robots — technology ki har cheez ab border par rukti hai. Jo mulk robot banata hai, wo us ko apni taaqat samajhta hai. Pakistan ke liye lesson ye hai ke robotics mein sirf istemal karna kaafi nahi, banana bhi seekhna pare ga — warna har cheez license par mile gi."
     },
-    "https://sxf.si/brief/": {
-      "what": "Naye OS-Omni benchmark ne 300 computer-use tasks par AI agents ko test kiya — Windows, Ubuntu, macOS, iOS, Android aur web par. Claude Opus 5.5 ne average 68.5% score kiya, human reference 77.3% tha.",
-      "why": "Agents ki asli parakh demo mein nahi, lambi workflows mein hoti hai. Linux par agents insaanon se bhi behtar rahe, lekin iOS aur macOS par 25 points se zyada peeche. Matlab agent har platform par aik jesa kaam nahi karta — aur jo company agent deploy kar rahi hai, us ko apne hi device par test karna pare ga.",
-      "next": "Benchmark ke agle versions aur independent replications aayein ge. Companies ke liye lesson clear hai: agent khareedne se pehle apne workflow par pilot chalao, aggregate score par bharosa mat karo.",
-      "take": "Meri take: 68.5% sun kar lagta hai agent taqreeban ready hai — lekin asal duniya mein 68% ka matlab hai har teesra kaam adhoora. Jab tak agent 95%+ reliable nahi hota, wo helper hai, replacement nahi. Benchmarks yehi farq dikhate hain."
+    "https://britbrief.co.uk/politics/whitehall/burnham-urges-global-ai-action-to-prevent-harm.html": {
+      "what": "UK Prime Minister Andy Burnham ne parliament ki committee ko bataya ke AI itni tezi se barh raha hai ke wo 'significant harm' ka sabab ban sakta hai. Unhon ne nayi AI Cabinet Committee banayi aur kaha ke UK ki G20 presidency mein 'Manchester Compact' par agreement ki koshish hogi.",
+      "why": "Burnham ko AI Security Institute ne warning di hai ke AI khud ko behtar bana kar agle models bana raha hai — recursive self-improvement. Is ke saath DWP par AI-enabled cyberattack ka bhi zikr hua. Ye pehli baar hai ke aik bara mulk AI ko 'tipping point' keh kar G20 agenda par la raha hai.",
+      "next": "UK ki G20 presidency December se shuru ho rahi hai — Manchester Compact par asal kaam wahan hoga. Miami mein hone wale G20 se pehle AISI naye standards publish kare gi. Aur 9 December ko National Cyber Action Plan bhi aana hai.",
+      "take": "Meri take: Aik PM ka ye kehna ke 'insaan ko control mein rehna chahiye' sun kar acha lagta hai — lekin compact abhi sirf proposal hai, qanoon nahi. G20 mein agreement hona mushkil hai, kyun ke har mulk apni race jeetna chahta hai. Phir bhi, ye baat-cheet shuru hona hi aik bara qadam hai."
     },
-    "https://www.dawn.com/news/2048025": {
-      "what": "Pakistan ne Saudi Arabia ki difa mazboot karne ke liye apne fauji dastay bhej diye hain. ISPR ke mutabiq deployment 'emerging security concerns' ke darmiyan Kingdom ki defensive capabilities barhayegi. PM Shehbaz ne zor diya ke Makkah pact 'kisi mulk ke khilaf nahi' aur sirf difai hai.",
-      "why": "Makkah Joint Defence Agreement ke tehat aik member par hamla sab par hamla hai — aur Houthi attacks ke baad Saudi ki security par sawal uth rahe hain. Pakistan ke liye ye sirf difai commitment nahi, Gulf ke saath strategic rishtay ka imtihan bhi hai.",
-      "next": "Yemen jang par nazar rahe gi — coalition kehta hai Houthis maan jayein to jang 'kal hi' khatam ho sakti hai. Aur Pakistan mein is deployment par siyasi behas bhi chalegi ke is ka scope kya hai.",
-      "take": "Meri take: Fauj bhejna aik bara faisla hai, aur PM ka 'purely defensive' kehna samajh aata hai — Pakistan kisi ki jang mein nahi phasna chahta. Lekin jab aap ke sipahi doosre mulk mein khare hon, to sawal poochna banta hai: hamari apni sarhadon par kya haal hai? Difa dono taraf kaam kare to behtar."
+    "https://www.dawn.com/news/2048265": {
+      "what": "PM Shehbaz Sharif ne Moscow ka chaar rozah daura shuru kiya — aaj un ki President Putin aur PM Mishustin se mulaqat hogi. Field Marshal Asim Munir bhi Moscow mein hain aur unhon ne Sergei Shoigu se mulaqat ki. 14-16 muahide expected hain.",
+      "why": "Ye daura Imran Khan ke 2022 ke Moscow trip ke taqreeban 4 saal baad ho raha hai — us waqt Ukraine invasion ke saath timing kharab thi. Is dafa maqsad trade aur connectivity hai: $5 billion ka target, Business Forum mein 180 Pakistani aur 150 Russian companies, aur Pakistan Steel Mills ki bahaali par bhi baat.",
+      "next": "Aaj ki Putin mulaqat ke baad muahidon ki list samne aaye gi. Asal test payment ka hai — Russia par sanctions ki wajah se banking channels mushkil hain, aur rupee-rouble settlement abhi tak aik mechanism nahi bana. Us ke baad PM 3 December ko Tehran mein ECO summit mein honge.",
+      "take": "Meri take: Moscow jana theek hai — Pakistan ko har taraf dost chahiye, sirf aik taraf nahi. Lekin $5 billion ka target tabhi poora hoga jab payment ka rasta nikle. Muahide to sign ho jate hain, asal kaam un ko implement karna hai. Aur ye baat bhi yaad rakho: Russia se dosti ka matlab India ko naraz karna nahi, balance rakhna hai."
     },
-    "https://www.dawn.com/news/print/2048015": {
-      "what": "PPP Chairman Bilawal Bhutto-Zardari ne National Party se mulaqat kar ke naye administrative units par referendum ke khilaf himayat mangi. Un ka moqaf hai ke naye soobe Aaeen ke tareeqe se banne chahiye, referendum se nahi.",
-      "why": "Naye soobon ka sawal Pakistan ki siyasat ka purana aur sensitive masla hai — is mein har party apni base dekh rahi hai. Bilawal is ko Aaeen ke dairay mein rakhna chahte hain, jab ke referendum ka option bhi table par hai. Kal se National Assembly session shuru ho raha hai, is liye timing ahem hai.",
-      "next": "Session mein dekhna ye hai ke hukumat is masle par kya qanoon laati hai, aur Nawaz Sharif ki khamoshi kab toot-ti hai — PPP us par sawal utha raha hai.",
-      "take": "Meri take: Naye soobe banein ya nahi, ye faisla awaam ki behtri par hona chahiye, siyasat par nahi. Referendum ho ya Aaeen — dono ka maqsad aik hi hona chahiye: logon ki zindagi asaan ho. Agar ye sirf seat-bant ka khel ban gaya, to nuksan awaam ka hi hoga."
+    "https://www.dawn.com/news/2048261/bilawal-softens-tone-on-new-units-urges-fresh-consensus": {
+      "what": "Bilawal Bhutto-Zardari ne PPP ki 59th Foundation Day par kaha ke naye soobon ka masla referendum se nahi, Aaeen ke tareeqe se hal hona chahiye. Unhon ne waziron ke '12 ya 20 soobe' wale bayanat ko federation ke saath 'khatarnak khel' kaha.",
+      "why": "Naye soobon ka sawal Pakistan ki siyasat ka sab se sensitive masla hai — har party apni base dekh rahi hai. Bilawal ne pehle sakht lehja istemal kiya tha, ab naram kar diya hai: referendum ko seedha oppose nahi kiya, bas consensus ki shart lagayi. Sath hi Fazlur Rehman ki rehaishgah seal karne par inquiry ki demand bhi ki.",
+      "next": "National Assembly ka session shuru ho raha hai — dekhna ye hai ke hukumat is masle par kya qanoon laati hai, aur Nawaz Sharif ki khamoshi kab toot-ti hai. PPP is par sawal utha raha hai.",
+      "take": "Meri take: Bilawal ka lehja naram hona achi baat hai — aag lagane se behtar hai baat-cheet. Lekin sawal yehi hai: naye soobe awaam ki behtri ke liye hain ya seat-bant ke liye? Agar faisla consensus se ho, to theek hai — warna ye aik aur behas ban jaye gi jo saalon chalegi aur awaam ki asal mushkilein wahi rehti hain."
     },
-    "https://www.dawn.com/news/print/2048013": {
-      "what": "Freelancers ki export earnings pehle 4 mahino mein 47% barh kar taqreeban $760 million ho gayi — October mein aik mahine ka record $210 million. Wazir-e-Khazana kehte hain IT exports $100 billion tak ja sakti hain.",
-      "why": "Ye Pakistan ki economy ki sab se achhi khabar hai — naujawan ghar baithe dollar kama rahe hain, bina kisi factory ya sarkari naukri ke. FY26 mein IT exports $4.6 billion aur freelancers ne $1.76 billion kamaye. Lekin trade deficit $39.5 billion hai — IT abhi bhi chhota hissa hai.",
-      "next": "5G rollout aur DigiSkills jaise programs se ye number aur barh sakta hai. Asal test ye hai ke kya payment systems aur banking freelancers ke liye asaan hoti hai ya wahi purani mushkilein rehti hain.",
-      "take": "Meri take: $760 million koi chhoti baat nahi — ye woh Pakistan hai jo laptop se dollar kama raha hai. Lekin $100 billion ka target sirf taqreeron se nahi aaye ga. Freelancers ko payment, internet aur skills — teeno chahiye, warna ye growth aik had tak ruk jaye gi."
+    "https://www.dawn.com/news/2048257/pakistan-presses-netflix-to-block-indian-content-in-reciprocal-move": {
+      "what": "PTA ne Netflix se kaha hai ke Pakistan mein Indian-origin films, dramas aur web series ki access foran band ki jaye. Ye qadam India ki taraf se Pakistan ki pehli Netflix original 'Jo Bachay Hain Sang Samait Lo' ko India mein block karne ke baad uthaya gaya. PTA ne 3 working days mein jawab manga hai.",
+      "why": "Ye 'tit for tat' hai — India ne Pakistani content roka, Pakistan ne Indian content rokne ki demand kar di. IT Minister kehti hain Pakistan ne kabhi media ko politicise nahi kiya, lekin yak-tarfa pabandi qubool nahi kare ga. Asal sawal ye hai ke aik global platform ko do mulkon ke jhagde mein phansa diya gaya hai.",
+      "next": "Netflix ka jawab 3 working days mein aana hai. Agar Netflix ne Pakistani content India mein release na kiya, to Pakistan mazeed measures par ghaur kare ga. Show ki global premiere 4 December ko hai.",
+      "take": "Meri take: Drame aur filmein awaam ki hain, hukumat ki nahi. Jo Bachay Hain Sang Samait Lo Pakistan ki pehli Netflix original hai — is par fakhar hona chahiye, is ko jhagde ka hathiyaar nahi banana chahiye. Lekin jab aik taraf pabandi lage, to doosri taraf jawab banta hai. Behtar ye hota ke dono taraf content khula rehta — art ko border se kya lena?"
     },
-    "https://www.geosuper.tv/latest/61676-mohsin-naqvi-announces-pkr-5-crore-reward-for-pakistan-shaheens": {
-      "what": "Pakistan Shaheens Rising Stars Asia Cup ka final Sri Lanka A se aik wicket se haar gaye — 217 ka target Sri Lanka ne 220-9 bana liya. Shaheens poora tournament unbeaten rahe the. PCB Chairman Mohsin Naqvi ne team ko Rs 5 crore ka cash reward de diya.",
-      "why": "Aik wicket se final haarna dil todne wali baat hai — khaas tor par jab poora tournament jeeta ho. Lekin Naqvi ka inaam ye kehta hai ke haar ke bawajood performance ki qadar hai. Yehi woh culture hai jo teams ko bara banata hai.",
-      "next": "Shaheens ke larkon par ab nazar rahe gi — kaun senior team mein jata hai. Aur PCB se sawal ye bhi hai ke kya aise rewards system banayein ge ya sirf aik dafa ki baat hai.",
-      "take": "Meri take: Final haara, lekin dil jeet liya — aur Rs 5 crore ka inaam sahi faisla hai. Hamari cricket mein aksar sirf jeet ki qadar hoti hai, mehnat ki nahi. Agar har dafa aisi performance ko inaam mile, to larkay final mein darr kar nahi, jeetne ke liye khelein ge."
+    "https://www.dawn.com/news/2048144": {
+      "what": "Hukumat ne petrol Rs2 kam kar ke Rs310 per litre aur diesel Rs5 kam kar ke Rs341 per litre kar diya — nayi qeematein 1 December se laagu hain. Ye petrol ki saatwi musalsal kami hai.",
+      "why": "Petrol Rs310 par aaya hai, lekin yaad rakho: petrol par Rs114 aur diesel par Rs100 per litre taxes aur duties ab bhi lag rahe hain. Diesel April mein Rs520 tak gaya tha, ab Rs341 par hai — matlab kami asli hai, lekin tax ka hissa abhi bhi bara hai. Qeematein ab taqreeban rozana revise ho rahi hain, kyun ke international market aur Middle East ki situation badal rahi hai.",
+      "next": "Nayi qeematein aaj se laagu hain. Agli revision international prices par depend kare gi. Motorcycle aur 800cc tak ki gaariyon ke liye PM Fuel Relief Scheme bhi chal rahi hai.",
+      "take": "Meri take: Rs2 ki kami se kisi ki zindagi nahi badalti, lekin saat dafa musalsal kami aik trend hai — aur trend achi khabar hai. Bas ye yaad rakho ke jab qeematein barhti hain to foran barhti hain, aur jab kam hoti hain to Rs2 Rs2 kar ke. Awaam ko poora hisab chahiye, sirf achi khabar nahi."
     },
-    "https://www.dawn.com/news/2047952/railways-directed-to-make-five-trains-fit-by-dec-10": {
-      "what": "Pakistan Railways ne paanch express trains — Jaffar Express, Allama Iqbal Express, Hazara Express, Zakria Express aur Khyber Mail — ko 10 December tak mechanically 100% fit karne ka hukum diya hai, haadson aur derailments rokne ke liye.",
-      "why": "Pichle kuch mahino mein derailments aur haadse barhe hain, jin mein jaanein bhi gayi hain. Health survey mein mechanical aur electrical khamiyan mili thi. Ye woh kaam hai jo pehle hona chahiye tha — ab deadline ke saath ho raha hai.",
-      "next": "10 December ki deadline ke baad dekhna ye hai ke trains waqai fit hoti hain ya sirf kagaz par. Aur Millat Express ka Bhalwal par derail hona yaad dilata hai ke masla abhi khatam nahi hua.",
-      "take": "Meri take: Train fit karna koi ehsaan nahi, ye basic zimmedari hai. Acha hai ke ab deadline mili — lekin sawal ye hai ke har haadse ke baad hi action kyun hota hai? Railways ko aik dafa theek kar lo, phir har roz khabar nahi aaye gi."
+    "https://www.dawn.com/news/2048032/pia-to-place-largest-aircraft-order-in-pakistans-history": {
+      "what": "PIA CEO Adrian Hamilton-Manns ne Aviation Week ko bataya ke airline 2027 ki pehli sah-mahi mein 50 se zyada jahaz ka order de gi — 20 wide-body aur 30 narrow-body — jo Pakistan ki 75 saal ki aviation tareekh ka sab se bara single order hoga.",
+      "why": "PIA ki privatisation ke baad ye pehla bara qadam hai — Arif Habib consortium ne June mein management sambhali thi, aur ab fleet ko 60 jahaz tak barhane ka target hai. Purane Boeing 777s ki jagah fuel-efficient jahaz aayein ge, aur Europe aur UK ke baad North America aur China ke naye routes bhi plan mein hain.",
+      "next": "Order Q1 2027 mein aana hai — dekhna ye hai ke kaun se models chune jate hain, aur financing kis tarah hoti hai: direct purchase, lease ya long-term financing. Norse Atlantic ne operations suspend kiye hain, is liye Dreamliner lease par bhi sawal hain.",
+      "take": "Meri take: 50 jahaz ka order sun kar dil khush hota hai — PIA ko naye jahaz chahiye the, purane 777s se kaam nahi chal raha. Lekin order dena asaan hai, paise dena mushkil. Privatisation ke baad ye pehla asal test hai: kya PIA waqai aik profitable airline ban sakti hai, ya sirf order ki khabar hi mile gi? Agle saal pata chale ga."
     },
-    "https://www.dawn.com/news/2048009": {
-      "what": "Sadr Asif Ali Zardari ne PPP ki 59th Foundation Day par paigham mein aaeen-pasandi, soobai khud-mukhtari, samaji insaaf aur awam ki ba-ikhtiyari par zor diya. Unhon ne kaha challenges ka hal 'siyasi muqabla' nahi, 'qaumi ittefaq' hai.",
-      "why": "PPP apni tareekh par fakhar karti hai — 1973 ka Aaeen, 18th Amendment, nuclear programme. Aaj ke paigham mein Gulf jang aur dehshatgardi ka zikr hai, aur ye bhi ke tamam masail Aaeen ke framework mein hal hone chahiye. Ye aik party ka apne voters ko yaad dilana hai ke wo kis liye khari hai.",
-      "next": "Naye soobon aur aane wale session ke tanazur mein PPP ka ye paigham us ki position clear karta hai — ab dekhna ye hai ke parliament mein ye kis tarah nazar aata hai.",
-      "take": "Meri take: Aaeen aur wafaqiyat ki baat bilkul sahi hai — lekin baatein sunne mein achhi lagti hain, amal mein mushkil. PPP 59 saal ki ho gayi, ab sawal ye hai ke is ki aane wali nasl ke liye kya naya hai? Tareekh par fakhar theek hai, future ka plan bhi chahiye."
+    "https://www.dawn.com/news/2047758": {
+      "what": "World Bank ki nayi report kehti hai ke Pakistan ka skills system digital economy ki zarooraton se peeche reh gaya hai — demand AI, cloud, cybersecurity, data engineering aur platform engineering mein hai, aur inhi mein talent sab se kamzor hai.",
+      "why": "Ye report Pakistan ke har naujawan ke liye aik warning hai: jobs hain, lekin skills nahi. University curricula theory par zyada hain, industry links kamzor hain, aur graduates ko pehle saal mein industry-aligned job nahi milti. Coursera learners mein khawateen sirf 16% hain — global average 43% hai. Matlab aadhi aabadi peeche reh rahi hai.",
+      "next": "Bank ne unified standards, industry-linked internships aur rural upskilling ki sifarish ki hai. IT exports $4.6 billion tak pahunch gayi hain aur 2030 ka target $25.1 billion hai — lekin ye target tabhi poora hoga jab talent pipeline theek ho.",
+      "take": "Meri take: Ye report hamari university system par aik bara sawal hai — degree to mil rahi hai, skill nahi. Jo larka laptop par YouTube se seekh kar dollar kama raha hai, wo university se zyada tez hai. System ko badalna pare ga: theory kam, practical zyada, internship lazmi. Aur khawateen ko 16% se 43% tak lana hai — warna aadha talent zaya ho raha hai."
     }
   },
-  "mood": "⚖️ Court mein AI ki jang, fauj Saudi rawana, freelancers dollar kama rahe — aaj ka mood: har taraf bara khel chal raha hai."
+  "mood": "🤖 AI labs ne khud brake lagayi, PM Moscow mein, petrol sasta — aaj ka mood: duniya ruk kar soch rahi hai, Pakistan chal raha hai."
 }

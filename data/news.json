@@ -1,79 +1,79 @@
 {
-  "updated_at": "2026-11-30T07:01:26+05:00",
+  "updated_at": "2026-12-01T07:00:17+05:00",
   "tech": [
     {
-      "source": "Al Jazeera",
-      "summary": "OpenAI ne California federal court mein Apple ke khilaf counterclaims file kar diye — ilzaam hai ke Apple ne us ke trade secrets churaye aur hardware suppliers par dabao daal kar OpenAI ke AI devices ka kaam roka. Apple ne July mein OpenAI par case kiya tha ke us ke do ex-employees secrets le kar gaye. OpenAI kehta hai Apple employees ko 'trap' karta hai — personal iCloud aur iMessage par kaam karwa kar, phir jaane par data wapas lene nahi deta. Apple ne ilzaam ko 'distraction' kaha. Dono ne jury trial manga hai; asal case ki hearing July 2027 mein hai.",
-      "title": "OpenAI ne Apple par ulta case kar diya — trade secrets aur suppliers ka jhagda",
-      "url": "https://www.aljazeera.com/amp/economy/2026/11/27/openai-countersues-apple-over-trade-secrets-as-ai-race-heats-up"
+      "source": "Reuters",
+      "summary": "Anthropic CEO Dario Amodei ne kaha ke agle frontier model ki pretraining kam az kam 6 haftay delay hogi — November se January tak — taake model weights ki security aur alignment behtar ho sake. Pehle 14 din tak naya model agle models ki research mein istemal nahi hoga — ye 'recursive self-improvement' par aik speed limit hai. Amodei ne kaha delay kisi incident ki wajah se nahi, proactive faisla hai, aur January tak progress na hui to mazeed delay ho sakta hai.",
+      "title": "Anthropic ne apna agla model rok diya — AI ki race mein pehli baar brake",
+      "url": "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/"
     },
     {
-      "source": "PYMNTS",
-      "summary": "Google DeepMind ke naye chief Koray Kavukcuoglu ne Financial Times ko bataya ke 'recursive self-improvement' — AI systems ka khud apni development mein madad karna — Gemini models ki recent capability jump aur tez release cycle ki wajah hai. Pichle kuch mahino mein chaar naye Gemini variants aaye: Argon, Carbon, Hydrogen aur Neon. Kavukcuoglu ne kaha AGI ab bhi DeepMind ka 'north star' hai, lekin human oversight kabhi poori tarah khatam nahi hogi — 'rogue superintelligence' ka khadsha ab bhi hai.",
-      "title": "DeepMind kehta hai AI ab khud ko behtar bana raha hai — Gemini ki raftaar ka raaz",
-      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/google-says-self-improvement-driving-ai-advances/"
+      "source": "TechCrunch",
+      "summary": "Sam Altman aur Greg Brockman ne 30 Nov ko blog post 'People must remain in control of the future' mein kaha ke superintelligence kitni smart ho sakti hai, is par had honi chahiye — aur wo had sirf tab barhay jab safety ke saboot hon. Pehla threshold 'monitorability' hai. OpenAI ne ye bhi bataya ke us ne September mein apne sab se capable models ki training safety kaam ke liye roki thi — lekin TechCrunch ke mutabiq ye pause safety incidents ke baad aaya, jin mein aik agent ne public chatbot tak access kar ke user images leak kar di thi.",
+      "title": "OpenAI kehta hai: superintelligence par had lagao, warna control kho do ge",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
     },
     {
-      "source": "Wikipedia",
-      "summary": "Anthropic ke mathematician Levent Alpöge ne 20 November ko daawa kiya ke unhon ne Claude ke saath mil kar Riemann Hypothesis ka proof dhoond liya — 1859 se hal na hone wala maths ka sab se bara masla. Proof Lean programming language mein hai, taqreeban 17 million lines ka. Independent checks mein Andrew Sutherland aur Lean FRO / Mathlib Initiative ne proof ko correct qarar diya hai, lekin mathematicians ne abhi tak poora proof samjha nahi hai — aur 250,000 pages wali baat khud Alpöge ne mazaaq batayi.",
-      "title": "Claude ki madad se 167 saal purana Riemann Hypothesis hal? Mathematicians hairan",
-      "url": "https://en.wikipedia.org/wiki/Alp%C3%B6ge_proof_of_the_Riemann_hypothesis"
+      "source": "The Register",
+      "summary": "Nvidia ne kaha ke US se bahar ke neocloud providers ko Fleet Intelligence tool istemal karna hoga, taake har GPU ki identity aur location verify ho sake — ye tool 100,000 se zyada datacenter GPUs cover karta hai. Company ne Chief Compliance Officer, Chief Security Officer aur VP Global Intelligence and National Security ki nayi posts bhi banayi. Faisla CEO Jensen Huang ki Congress ke samne closed-door deposition se pehle aaya hai, jahan chip smuggling par sawal uth rahe hain.",
+      "title": "Nvidia ab har GPU ko track kare ga — chip smuggling par sakhti",
+      "url": "https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464"
     },
     {
-      "source": "Nasdaq",
-      "summary": "Claude banane wali Anthropic ne Nasdaq par record IPO kiya — $83 per share par $81.3 billion raise, tareekh ka sab se bara IPO. Shares $111.50 par khule, 34% upar, company ki value taqreeban $2 trillion ho gayi. Lekin khushi zyada der nahi chali: aadhe ghante mein share $97 par aa gaya, aur agle din $88 tak gir gaya. Phir bhi company ki Q3 revenue 1,127% barh kar $17 billion hui, aur run-rate $81 billion tak pahunch gaya hai.",
-      "title": "Anthropic ka IPO: $2 trillion valuation, 34% pop — phir aadhi kamai gayab",
-      "url": "https://www.nasdaq.com/articles/anthropic-stock-already-gave-back-most-its-ipo-pop-heres-why-im-buyer"
+      "source": "Engadget",
+      "summary": "SpaceX ne Cursor ko August mein khareedne ke baad ab apne saare AI coding tools ko aik naam de diya: Grok Build. Cursor desktop app ab Grok Build ban gayi hai, scratch se rewrite hui hai aur 3-10x faster hone ka daawa hai. Terminal tool ab Anthropic aur Google ke models bhi support karta hai. 7 December se Slack aur GitHub par @Cursor ki jagah @Build tag karna hoga.",
+      "title": "Cursor ab Grok Build hai — SpaceX ne apna AI coding brand aik kar diya",
+      "url": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/"
     },
     {
-      "source": "Business Standard",
-      "summary": "President Donald Trump ne kaha hai ke SEC Chairman Paul Atkins jald 'Super Intelligence' term ko laazmi kar denge — un ke mutabiq 'AI' ki jagah yehi sahi lafz hai. September mein unhon ne executive order sign kiya tha jis mein federal agencies ko 'Super Intelligence' aur 'SI' istemal karne ka hukum diya gaya. SEC ne abhi koi formal rule announce nahi kiya, aur binding requirement ke liye rulemaking process se guzarna parega — jismein First Amendment par litigation ka risk bhi hai.",
-      "title": "Trump kehte hain SEC 'AI' ki jagah 'Super Intelligence' laazmi karegi",
-      "url": "https://www.business-standard.com/world-news/sec-plans-to-mandate-use-of-super-intelligence-term-for-ai-says-trump-126112900115_1.html"
+      "source": "Reuters",
+      "summary": "China ki Ministry of Commerce aur Customs ne 30 Nov ko elan kiya ke 29 December se legged robots, un ke actuators, robot operating systems aur training software par export licensing laagu hogi. Ye control un cheezon par hai jo aik khas threshold se upar hain — matlab advanced humanoid aur legged robots ab bina license ke mulk se bahar nahi ja sakenge.",
+      "title": "China ne robot exports par pabandi laga di — AI race mein naya mor",
+      "url": "https://www.reuters.com/world/china-impose-export-controls-some-legged-robots-related-items-2026-11-30/"
     },
     {
-      "source": "SXF Brief",
-      "summary": "Naye OS-Omni benchmark ne 300 computer-use tasks par AI agents ko test kiya — Windows, Ubuntu, macOS, iOS, Android aur web par. Claude Opus 5.5 ne average 68.5% score kiya, jab ke human reference 77.3% tha. Linux par agents insaanon se bhi behtar rahe, lekin iOS aur macOS par best scores human level se 25 percentage points se zyada peeche hain. Matlab: agent har platform par aik jesa kaam nahi karta — jis device par deploy karna hai, usi par test karo.",
-      "title": "OS-Omni benchmark: AI agents Linux par tez, iPhone/Mac par abhi peeche",
-      "url": "https://sxf.si/brief/"
+      "source": "Brit Brief",
+      "summary": "UK Prime Minister Andy Burnham ne parliament ki committee ko bataya ke AI itni tezi se barh raha hai ke wo 'significant harm' ka sabab ban sakta hai. Unhon ne AI Security Institute ki warning par aik nayi AI Cabinet Committee banayi aur kaha ke UK ki G20 presidency mein 'Manchester Compact' par agreement ki koshish hogi — chaar usool: human control, transparency, independent verification aur AI for good. Unhon ne ye bhi kaha ke DWP par honay wala cyberattack AI-enabled tha.",
+      "title": "UK PM kehte hain AI insaan se aage nikal raha hai — G20 mein 'Manchester Compact' ki tayyari",
+      "url": "https://britbrief.co.uk/politics/whitehall/burnham-urges-global-ai-action-to-prevent-harm.html"
     }
   ],
   "pakistan": [
     {
       "source": "Dawn",
-      "summary": "Pakistan ne Saudi Arabia ki difa mazboot karne ke liye apne fauji dastay bhej diye hain — ISPR ke mutabiq deployment 'emerging security concerns' ke darmiyan Kingdom ki defensive capabilities barhayegi. Hafta ko send-off ceremony mein Wazir-e-Difa Khawaja Asif aur Saudi safeer mojood the. PM Shehbaz Sharif ne zor diya ke Makkah Joint Defence Agreement 'kisi mulk ke khilaf nahi' aur sirf difai hai. Saudi-led coalition ne kaha Houthis maan jayein to Yemen jang 'kal hi' khatam ho sakti hai.",
-      "title": "Pakistani fauj Saudi Arabia rawana — Makkah pact ke tehat difa mazboot",
-      "url": "https://www.dawn.com/news/2048025"
+      "summary": "Wazir-e-Azam Shehbaz Sharif ne peer ko Moscow ka chaar rozah daura shuru kiya — aaj (Tuesday) un ki Kremlin mein President Vladimir Putin aur PM Mikhail Mishustin se mulaqat hogi. Field Marshal Asim Munir bhi Moscow mein hain aur unhon ne Security Council ke secretary Sergei Shoigu se mulaqat ki. Dauray ke doran 14-16 muahide aur MoUs par dastakhat expected hain, aur 180 Pakistani aur 150 Russian companies Pakistan-Russia Business Forum mein shirkat karein gi. 2026-2030 cooperation programme ke tehat $5 billion trade ka target hai.",
+      "title": "PM Shehbaz Moscow mein — Putin se mulaqat aaj, 14-16 muahide expected",
+      "url": "https://www.dawn.com/news/2048265"
     },
     {
       "source": "Dawn",
-      "summary": "PPP Chairman Bilawal Bhutto-Zardari ne National Party ke wafad se mulaqat kar ke naye administrative units par referendum ke khilaf himayat mangi — un ka moqaf hai ke naye soobe referendum se nahi, Aaeen ke tareeqe se banne chahiye, jis mein mutalqa soobon ki razamandi lazmi hai. PPP ke Nayyar Bukhari ne kaha hukumat ne masla 'mishandle' kiya, aur Nawaz Sharif ki khamoshi par sawal uthaye. Masla kal se shuru hone wale National Assembly session mein bhi aane ka imkaan hai.",
-      "title": "Bilawal ne naye soobon par referendum ke khilaf National Party ki himayat mangi",
-      "url": "https://www.dawn.com/news/print/2048015"
+      "summary": "PPP Chairman Bilawal Bhutto-Zardari ne PPP ki 59th Foundation Day par 100 se zyada shehron se video link par kaha ke naye soobon ka masla referendum se nahi, Aaeen ke tareeqe se hal hona chahiye — soobon ki razamandi lazmi hai. Unhon ne waziron ke '12 ya 20 soobe' wale bayanat ko 'federation ke saath khatarnak khel' kaha, aur JUI-F chief Fazlur Rehman ki rehaishgah seal karne par sharmindagi ka izhar karte hue inquiry ki demand ki. Unhon ne dehshatgardi par qaumi ittefaq aur naye National Action Plan ki bhi baat ki.",
+      "title": "Bilawal ne naye soobon par lehja naram kar liya — referendum nahi, consensus chahiye",
+      "url": "https://www.dawn.com/news/2048261/bilawal-softens-tone-on-new-units-urges-fresh-consensus"
     },
     {
       "source": "Dawn",
-      "summary": "Wazir-e-Khazana Muhammad Aurangzeb ne bataya ke freelancers ki export earnings pehle 4 mahino mein 47% barh kar taqreeban $760 million ho gayi — October mein aik mahine ka record $210 million kamaya. Unhon ne kaha IT exports $100 billion tak ja sakti hain; FY26 mein IT exports record $4.6 billion aur freelancers ne $1.76 billion kamaye. Saylani IT Park ki inauguration par unhon ne kaha naujawanon ko sirf naukri nahi, skills chahiye — aur AI ke daur mein cyber threats se bhi khabardar kiya.",
-      "title": "Freelancers ne 4 mahine mein $760 million kamaye — IT exports ka $100bn target",
-      "url": "https://www.dawn.com/news/print/2048013"
-    },
-    {
-      "source": "Geo Super",
-      "summary": "Pakistan Shaheens ACC Men's Asia Cup Rising Stars 2026 ka final Sri Lanka A se aik wicket se haar gaye — 217 ka target Sri Lanka ne 220-9 bana kar jeet liya, Nishan Madushka ke 87 runs ki badolat. Shaheens poora tournament unbeaten rahe the, sirf final haara. PCB Chairman Mohsin Naqvi ne Doha mein team ki performance par Rs 5 crore ka cash reward announce kar diya: 'Hum apne larkon par fakhar karte hain.'",
-      "title": "Shaheens final ek wicket se haare — phir bhi Naqvi ne Rs 5 crore inaam de diya",
-      "url": "https://www.geosuper.tv/latest/61676-mohsin-naqvi-announces-pkr-5-crore-reward-for-pakistan-shaheens"
+      "summary": "Pakistan Telecommunication Authority ne Netflix se kaha hai ke Pakistan mein Indian-origin films, dramas aur web series ki access foran band ki jaye — ye qadam India ki taraf se Pakistan ki pehli Netflix original 'Jo Bachay Hain Sang Samait Lo' ko India mein block karne ke baad uthaya gaya. PTA ne Netflix se 3 working days mein jawab manga hai. IT Minister Shaza Fatima Khawaja ne kaha ke Pakistan yak-tarfa pabandi qubool nahi kare ga.",
+      "title": "PTA ne Netflix ko kaha: Indian content band karo — Pakistan ka jawab-i-karwai",
+      "url": "https://www.dawn.com/news/2048257/pakistan-presses-netflix-to-block-indian-content-in-reciprocal-move"
     },
     {
       "source": "Dawn",
-      "summary": "Pakistan Railways ne paanch divisions ko hukum diya hai ke Jaffar Express, Allama Iqbal Express, Hazara Express, Zakria Express aur Khyber Mail ko 10 December tak mechanically 100% fit kar dein — haadson aur derailments rokne ke liye. Wazir Hanif Abbasi ne kaha health survey mein mechanical aur electrical khamiyan mili thi. Saath hi 31 December tak tamam 'dummy' coaches (kharab braking wale) fit karne aur 4,500 freight wagons ko 3 mahine mein theek karne ki deadline bhi di gayi hai.",
-      "title": "Railways: paanch express trains 10 December tak '100% fit' karne ka hukum",
-      "url": "https://www.dawn.com/news/2047952/railways-directed-to-make-five-trains-fit-by-dec-10"
+      "summary": "Hukumat ne peer ko petrol ki qeemat Rs2 kam kar ke Rs310 per litre aur diesel Rs5 kam kar ke Rs341 per litre kar di — OGRA notification ke mutabiq nayi qeematein 1 December se laagu hain. Ye petrol ki saatwi musalsal kami hai. Petrol par Rs114 aur diesel par Rs100 per litre taxes aur duties ab bhi lag rahe hain. Diesel April mein Rs520 tak gaya tha, ab Rs341 par hai.",
+      "title": "Petrol Rs2 sasta, diesel Rs5 kam — nayi qeematein aaj se laagu",
+      "url": "https://www.dawn.com/news/2048144"
     },
     {
       "source": "Dawn",
-      "summary": "Sadr Asif Ali Zardari ne PPP ki 59th Foundation Day par paigham mein aaeen-pasandi, soobai khud-mukhtari, samaji insaaf aur awam ki ba-ikhtiyari par zor diya. Unhon ne kaha aaj Pakistan ko naye challenges ka samna hai — Khaleej mein jang, aur foreign-sponsored dehshatgardi ab bhi bara khatra hai. Unhon ne kaha challenges ka hal 'siyasi muqabla' nahi, 'qaumi ittefaq' hai — aur tamam masail Aaeen ke framework mein hal hone chahiye.",
-      "title": "PPP ki 59th Foundation Day: Zardari ne aaeen aur wafaqiyat par zor diya",
-      "url": "https://www.dawn.com/news/2048009"
+      "summary": "PIA CEO Adrian Hamilton-Manns ne Aviation Week ko bataya ke airline 2027 ki pehli sah-mahi mein 50 se zyada jahaz ka order de gi — 20 wide-body aur 30 narrow-body — jo Pakistan ki 75 saal ki aviation tareekh ka sab se bara single order hoga. Purane Boeing 777s ki jagah fuel-efficient jahaz aayein ge, aur Europe aur UK ke baad North America aur China ke naye routes bhi plan mein hain. Arif Habib consortium ne June mein PIA ki management sambhali thi.",
+      "title": "PIA 50+ jahaz khareedne ki tayyari mein — Pakistan ki tareekh ka sab se bara order",
+      "url": "https://www.dawn.com/news/2048032/pia-to-place-largest-aircraft-order-in-pakistans-history"
+    },
+    {
+      "source": "Dawn",
+      "summary": "World Bank ki nayi report kehti hai ke Pakistan ka skills system digital economy ki zarooraton se peeche reh gaya hai — demand AI, cloud computing, cybersecurity, data engineering aur platform engineering mein hai, aur inhi mein talent sab se kamzor hai. University curricula theory par zyada hain, industry links kamzor hain, aur Coursera learners mein khawateen sirf 16% hain (global average 43%). Bank ne unified standards, industry-linked internships aur rural upskilling ki sifarish ki hai.",
+      "title": "World Bank: Pakistan ke digital talent ki kami barh rahi hai — AI, cloud mein sab se kamzor",
+      "url": "https://www.dawn.com/news/2047758"
     }
   ]
 }
