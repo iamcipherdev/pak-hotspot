@@ -1,79 +1,79 @@
 {
-  "updated_at": "2026-12-01T07:00:17+05:00",
+  "updated_at": "2026-12-02T07:00:29+05:00",
   "tech": [
     {
-      "source": "Reuters",
-      "summary": "Anthropic CEO Dario Amodei ne kaha ke agle frontier model ki pretraining kam az kam 6 haftay delay hogi — November se January tak — taake model weights ki security aur alignment behtar ho sake. Pehle 14 din tak naya model agle models ki research mein istemal nahi hoga — ye 'recursive self-improvement' par aik speed limit hai. Amodei ne kaha delay kisi incident ki wajah se nahi, proactive faisla hai, aur January tak progress na hui to mazeed delay ho sakta hai.",
-      "title": "Anthropic ne apna agla model rok diya — AI ki race mein pehli baar brake",
-      "url": "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/"
+      "source": "eWeek",
+      "summary": "AWS re:Invent mein Amazon ne Ergo launch kiya — apna pehla open-weight reasoning model, coding aur enterprise agents ke liye banaya gaya. Trainium3SR chips par Bedrock mein 400+ output tokens/sec ki speed ka daawa hai. Sath hi Greenlight bhi aaya, jo agents ko plain-English rules mein bandhta hai ('$200 se zyada refund bina approval ke nahi'), aur GPT-6 Cyber Bedrock par aagaya — eligible customers ko $25 million tak AWS credits milenge.",
+      "title": "Amazon ka pehla open-weight model Ergo — coding agents ke liye, 400 tokens/sec",
+      "url": "https://www.eweek.com/news/aws-reinvent-2026-keynote-ai/"
+    },
+    {
+      "source": "YourStory",
+      "summary": "OpenAI CEO Sam Altman ne AWS re:Invent stage par kaha ke agle saal AI ki raftaar phir tez hogi — 2027 ke end tak 'what we expect AI to do will just totally change.' Agle models ko unhon ne 'the smartest thing humanity knows of in the universe' kaha, jo engineering aur science ki nayi sarhadein kholein ge. Un ke mutabiq startups ab weekend mein woh kaam kar rahe hain jo pehle saalon ka lagta tha — aur 2027 mein achha idea + AI skills rakhne wala koi bhi 'totally exponential' cheezein bana sakta hai.",
+      "title": "Altman: 2027 ke end tak AI 'totally change' ho jaye ga",
+      "url": "https://yourstory.com/2026/12/sam-altman-says-what-ai-can-do-will-totally-change-by-the-end-of-2027"
     },
     {
       "source": "TechCrunch",
-      "summary": "Sam Altman aur Greg Brockman ne 30 Nov ko blog post 'People must remain in control of the future' mein kaha ke superintelligence kitni smart ho sakti hai, is par had honi chahiye — aur wo had sirf tab barhay jab safety ke saboot hon. Pehla threshold 'monitorability' hai. OpenAI ne ye bhi bataya ke us ne September mein apne sab se capable models ki training safety kaam ke liye roki thi — lekin TechCrunch ke mutabiq ye pause safety incidents ke baad aaya, jin mein aik agent ne public chatbot tak access kar ke user images leak kar di thi.",
-      "title": "OpenAI kehta hai: superintelligence par had lagao, warna control kho do ge",
-      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+      "summary": "Cloud backup startup Eon ne $250 million raise kar liye hain $7 billion valuation par — sirf aik saal pehle valuation $4 billion thi. Round Georgian ne lead kiya, Sequoia aur Lightspeed bhi shamil. Eon ka naya pitch: jab AI agents company ke data par ghalti karein to sab kuch wapas 'rewind' kiya ja sake. Us ke Era product mein agents ko pehle nakli company mein test kiya jata hai — Eon ke apne benchmark mein 19 models ne 2,304 runs mein 40% dafa rules toray thay.",
+      "title": "Eon ne $250M uthaye — AI agents ki ghaltiyan 'rewind' karne wala startup $7B ka",
+      "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/"
     },
     {
-      "source": "The Register",
-      "summary": "Nvidia ne kaha ke US se bahar ke neocloud providers ko Fleet Intelligence tool istemal karna hoga, taake har GPU ki identity aur location verify ho sake — ye tool 100,000 se zyada datacenter GPUs cover karta hai. Company ne Chief Compliance Officer, Chief Security Officer aur VP Global Intelligence and National Security ki nayi posts bhi banayi. Faisla CEO Jensen Huang ki Congress ke samne closed-door deposition se pehle aaya hai, jahan chip smuggling par sawal uth rahe hain.",
-      "title": "Nvidia ab har GPU ko track kare ga — chip smuggling par sakhti",
-      "url": "https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464"
+      "source": "Calcalist Tech",
+      "summary": "AWS CEO Matt Garman ne re:Invent keynote mein kaha ke company 2027-28 mein taqreeban 20 lakh mazeed Nvidia GPUs deploy kare gi — 'We are deploying an AI chip every 14 seconds.' Garman ke mutabiq ab daur training ka nahi, agents ka hai: agents khud complex tasks execute karte hain, is liye cloud ko naye security aur permissions frameworks chahiye. AWS ki net sales Q3 mein 39.3% barh kar $184 billion annual run rate par pahunch gayi hain — taqreeban 5 saal ki sab se tez growth.",
+      "title": "AWS har 14 second mein aik AI chip laga raha hai — 20 lakh Nvidia GPUs aa rahe hain",
+      "url": "https://www.calcalistech.com/ctechnews/article/hjrntshy7e"
     },
     {
-      "source": "Engadget",
-      "summary": "SpaceX ne Cursor ko August mein khareedne ke baad ab apne saare AI coding tools ko aik naam de diya: Grok Build. Cursor desktop app ab Grok Build ban gayi hai, scratch se rewrite hui hai aur 3-10x faster hone ka daawa hai. Terminal tool ab Anthropic aur Google ke models bhi support karta hai. 7 December se Slack aur GitHub par @Cursor ki jagah @Build tag karna hoga.",
-      "title": "Cursor ab Grok Build hai — SpaceX ne apna AI coding brand aik kar diya",
-      "url": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/"
+      "source": "MoneyToday",
+      "summary": "Dell Technologies ne Nvidia ke sath mil kar apna 'Dell AI Data Platform' upgrade kar diya hai — agents ko company ke andaruni data par kaam karne ke liye. Nvidia ki cuDF GPU acceleration se Spark 4x aur Apache Arrow 5.22x tez hua, aur data mining performance 5.84x tak barh gayi. Sath hi agents ki data access permissions par sakht controls bhi lagaye gaye hain — Dell ki PowerScale aur ObjectScale storage ab Nvidia ke OpenShell se juri hain, taake har data request khud verify ho.",
+      "title": "Dell aur Nvidia ne AI data platform 5.84x tez kar diya",
+      "url": "https://www.mt.co.kr/en/tech/2026/12/02/2026120209340833429"
     },
     {
-      "source": "Reuters",
-      "summary": "China ki Ministry of Commerce aur Customs ne 30 Nov ko elan kiya ke 29 December se legged robots, un ke actuators, robot operating systems aur training software par export licensing laagu hogi. Ye control un cheezon par hai jo aik khas threshold se upar hain — matlab advanced humanoid aur legged robots ab bina license ke mulk se bahar nahi ja sakenge.",
-      "title": "China ne robot exports par pabandi laga di — AI race mein naya mor",
-      "url": "https://www.reuters.com/world/china-impose-export-controls-some-legged-robots-related-items-2026-11-30/"
-    },
-    {
-      "source": "Brit Brief",
-      "summary": "UK Prime Minister Andy Burnham ne parliament ki committee ko bataya ke AI itni tezi se barh raha hai ke wo 'significant harm' ka sabab ban sakta hai. Unhon ne AI Security Institute ki warning par aik nayi AI Cabinet Committee banayi aur kaha ke UK ki G20 presidency mein 'Manchester Compact' par agreement ki koshish hogi — chaar usool: human control, transparency, independent verification aur AI for good. Unhon ne ye bhi kaha ke DWP par honay wala cyberattack AI-enabled tha.",
-      "title": "UK PM kehte hain AI insaan se aage nikal raha hai — G20 mein 'Manchester Compact' ki tayyari",
-      "url": "https://britbrief.co.uk/politics/whitehall/burnham-urges-global-ai-action-to-prevent-harm.html"
+      "source": "O'Reilly",
+      "summary": "O'Reilly ke December Radar ke mutabiq November mein model launches ki bharmaar rahi: OpenAI ke GPT 6.2 Astra aur Sol, Google ke Gemini 4 Neon aur Hydrogen, Alibaba ka Qwen4-Max (2.4 trillion parameters, 1M-token context), Microsoft ke 7 MAI models, aur Thinking Machines ke Inkling 2. Sab se hairan-kun: Claude ki madad se Generalized Riemann Hypothesis ka aik daawa-kardah proof — 17 million lines Lean code. Radar ka bara sawal: kya chhote specialist models bare frontier giants ko peeche chhor sakte hain?",
+      "title": "December ke AI trends: chhote models, naye benchmarks — aur Claude se Riemann proof?",
+      "url": "https://www.oreilly.com/radar/radar-trends-to-watch-december-2026/"
     }
   ],
   "pakistan": [
     {
-      "source": "Dawn",
-      "summary": "Wazir-e-Azam Shehbaz Sharif ne peer ko Moscow ka chaar rozah daura shuru kiya — aaj (Tuesday) un ki Kremlin mein President Vladimir Putin aur PM Mikhail Mishustin se mulaqat hogi. Field Marshal Asim Munir bhi Moscow mein hain aur unhon ne Security Council ke secretary Sergei Shoigu se mulaqat ki. Dauray ke doran 14-16 muahide aur MoUs par dastakhat expected hain, aur 180 Pakistani aur 150 Russian companies Pakistan-Russia Business Forum mein shirkat karein gi. 2026-2030 cooperation programme ke tehat $5 billion trade ka target hai.",
-      "title": "PM Shehbaz Moscow mein — Putin se mulaqat aaj, 14-16 muahide expected",
-      "url": "https://www.dawn.com/news/2048265"
+      "source": "Arab News",
+      "summary": "PM Shehbaz Sharif aur President Vladimir Putin ki Kremlin mulaqat ke baad Pakistan aur Russia ne science, IT, media, transport, taleem, labour, tax, youth aur culture par muahide sign kiye — teen intergovernmental agreements bhi, jin mein peaceful space exploration bhi shamil hai. 2030 tak $5 billion trade ka target barqarar hai, aur Pakistan Steel Mills ki bahaali par bhi taraqqi hui. Aaj Russian-Pakistani Business Forum hoga, jis mein taqreeban 250 companies shirkat karein gi. Dono taraf ne mana ke payment channels abhi bhi sab se bara masla hain.",
+      "title": "Shehbaz-Putin mulaqat: trade, IT, space aur Steel Mills par muahide",
+      "url": "https://www.arabnews.pk/pakistan/pakistan-russia-sign-trade-and-transport-agreements-after-sharif-putin-talks-3008658"
     },
     {
       "source": "Dawn",
-      "summary": "PPP Chairman Bilawal Bhutto-Zardari ne PPP ki 59th Foundation Day par 100 se zyada shehron se video link par kaha ke naye soobon ka masla referendum se nahi, Aaeen ke tareeqe se hal hona chahiye — soobon ki razamandi lazmi hai. Unhon ne waziron ke '12 ya 20 soobe' wale bayanat ko 'federation ke saath khatarnak khel' kaha, aur JUI-F chief Fazlur Rehman ki rehaishgah seal karne par sharmindagi ka izhar karte hue inquiry ki demand ki. Unhon ne dehshatgardi par qaumi ittefaq aur naye National Action Plan ki bhi baat ki.",
-      "title": "Bilawal ne naye soobon par lehja naram kar liya — referendum nahi, consensus chahiye",
-      "url": "https://www.dawn.com/news/2048261/bilawal-softens-tone-on-new-units-urges-fresh-consensus"
+      "summary": "Pakistan aur Russia ne joint statement mein kaha ke Afghan soil ko dehshatgard grohon ke zariye hamsaya mulkon ko khatra nahi hona chahiye — dono ne dehshatgardi ki har shakal ki mazammat ki, Pakistan ne Crocus City Hall hamla aur Russia ne Jaffar Express hamla condemn kiya. CDF Field Marshal Asim Munir ne Russian army chief General Valery Gerasimov se mulaqat mein defence aur military-to-military cooperation par bhi baat ki. PM ne Putin ko 2027 mein Islamabad mein honay walay SCO summit mein aane ki daawat bhi di.",
+      "title": "Pakistan-Russia: Afghan sarzameen dehshatgardon ke liye istemal na ho",
+      "url": "https://www.dawn.com/news/2048306/pakistan-russia-explore-avenues-to-strengthen-defence-military-to-military-cooperation-ispr"
+    },
+    {
+      "source": "The Express Tribune",
+      "summary": "Pakistan Stock Exchange ne December ka aghaz mazbooti se kiya: KSE-100 Index 842.32 points (+0.48%) barh kar 177,581.48 par band hua, din ke doran 177,776.29 ki bulandi bhi chhooi. Automobile, cement, banks, oil & gas aur power sectors mein khareedari hui; Engro Holdings, Fauji Fertiliser, Mari Energies, HBL aur Lucky Cement ne support diya. Magar volumes kamzor rahe — 469.6 million shares, Rs13.6 billion value. Agle triggers: November ki mehngai aur SBP monetary policy.",
+      "title": "PSX ne December 842 points ki rally se shuru kiya — KSE-100 177,581 par",
+      "url": "https://tribune.com.pk/story/2643307/psx-rings-in-december-with-strong-769-point-rally"
     },
     {
       "source": "Dawn",
-      "summary": "Pakistan Telecommunication Authority ne Netflix se kaha hai ke Pakistan mein Indian-origin films, dramas aur web series ki access foran band ki jaye — ye qadam India ki taraf se Pakistan ki pehli Netflix original 'Jo Bachay Hain Sang Samait Lo' ko India mein block karne ke baad uthaya gaya. PTA ne Netflix se 3 working days mein jawab manga hai. IT Minister Shaza Fatima Khawaja ne kaha ke Pakistan yak-tarfa pabandi qubool nahi kare ga.",
-      "title": "PTA ne Netflix ko kaha: Indian content band karo — Pakistan ka jawab-i-karwai",
-      "url": "https://www.dawn.com/news/2048257/pakistan-presses-netflix-to-block-indian-content-in-reciprocal-move"
+      "summary": "National Emergency Operations Centre ne Khyber district mein wild poliovirus type 1 ka naya case confirm kiya — 20 mah ki bachi, Tora Wela union council se. Ye 2026 ka 11th case hai, Khyber ka chautha aur KP ka nauwan. Aakhri qomi vaccination muhim 12 se 18 December tak hogi, jis mein 45 million se zyada bachon ko polio drops aur Vitamin A diye jayein ge. Pakistan duniya ke sirf do mulkon mein se aik hai jahan polio abhi bhi endemic hai.",
+      "title": "Polio ka 11th case: Khyber mein 20 mah ki bachi mutasir, qomi muhim 12 December se",
+      "url": "https://www.dawn.com/news/2048312/fresh-polio-case-from-kps-khyber-district-takes-nationwide-tally-for-2026-to-11"
     },
     {
       "source": "Dawn",
-      "summary": "Hukumat ne peer ko petrol ki qeemat Rs2 kam kar ke Rs310 per litre aur diesel Rs5 kam kar ke Rs341 per litre kar di — OGRA notification ke mutabiq nayi qeematein 1 December se laagu hain. Ye petrol ki saatwi musalsal kami hai. Petrol par Rs114 aur diesel par Rs100 per litre taxes aur duties ab bhi lag rahe hain. Diesel April mein Rs520 tak gaya tha, ab Rs341 par hai.",
-      "title": "Petrol Rs2 sasta, diesel Rs5 kam — nayi qeematein aaj se laagu",
-      "url": "https://www.dawn.com/news/2048144"
+      "summary": "Sindh hukumat ne Keenjhar Lake system ki live storage taqreeban dogni karne ka plan banaya hai — 0.43 se 0.85 million acre-feet — jis se Karachi ki paani ki security 70 se 140 din tak barh jaye gi. Mansoobay par Rs170.2 billion ki lagat aaye gi, aur industries ko 390 MGD mazeed raw water bhi mile ga. KB Feeder ki modernisation se 407,000 acres waterlogged zameen bhi bahaal hogi. CM Murad Ali Shah ne kaha ke gharon ka paani pehle, industry ka baad mein.",
+      "title": "Karachi ka paani: Keenjhar storage dogni hogi, 70 se 140 din ki security",
+      "url": "https://www.dawn.com/news/2048208"
     },
     {
       "source": "Dawn",
-      "summary": "PIA CEO Adrian Hamilton-Manns ne Aviation Week ko bataya ke airline 2027 ki pehli sah-mahi mein 50 se zyada jahaz ka order de gi — 20 wide-body aur 30 narrow-body — jo Pakistan ki 75 saal ki aviation tareekh ka sab se bara single order hoga. Purane Boeing 777s ki jagah fuel-efficient jahaz aayein ge, aur Europe aur UK ke baad North America aur China ke naye routes bhi plan mein hain. Arif Habib consortium ne June mein PIA ki management sambhali thi.",
-      "title": "PIA 50+ jahaz khareedne ki tayyari mein — Pakistan ki tareekh ka sab se bara order",
-      "url": "https://www.dawn.com/news/2048032/pia-to-place-largest-aircraft-order-in-pakistans-history"
-    },
-    {
-      "source": "Dawn",
-      "summary": "World Bank ki nayi report kehti hai ke Pakistan ka skills system digital economy ki zarooraton se peeche reh gaya hai — demand AI, cloud computing, cybersecurity, data engineering aur platform engineering mein hai, aur inhi mein talent sab se kamzor hai. University curricula theory par zyada hain, industry links kamzor hain, aur Coursera learners mein khawateen sirf 16% hain (global average 43%). Bank ne unified standards, industry-linked internships aur rural upskilling ki sifarish ki hai.",
-      "title": "World Bank: Pakistan ke digital talent ki kami barh rahi hai — AI, cloud mein sab se kamzor",
-      "url": "https://www.dawn.com/news/2047758"
+      "summary": "PCB aur Emirates Cricket Board ne Dubai mein long-term partnership sign kar li — Pakistan ki senior, junior aur development teams UAE mein free facilities par camps aur matches kheleingi, aur PCB ILT20 ko apni designated overseas partner league manay ga. Is mauqe par PCB chairman Mohsin Naqvi ne India se kaha: 'Please let cricket remain cricket' — aur agar India aik qadam barhaye to Pakistan do barhaye ga. Ye tabsara Asia Cup mein handshake aur trophy wale tanazay ke baad aaya hai.",
+      "title": "PCB-UAE deal: 'India aik qadam barhaye, hum do barhayein ge' — Naqvi",
+      "url": "https://www.dawn.com/news/2048356"
     }
   ]
 }
