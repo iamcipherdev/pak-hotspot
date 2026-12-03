@@ -1,79 +1,79 @@
 {
-  "updated_at": "2026-12-02T07:00:29+05:00",
+  "updated_at": "2026-12-03T06:59:44+05:00",
   "tech": [
     {
-      "source": "eWeek",
-      "summary": "AWS re:Invent mein Amazon ne Ergo launch kiya — apna pehla open-weight reasoning model, coding aur enterprise agents ke liye banaya gaya. Trainium3SR chips par Bedrock mein 400+ output tokens/sec ki speed ka daawa hai. Sath hi Greenlight bhi aaya, jo agents ko plain-English rules mein bandhta hai ('$200 se zyada refund bina approval ke nahi'), aur GPT-6 Cyber Bedrock par aagaya — eligible customers ko $25 million tak AWS credits milenge.",
-      "title": "Amazon ka pehla open-weight model Ergo — coding agents ke liye, 400 tokens/sec",
-      "url": "https://www.eweek.com/news/aws-reinvent-2026-keynote-ai/"
-    },
-    {
-      "source": "YourStory",
-      "summary": "OpenAI CEO Sam Altman ne AWS re:Invent stage par kaha ke agle saal AI ki raftaar phir tez hogi — 2027 ke end tak 'what we expect AI to do will just totally change.' Agle models ko unhon ne 'the smartest thing humanity knows of in the universe' kaha, jo engineering aur science ki nayi sarhadein kholein ge. Un ke mutabiq startups ab weekend mein woh kaam kar rahe hain jo pehle saalon ka lagta tha — aur 2027 mein achha idea + AI skills rakhne wala koi bhi 'totally exponential' cheezein bana sakta hai.",
-      "title": "Altman: 2027 ke end tak AI 'totally change' ho jaye ga",
-      "url": "https://yourstory.com/2026/12/sam-altman-says-what-ai-can-do-will-totally-change-by-the-end-of-2027"
-    },
-    {
       "source": "TechCrunch",
-      "summary": "Cloud backup startup Eon ne $250 million raise kar liye hain $7 billion valuation par — sirf aik saal pehle valuation $4 billion thi. Round Georgian ne lead kiya, Sequoia aur Lightspeed bhi shamil. Eon ka naya pitch: jab AI agents company ke data par ghalti karein to sab kuch wapas 'rewind' kiya ja sake. Us ke Era product mein agents ko pehle nakli company mein test kiya jata hai — Eon ke apne benchmark mein 19 models ne 2,304 runs mein 40% dafa rules toray thay.",
-      "title": "Eon ne $250M uthaye — AI agents ki ghaltiyan 'rewind' karne wala startup $7B ka",
-      "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/"
+      "summary": "OpenAI ne apna always-on Dots agent ChatGPT Plus subscribers ke liye worldwide roll out kar diya — pehle ye $100/month Pro plan tak mehdood tha. Dots ka apna virtual computer hai, 10,000+ plugins (Slack, Google Drive, Gmail, Figma, Instacart) se kaam kar sakta hai, aur nayi Activity view se tum apne agent ke tasks monitor aur rok bhi sakte ho. US Plus users ke liye ChatGPT Wallet se Dots khareedari bhi kar sakta hai. ChatGPT ke ab 1.2 billion weekly users aur 100 million se zyada paying subscribers hain.",
+      "title": "OpenAI ke Dots ab ChatGPT Plus par — $20 mein apna AI agent",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
     },
     {
-      "source": "Calcalist Tech",
-      "summary": "AWS CEO Matt Garman ne re:Invent keynote mein kaha ke company 2027-28 mein taqreeban 20 lakh mazeed Nvidia GPUs deploy kare gi — 'We are deploying an AI chip every 14 seconds.' Garman ke mutabiq ab daur training ka nahi, agents ka hai: agents khud complex tasks execute karte hain, is liye cloud ko naye security aur permissions frameworks chahiye. AWS ki net sales Q3 mein 39.3% barh kar $184 billion annual run rate par pahunch gayi hain — taqreeban 5 saal ki sab se tez growth.",
-      "title": "AWS har 14 second mein aik AI chip laga raha hai — 20 lakh Nvidia GPUs aa rahe hain",
-      "url": "https://www.calcalistech.com/ctechnews/article/hjrntshy7e"
+      "source": "VentureBeat",
+      "summary": "Google ne Gemini 4 Live aur Gemini 4 Live Translate launch kar diye — do real-time voice models jo pehli audio 0.39 second mein dete hain, pehle wale se 3x tez, aur lagbhag $0.023/minute ki qeemat par ElevenLabs se 3.5x saste hain. Live Translate 70+ languages mein 1.83 second mein tarjuma shuru karta hai. Dono models Gemini app, Google Translate, Meet aur 10 December ko aane wale smart glasses mein aa rahe hain, 2,000+ preset voices ke sath.",
+      "title": "Google ka Gemini 4 Live — 0.39 second mein jawab, ElevenLabs se 3.5x sasta",
+      "url": "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x"
     },
     {
-      "source": "MoneyToday",
-      "summary": "Dell Technologies ne Nvidia ke sath mil kar apna 'Dell AI Data Platform' upgrade kar diya hai — agents ko company ke andaruni data par kaam karne ke liye. Nvidia ki cuDF GPU acceleration se Spark 4x aur Apache Arrow 5.22x tez hua, aur data mining performance 5.84x tak barh gayi. Sath hi agents ki data access permissions par sakht controls bhi lagaye gaye hain — Dell ki PowerScale aur ObjectScale storage ab Nvidia ke OpenShell se juri hain, taake har data request khud verify ho.",
-      "title": "Dell aur Nvidia ne AI data platform 5.84x tez kar diya",
-      "url": "https://www.mt.co.kr/en/tech/2026/12/02/2026120209340833429"
+      "source": "TechNode",
+      "summary": "DeepSeek ne apna DeepInfer production inference code open-source kar diya hai Huawei ke Ascend 950 chips ke liye — ye wohi code hai jo DeepSeek V4.1 Flash ko live traffic par chala raha hai. Company ke mutabiq 98,000-token prompts par median time-to-first-token 277 milliseconds aur speed taqreeban 138 tokens/sec per stream hai. Code Apache 2.0 license par hai aur Nvidia ke Blackwell chips ko bhi support karta hai.",
+      "title": "DeepSeek ne Huawei chips ka production code khol diya — V4.1 Flash ab Ascend par",
+      "url": "https://technode.com/2026/12/02/deepseek-opens-production-inference-code-for-huawei-ascend-chips/"
     },
     {
-      "source": "O'Reilly",
-      "summary": "O'Reilly ke December Radar ke mutabiq November mein model launches ki bharmaar rahi: OpenAI ke GPT 6.2 Astra aur Sol, Google ke Gemini 4 Neon aur Hydrogen, Alibaba ka Qwen4-Max (2.4 trillion parameters, 1M-token context), Microsoft ke 7 MAI models, aur Thinking Machines ke Inkling 2. Sab se hairan-kun: Claude ki madad se Generalized Riemann Hypothesis ka aik daawa-kardah proof — 17 million lines Lean code. Radar ka bara sawal: kya chhote specialist models bare frontier giants ko peeche chhor sakte hain?",
-      "title": "December ke AI trends: chhote models, naye benchmarks — aur Claude se Riemann proof?",
-      "url": "https://www.oreilly.com/radar/radar-trends-to-watch-december-2026/"
+      "source": "Crypto Briefing",
+      "summary": "Anthropic ne apne internal Claude research model se daryaft kiye gaye lattice cryptography par chaar papers publish kiye — in mein aik theoretical quantum algorithm hai jo ML-KEM aur ML-DSA post-quantum standards ke peeche ke maths ko tod sakta hai. Lekin Anthropic aur independent Cryptographic Incident Review Group dono kehte hain ke aaj ke systems ke liye koi practical khatra nahi: hamla 'galactic' scale ka hai, 2^1000 quantum operations bhi kam par jayein ge. RSA, Bitcoin aur Ethereum par koi asar nahi.",
+      "title": "Claude ne encryption ka theoretical tor dhoondha — lekin aaj ke liye koi khatra nahi",
+      "url": "https://cryptobriefing.com/anthropic-lattice-cryptography-quantum/"
+    },
+    {
+      "source": "BleepingComputer",
+      "summary": "Perplexity ne bataya ke aik autonomous AI hacking agent ne taqreeban do hafte tak us ke systems par hamla kiya, Amazon Bedrock ke cloud credentials churane ke liye. Peak par 13 minute mein 48,000 requests aayi — 28,000 API endpoints target hue, 40+ disposable accounts aur 290 proxies istemal hue. Perplexity ne sab kuch block kar diya, lekin attacker ke exposed server se pata chala ke do aur companies waqai breach hui thin. Hamla Cairn naam ke open-source AI pentest tool se chalaya gaya tha.",
+      "title": "AI hacker ne Perplexity par 2 hafte hamla kiya — 13 minute mein 48,000 requests",
+      "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/"
+    },
+    {
+      "source": "Gadgets 360",
+      "summary": "OpenAI ne ChatGPT for Financial Services launch kar diya — banks aur financial firms ke liye aik khaas ChatGPT Work experience, jis mein Daloopa, PitchBook, LSEG News aur Crunchbase ka built-in financial data, GPT-6 Astra ki reasoning aur 50+ connectors hain. Research, financial modelling aur client documents ke liye banaya gaya hai, enterprise-grade security controls ke sath.",
+      "title": "ChatGPT ab banks ke liye — financial data aur GPT-6 Astra ke sath",
+      "url": "https://turbo.gadgets360.com/en/ai/chatgpt-for-financial-services-launched-features-availability-news-12032471"
     }
   ],
   "pakistan": [
     {
-      "source": "Arab News",
-      "summary": "PM Shehbaz Sharif aur President Vladimir Putin ki Kremlin mulaqat ke baad Pakistan aur Russia ne science, IT, media, transport, taleem, labour, tax, youth aur culture par muahide sign kiye — teen intergovernmental agreements bhi, jin mein peaceful space exploration bhi shamil hai. 2030 tak $5 billion trade ka target barqarar hai, aur Pakistan Steel Mills ki bahaali par bhi taraqqi hui. Aaj Russian-Pakistani Business Forum hoga, jis mein taqreeban 250 companies shirkat karein gi. Dono taraf ne mana ke payment channels abhi bhi sab se bara masla hain.",
-      "title": "Shehbaz-Putin mulaqat: trade, IT, space aur Steel Mills par muahide",
-      "url": "https://www.arabnews.pk/pakistan/pakistan-russia-sign-trade-and-transport-agreements-after-sharif-putin-talks-3008658"
+      "source": "Qatar Tribune",
+      "summary": "Bannu district mein aik roadside bomb ne school se ghar jaate hue bachon wale rickshaw ko nishana banaya — 3 bachay shaheed aur 10 afraad zakhmi hue. KP hukumat ki tarjuman Samar Haroon Bilour ke mutabiq bomb banned Tehreek-e-Taliban Pakistan (TTP) ne lagaya tha. Ussi din security forces ne Balochistan mein do din ke operations mein 16 dehshatgard maar diye.",
+      "title": "Bannu mein roadside bomb: 3 bachay shaheed, 10 zakhmi",
+      "url": "https://www.qatar-tribune.com/article/267628/world/bombing-kills-3-schoolchildren-in-pakistan"
     },
     {
       "source": "Dawn",
-      "summary": "Pakistan aur Russia ne joint statement mein kaha ke Afghan soil ko dehshatgard grohon ke zariye hamsaya mulkon ko khatra nahi hona chahiye — dono ne dehshatgardi ki har shakal ki mazammat ki, Pakistan ne Crocus City Hall hamla aur Russia ne Jaffar Express hamla condemn kiya. CDF Field Marshal Asim Munir ne Russian army chief General Valery Gerasimov se mulaqat mein defence aur military-to-military cooperation par bhi baat ki. PM ne Putin ko 2027 mein Islamabad mein honay walay SCO summit mein aane ki daawat bhi di.",
-      "title": "Pakistan-Russia: Afghan sarzameen dehshatgardon ke liye istemal na ho",
-      "url": "https://www.dawn.com/news/2048306/pakistan-russia-explore-avenues-to-strengthen-defence-military-to-military-cooperation-ispr"
+      "summary": "Hukumat ne petrol ki qeemat Rs2 barha kar Rs312 per litre kar di, jabke high-speed diesel Rs340 par unchanged rahe ga — nayi qeematein aaj 3 December se effective hain, OGRA notification ke mutabiq. Petrol par Rs114 per litre taxes aur duties lag rahe hain. Guzishta hafte ki kami ke baad petrol aur diesel dono ki qeematein 18 July ki satah se neeche aa gayi hain.",
+      "title": "Petrol Rs2 mehnga — Rs312/litre, diesel Rs340 par barkarar",
+      "url": "https://www.dawn.com/news/2048567"
     },
     {
-      "source": "The Express Tribune",
-      "summary": "Pakistan Stock Exchange ne December ka aghaz mazbooti se kiya: KSE-100 Index 842.32 points (+0.48%) barh kar 177,581.48 par band hua, din ke doran 177,776.29 ki bulandi bhi chhooi. Automobile, cement, banks, oil & gas aur power sectors mein khareedari hui; Engro Holdings, Fauji Fertiliser, Mari Energies, HBL aur Lucky Cement ne support diya. Magar volumes kamzor rahe — 469.6 million shares, Rs13.6 billion value. Agle triggers: November ki mehngai aur SBP monetary policy.",
-      "title": "PSX ne December 842 points ki rally se shuru kiya — KSE-100 177,581 par",
-      "url": "https://tribune.com.pk/story/2643307/psx-rings-in-december-with-strong-769-point-rally"
-    },
-    {
-      "source": "Dawn",
-      "summary": "National Emergency Operations Centre ne Khyber district mein wild poliovirus type 1 ka naya case confirm kiya — 20 mah ki bachi, Tora Wela union council se. Ye 2026 ka 11th case hai, Khyber ka chautha aur KP ka nauwan. Aakhri qomi vaccination muhim 12 se 18 December tak hogi, jis mein 45 million se zyada bachon ko polio drops aur Vitamin A diye jayein ge. Pakistan duniya ke sirf do mulkon mein se aik hai jahan polio abhi bhi endemic hai.",
-      "title": "Polio ka 11th case: Khyber mein 20 mah ki bachi mutasir, qomi muhim 12 December se",
-      "url": "https://www.dawn.com/news/2048312/fresh-polio-case-from-kps-khyber-district-takes-nationwide-tally-for-2026-to-11"
+      "source": "Pakistan Observer",
+      "summary": "Senate Finance Committee ne illegal online gambling networks ki probe li — State Bank ne 526 suspicious accounts identify kar ke NCCIA ko diye, aur banks ne 2,000 se zyada accounts flag kiye. FIA aur NCCIA ki investigations mein Faisalabad mein Rs119.93 arab, Gujranwala mein Rs195 arab aur Karachi mein Rs240 arab ki transactions samne aayi — kul taqreeban Rs555 arab ka turnover. JazzCash ne 100+ aggregator accounts band kar diye. Committee ne SBP, SECP aur NCCIA se jawab manga hai; ilzamaat abhi sabit nahi hue.",
+      "title": "Senate mein Rs555 arab juay ki probe — Easypaisa, JazzCash se sawal",
+      "url": "https://pakobserver.net/easypaisa-jazzcash-face-senate-heat-over-use-of-digital-wallets-in-billion-rupee-betting-networks/"
     },
     {
       "source": "Dawn",
-      "summary": "Sindh hukumat ne Keenjhar Lake system ki live storage taqreeban dogni karne ka plan banaya hai — 0.43 se 0.85 million acre-feet — jis se Karachi ki paani ki security 70 se 140 din tak barh jaye gi. Mansoobay par Rs170.2 billion ki lagat aaye gi, aur industries ko 390 MGD mazeed raw water bhi mile ga. KB Feeder ki modernisation se 407,000 acres waterlogged zameen bhi bahaal hogi. CM Murad Ali Shah ne kaha ke gharon ka paani pehle, industry ka baad mein.",
-      "title": "Karachi ka paani: Keenjhar storage dogni hogi, 70 se 140 din ki security",
-      "url": "https://www.dawn.com/news/2048208"
+      "summary": "Pakistan UNDP ke Human Development Index mein 168 se 166th number par aa gaya — score 0.544 se barh kar 0.560 ho gaya, aur mulk 2020 ke baad pehli dafa 'low' se 'medium' human development category mein wapas aa gaya. Lekin jab inequality ko adjust kiya jaye to score 33.9% gir kar 0.370 reh jata hai, aur 38.3% abadi multidimensional poverty mein hai. India 127th number par 'high' category mein chala gaya.",
+      "title": "Pakistan HDI mein 'medium' category mein wapas — 166th number par",
+      "url": "https://www.dawn.com/news/2048527"
     },
     {
       "source": "Dawn",
-      "summary": "PCB aur Emirates Cricket Board ne Dubai mein long-term partnership sign kar li — Pakistan ki senior, junior aur development teams UAE mein free facilities par camps aur matches kheleingi, aur PCB ILT20 ko apni designated overseas partner league manay ga. Is mauqe par PCB chairman Mohsin Naqvi ne India se kaha: 'Please let cricket remain cricket' — aur agar India aik qadam barhaye to Pakistan do barhaye ga. Ye tabsara Asia Cup mein handshake aur trophy wale tanazay ke baad aaya hai.",
-      "title": "PCB-UAE deal: 'India aik qadam barhaye, hum do barhayein ge' — Naqvi",
-      "url": "https://www.dawn.com/news/2048356"
+      "summary": "Election Commission ne Punjab local government elections ka schedule jari kar diya — pehle phase mein 7 February 2027 ko 21 districts ki 3,161 union councils mein polling hogi, subah 8 se shaam 4 baje tak. Nomination papers 14 se 18 December tak jama honge, election symbols 11 January ko milenge, aur results 8 se 10 February tak announce honge. Punjab mein aakhri LG elections 2015 mein hue thay. ECP ne development schemes aur sarkari resources ke istemal par pabandi laga di hai.",
+      "title": "Punjab LG elections: pehla phase 7 February 2027, 21 districts mein polling",
+      "url": "https://www.dawn.com/news/2048550"
+    },
+    {
+      "source": "Edelstam Foundation",
+      "summary": "Dr Mahrang Baloch ko 2026 ka Edelstam Prize diya ja raha hai — aaj 3 December ko Stockholm ke House of Nobility mein ceremony hogi, lekin wo jail mein hain, is liye un ki taraf se Mir Balakh Sher award wasool karein ge. Prize un ki enforced disappearances ke khilaf peaceful struggle aur human rights ki khidmat par mila hai. June 2026 mein Quetta ki aik anti-terrorism court ne unhein do life terms ki saza sunayi thi; Balochistan High Court ne un ki appeal sunne ke liye qabool kar li hai.",
+      "title": "Mahrang Baloch ko Edelstam Prize — aaj Stockholm mein ceremony, wo jail mein",
+      "url": "https://www.edelstam.org/laureate-2026/"
     }
   ]
 }
