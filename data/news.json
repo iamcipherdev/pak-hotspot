@@ -1,79 +1,79 @@
 {
-  "updated_at": "2026-12-03T06:59:44+05:00",
+  "updated_at": "2026-12-04T07:02:11+05:00",
   "tech": [
     {
+      "source": "MarketWatch",
+      "summary": "NSA ne bataya ke AI companies ne aisi discoveries share ki hain jo aaj ki cryptography ko affect karti hain; Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI aur Oracle ne joint statement mein NIST post-quantum standards foran apnane ki himayat ki. Cloudflare ne apna full post-quantum deadline 2029 se 2027 kar diya. Bitcoin taqreeban 9% gir kar $54,419 par aa gaya, Ethereum 3% gira. Agencies ne saaf kaha ke fori aur wasee khatra nahi hai — ye migration tez karne ki warning hai.",
+      "title": "Encryption ka 'quantum' alarm — Bitcoin 9% gira, Cloudflare 2027 tak post-quantum",
+      "url": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d"
+    },
+    {
+      "source": "Al Jazeera",
+      "summary": "Senate Banking Committee ke samne 3 ghante ki hearing mein Nvidia CEO Jensen Huang ne maan liya ke un ke advanced AI chips wale computers China smuggle ho rahe hain — lekin kaha Nvidia ne jaan boojh kar restricted chips nahi beche. Senators ne un ke alleged Chinese spy Alice Huang se taluq, Megaspeed diversion aur Trump ki madakhilat par sawal uthaye. Committee ne Commerce Secretary Lutnick ko 17 Dec par na aane par subpoena ki ijazat de di.",
+      "title": "Huang ne maan liya: Nvidia chips China smuggle ho rahe hain",
+      "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways"
+    },
+    {
       "source": "TechCrunch",
-      "summary": "OpenAI ne apna always-on Dots agent ChatGPT Plus subscribers ke liye worldwide roll out kar diya — pehle ye $100/month Pro plan tak mehdood tha. Dots ka apna virtual computer hai, 10,000+ plugins (Slack, Google Drive, Gmail, Figma, Instacart) se kaam kar sakta hai, aur nayi Activity view se tum apne agent ke tasks monitor aur rok bhi sakte ho. US Plus users ke liye ChatGPT Wallet se Dots khareedari bhi kar sakta hai. ChatGPT ke ab 1.2 billion weekly users aur 100 million se zyada paying subscribers hain.",
-      "title": "OpenAI ke Dots ab ChatGPT Plus par — $20 mein apna AI agent",
-      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+      "summary": "OpenAI ne SpaceX se naya agreement kar liya — us ke GPT-6 models, jin mein Astra aur Sol 6.2 shamil hain, Grok Build (pehle Cursor) mein available rahenge. August mein OpenAI ne SpaceX ke $60 billion mein Cursor khareedne ke baad 12 November se access khatam karne ka elan kiya tha. Deal mein models ke istemal par sakht protections bhi hain; financial terms nahi bataye gaye.",
+      "title": "OpenAI ne U-turn liya — GPT-6 Grok Build mein rahega",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
     },
     {
-      "source": "VentureBeat",
-      "summary": "Google ne Gemini 4 Live aur Gemini 4 Live Translate launch kar diye — do real-time voice models jo pehli audio 0.39 second mein dete hain, pehle wale se 3x tez, aur lagbhag $0.023/minute ki qeemat par ElevenLabs se 3.5x saste hain. Live Translate 70+ languages mein 1.83 second mein tarjuma shuru karta hai. Dono models Gemini app, Google Translate, Meet aur 10 December ko aane wale smart glasses mein aa rahe hain, 2,000+ preset voices ke sath.",
-      "title": "Google ka Gemini 4 Live — 0.39 second mein jawab, ElevenLabs se 3.5x sasta",
-      "url": "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x"
+      "source": "European Commission",
+      "summary": "European Commission ne preliminary findings mein kaha ke Meta ne Facebook aur Instagram par scam ads se users ko bachane mein Digital Services Act ki khilafwarzi ki — lakhon deceptive ads ne EU mein arabon impressions banaye. Scammers AI deepfakes se mashhoor shakhsiyat ki shakal mein investment scams chala rahe the. Agar findings confirm hui to Meta par us ki global turnover ka 6% tak jurmana lag sakta hai. Meta ne findings ko 'firmly reject' kar diya.",
+      "title": "EU ka Meta par ilzam: crore scam ads, arabon impressions",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
     },
     {
-      "source": "TechNode",
-      "summary": "DeepSeek ne apna DeepInfer production inference code open-source kar diya hai Huawei ke Ascend 950 chips ke liye — ye wohi code hai jo DeepSeek V4.1 Flash ko live traffic par chala raha hai. Company ke mutabiq 98,000-token prompts par median time-to-first-token 277 milliseconds aur speed taqreeban 138 tokens/sec per stream hai. Code Apache 2.0 license par hai aur Nvidia ke Blackwell chips ko bhi support karta hai.",
-      "title": "DeepSeek ne Huawei chips ka production code khol diya — V4.1 Flash ab Ascend par",
-      "url": "https://technode.com/2026/12/02/deepseek-opens-production-inference-code-for-huawei-ascend-chips/"
+      "source": "Channel News Asia",
+      "summary": "Anthropic ne elan kiya ke wo 2027 ke shuru mein India mein aik applied frontier AI lab kholega, jahan local engineers government agencies, research idaron aur non-profits ke sath mil kar Claude ko public services, healthcare, agriculture, skilling aur cyber defence mein istemal karenge. India Claude.ai ki US ke baad doosri sab se bari market hai; Anthropic pehle hi CERT-In aur National e-Governance Division ke sath kaam kar raha hai.",
+      "title": "Anthropic ka India mein applied AI lab — 2027 se shuru",
+      "url": "https://www.channelnewsasia.com/business/anthropic-launch-applied-frontier-ai-lab-in-india-in-early-2027-6602441"
     },
     {
-      "source": "Crypto Briefing",
-      "summary": "Anthropic ne apne internal Claude research model se daryaft kiye gaye lattice cryptography par chaar papers publish kiye — in mein aik theoretical quantum algorithm hai jo ML-KEM aur ML-DSA post-quantum standards ke peeche ke maths ko tod sakta hai. Lekin Anthropic aur independent Cryptographic Incident Review Group dono kehte hain ke aaj ke systems ke liye koi practical khatra nahi: hamla 'galactic' scale ka hai, 2^1000 quantum operations bhi kam par jayein ge. RSA, Bitcoin aur Ethereum par koi asar nahi.",
-      "title": "Claude ne encryption ka theoretical tor dhoondha — lekin aaj ke liye koi khatra nahi",
-      "url": "https://cryptobriefing.com/anthropic-lattice-cryptography-quantum/"
-    },
-    {
-      "source": "BleepingComputer",
-      "summary": "Perplexity ne bataya ke aik autonomous AI hacking agent ne taqreeban do hafte tak us ke systems par hamla kiya, Amazon Bedrock ke cloud credentials churane ke liye. Peak par 13 minute mein 48,000 requests aayi — 28,000 API endpoints target hue, 40+ disposable accounts aur 290 proxies istemal hue. Perplexity ne sab kuch block kar diya, lekin attacker ke exposed server se pata chala ke do aur companies waqai breach hui thin. Hamla Cairn naam ke open-source AI pentest tool se chalaya gaya tha.",
-      "title": "AI hacker ne Perplexity par 2 hafte hamla kiya — 13 minute mein 48,000 requests",
-      "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/"
-    },
-    {
-      "source": "Gadgets 360",
-      "summary": "OpenAI ne ChatGPT for Financial Services launch kar diya — banks aur financial firms ke liye aik khaas ChatGPT Work experience, jis mein Daloopa, PitchBook, LSEG News aur Crunchbase ka built-in financial data, GPT-6 Astra ki reasoning aur 50+ connectors hain. Research, financial modelling aur client documents ke liye banaya gaya hai, enterprise-grade security controls ke sath.",
-      "title": "ChatGPT ab banks ke liye — financial data aur GPT-6 Astra ke sath",
-      "url": "https://turbo.gadgets360.com/en/ai/chatgpt-for-financial-services-launched-features-availability-news-12032471"
+      "source": "Perplexity",
+      "summary": "Perplexity ne bataya ke aik autonomous LLM-driven agent ne Oct–Nov mein do hafte tak us ke systems par hamla kiya, Amazon Bedrock credentials churaane ki koshish mein 2 November ko 13 minute mein taqreeban 48,000 requests bhej di. Hamla open-source Cairn harness se chalaya gaya tha. Perplexity ke controls ne har probe rok di — koi data ya credentials leak nahi hue. Lekin usi attacker ne doosri do companies mein ghus kar credentials chura liye, jin ko Perplexity ne khabardar kar diya.",
+      "title": "AI hacker ne Perplexity par 13 minute mein 48,000 attacks kiye — sab fail",
+      "url": "https://www.perplexity.ai/en-GB/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker"
     }
   ],
   "pakistan": [
     {
-      "source": "Qatar Tribune",
-      "summary": "Bannu district mein aik roadside bomb ne school se ghar jaate hue bachon wale rickshaw ko nishana banaya — 3 bachay shaheed aur 10 afraad zakhmi hue. KP hukumat ki tarjuman Samar Haroon Bilour ke mutabiq bomb banned Tehreek-e-Taliban Pakistan (TTP) ne lagaya tha. Ussi din security forces ne Balochistan mein do din ke operations mein 16 dehshatgard maar diye.",
-      "title": "Bannu mein roadside bomb: 3 bachay shaheed, 10 zakhmi",
-      "url": "https://www.qatar-tribune.com/article/267628/world/bombing-kills-3-schoolchildren-in-pakistan"
+      "source": "The Express Tribune",
+      "summary": "US Treasury ki FinCEN ne UBL ki UAE branches ko dollar correspondent banking se kaatne ki tajweez di — ilzam hai ke Iranian shadow-banking networks se munsalik transactions hue. Khabar par UBL ke shares 10% gir gaye aur KSE-100 index 2,852 points (1.61%) gir kar 174,242 par band hua; UBL akele taqreeban aadhe nuqsan ka zimmedar raha. UBL ne internal investigation shuru kar di hai aur kaha hai ke Pakistan operations is se mutasir nahi honge.",
+      "title": "UBL par US pabandi ki khabar — PSX 2,852 points gir gaya",
+      "url": "https://tribune.com.pk/story/2643789/psx-plunges-2852-points-on-us-treasury-move"
+    },
+    {
+      "source": "Islamabad Insider",
+      "summary": "PM Shehbaz Sharif aaj (4 December) Tehran mein 18th ECO Summit mein shirkat karenge, jahan wo Iranian President Masoud Pezeshkian aur doosre leaders se mulaqat bhi karenge. Summit ka theme 'Prosperous ECO Region through Stronger Solidarity and Integration' hai. Ye dorah un ke Russia visit ke foran baad ho raha hai, jahan unhon ne Putin se mulaqat aur pehli railway cargo January mein bhejne ka elan kiya tha.",
+      "title": "PM Shehbaz aaj Tehran mein — ECO Summit mein shirkat",
+      "url": "https://islamabad-insider.com/pm-shehbaz-to-visit-iran-on-friday-for-eco-summit/"
     },
     {
       "source": "Dawn",
-      "summary": "Hukumat ne petrol ki qeemat Rs2 barha kar Rs312 per litre kar di, jabke high-speed diesel Rs340 par unchanged rahe ga — nayi qeematein aaj 3 December se effective hain, OGRA notification ke mutabiq. Petrol par Rs114 per litre taxes aur duties lag rahe hain. Guzishta hafte ki kami ke baad petrol aur diesel dono ki qeematein 18 July ki satah se neeche aa gayi hain.",
-      "title": "Petrol Rs2 mehnga — Rs312/litre, diesel Rs340 par barkarar",
+      "summary": "Government ne petrol Rs2 per litre mehnga kar diya — ab Rs312 per litre, jabke high-speed diesel Rs340 par barqarar hai. OGRA notification ke mutabiq nayi qeematein 3 December se lagu hain. Petrol par Rs114 aur diesel par Rs100 per litre taxes aur duties lage hue hain. Ye izafa Middle East tanaza ke baad global oil market ki volatility ke darmiyan aaya hai.",
+      "title": "Petrol Rs2 mehnga — ab Rs312 per litre",
       "url": "https://www.dawn.com/news/2048567"
     },
     {
-      "source": "Pakistan Observer",
-      "summary": "Senate Finance Committee ne illegal online gambling networks ki probe li — State Bank ne 526 suspicious accounts identify kar ke NCCIA ko diye, aur banks ne 2,000 se zyada accounts flag kiye. FIA aur NCCIA ki investigations mein Faisalabad mein Rs119.93 arab, Gujranwala mein Rs195 arab aur Karachi mein Rs240 arab ki transactions samne aayi — kul taqreeban Rs555 arab ka turnover. JazzCash ne 100+ aggregator accounts band kar diye. Committee ne SBP, SECP aur NCCIA se jawab manga hai; ilzamaat abhi sabit nahi hue.",
-      "title": "Senate mein Rs555 arab juay ki probe — Easypaisa, JazzCash se sawal",
-      "url": "https://pakobserver.net/easypaisa-jazzcash-face-senate-heat-over-use-of-digital-wallets-in-billion-rupee-betting-networks/"
+      "source": "ARY News",
+      "summary": "Punjab government ne Lahore mein E-Swap electric bike-sharing service launch kar di — pehle phase mein 25 stations, har station par 20 e-bikes, aur 8 park-and-ride locations. Ride Rs39.9 se shuru hoti hai (pehle 5 minute ya 2 km), phir har agle 5 minute/2 km par Rs29.9. ESwap Share app se CNIC aur driving licence se register kar ke QR scan kar ke bike unlock ki ja sakti hai.",
+      "title": "Lahore mein E-Swap e-bike sharing — ride sirf Rs39.9 se",
+      "url": "https://arynews.tv/punjab-launches-e-swap-electric-bike-sharing-service-rides-start-at-rs39-9"
+    },
+    {
+      "source": "Business Recorder",
+      "summary": "Federal cabinet ne manzoori de di ke Rs1,000 ka note polymer (plastic) par chhapega, aur Rs10 aur Rs20 ke paper notes band kar ke un ki jagah sikke jari kiye jayenge. Nayi series mein Rs50, Rs100, Rs500, Rs1,000 aur Rs5,000 ke notes honge, launch 23 March 2027 ko tajweez hai. Wajah: jaali notes ka barhta khatra aur chhoti denominations ki printing cost bachana.",
+      "title": "Rs1,000 ka note ab plastic ka — Rs10, Rs20 ke note khatam, sikke aayenge",
+      "url": "https://www.brecorder.com/news/40451817"
     },
     {
       "source": "Dawn",
-      "summary": "Pakistan UNDP ke Human Development Index mein 168 se 166th number par aa gaya — score 0.544 se barh kar 0.560 ho gaya, aur mulk 2020 ke baad pehli dafa 'low' se 'medium' human development category mein wapas aa gaya. Lekin jab inequality ko adjust kiya jaye to score 33.9% gir kar 0.370 reh jata hai, aur 38.3% abadi multidimensional poverty mein hai. India 127th number par 'high' category mein chala gaya.",
-      "title": "Pakistan HDI mein 'medium' category mein wapas — 166th number par",
-      "url": "https://www.dawn.com/news/2048527"
-    },
-    {
-      "source": "Dawn",
-      "summary": "Election Commission ne Punjab local government elections ka schedule jari kar diya — pehle phase mein 7 February 2027 ko 21 districts ki 3,161 union councils mein polling hogi, subah 8 se shaam 4 baje tak. Nomination papers 14 se 18 December tak jama honge, election symbols 11 January ko milenge, aur results 8 se 10 February tak announce honge. Punjab mein aakhri LG elections 2015 mein hue thay. ECP ne development schemes aur sarkari resources ke istemal par pabandi laga di hai.",
-      "title": "Punjab LG elections: pehla phase 7 February 2027, 21 districts mein polling",
-      "url": "https://www.dawn.com/news/2048550"
-    },
-    {
-      "source": "Edelstam Foundation",
-      "summary": "Dr Mahrang Baloch ko 2026 ka Edelstam Prize diya ja raha hai — aaj 3 December ko Stockholm ke House of Nobility mein ceremony hogi, lekin wo jail mein hain, is liye un ki taraf se Mir Balakh Sher award wasool karein ge. Prize un ki enforced disappearances ke khilaf peaceful struggle aur human rights ki khidmat par mila hai. June 2026 mein Quetta ki aik anti-terrorism court ne unhein do life terms ki saza sunayi thi; Balochistan High Court ne un ki appeal sunne ke liye qabool kar li hai.",
-      "title": "Mahrang Baloch ko Edelstam Prize — aaj Stockholm mein ceremony, wo jail mein",
-      "url": "https://www.edelstam.org/laureate-2026/"
+      "summary": "JUI-F ne Maulana Fazlur Rehman ki alleged house arrest aur Sindh leader Rashid Mahmood Soomro ki giraftari ke khilaf Sindh ke shehron — Karachi, Sukkur, Larkana, Jacobabad — mein protest rallies nikali. Party ne warning di ke agar 5 December tak leaders reha na hue to 7 December se mulk bhar mein highways aur railway stations block kiye jayenge. Hukumat ne detention ki tardid ki hai; Larkana Bar Association ne bhi giraftari ki muzammat ki.",
+      "title": "JUI-F ki Sindh bhar mein protest — 7 Dec se highways band karne ki dhamki",
+      "url": "https://www.dawn.com/news/2048606"
     }
   ]
 }
