@@ -1,79 +1,73 @@
 {
-  "updated_at": "2026-12-04T07:02:11+05:00",
+  "updated_at": "2026-12-05T07:00:22+05:00",
   "tech": [
     {
-      "source": "MarketWatch",
-      "summary": "NSA ne bataya ke AI companies ne aisi discoveries share ki hain jo aaj ki cryptography ko affect karti hain; Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI aur Oracle ne joint statement mein NIST post-quantum standards foran apnane ki himayat ki. Cloudflare ne apna full post-quantum deadline 2029 se 2027 kar diya. Bitcoin taqreeban 9% gir kar $54,419 par aa gaya, Ethereum 3% gira. Agencies ne saaf kaha ke fori aur wasee khatra nahi hai — ye migration tez karne ki warning hai.",
-      "title": "Encryption ka 'quantum' alarm — Bitcoin 9% gira, Cloudflare 2027 tak post-quantum",
-      "url": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d"
+      "source": "AI Weekly",
+      "summary": "Trump administration ki AI task force ne chhe frontier labs (OpenAI, Anthropic, Google, Meta, Nvidia, SpaceX) ko pehli dafa sakht tareekhein de di hain — 31 December tak internal safety team aur bahar ka auditor hire karna hoga, aur 31 January tak independent compliance committee aur internal control standards tayyar karne honge. Accord ab bhi non-binding hai — deadline miss karne par koi saza tay nahi, aur 'critical areas' ki tareef bhi abhi unclear hai.",
+      "title": "White House ne AI labs ko deadline de di — 31 Dec tak safety auditor hire karo",
+      "url": "https://aiweekly.co/alerts/trump-ai-task-force-sets-dec-31-audit-deadline-for-six-labs"
+    },
+    {
+      "source": "CASRAI",
+      "summary": "DeepSeek ne 3 December ko apni AI Systemic Risk Management Policy publish kar di — teen tiers (L1, L2, L3) aur chaar risk areas (cyberattacks, chemical/biological, manipulation, loss of control). Jo model frontier level tak pohanch jaye, us ke open weights tab tak release nahi honge jab tak 'red-line' analysis mein documented safety margin na mil jaye. Company kehti hai wo open-weight approach par qaim hai, lekin sab se taqatwar models shayad sirf hosted service ke zariye milen.",
+      "title": "DeepSeek ke top models ab free download nahi — safety margin ke baghair weights band",
+      "url": "https://casrai.org/news/deepseek-systemic-risk-policy-open-weight-release-limits-2026"
     },
     {
       "source": "Al Jazeera",
-      "summary": "Senate Banking Committee ke samne 3 ghante ki hearing mein Nvidia CEO Jensen Huang ne maan liya ke un ke advanced AI chips wale computers China smuggle ho rahe hain — lekin kaha Nvidia ne jaan boojh kar restricted chips nahi beche. Senators ne un ke alleged Chinese spy Alice Huang se taluq, Megaspeed diversion aur Trump ki madakhilat par sawal uthaye. Committee ne Commerce Secretary Lutnick ko 17 Dec par na aane par subpoena ki ijazat de di.",
-      "title": "Huang ne maan liya: Nvidia chips China smuggle ho rahe hain",
-      "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways"
+      "summary": "TSMC ne Arizona mein apne paanchwe fab ki groundbreaking par mazeed $100 billion ka elan kar diya — total US investment ab $365 billion ho gaya, jo US history ki sab se bari foreign direct investment hai. Naya 900-acre South Campus 40,000 construction jobs aur 18,000 direct jobs dega. Trump ne taqreeb mein shirkat ki; Apple, AMD, Broadcom aur Qualcomm ke CEOs bhi maujood thay — Nvidia ke Jensen Huang nahi aaye. Magar elan ke din hi TSMC ka stock 4% se zyada gira, Nasdaq 2.3% down.",
+      "title": "TSMC Arizona mein mazeed $100bn — total $365bn, Trump bhi groundbreaking par",
+      "url": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
     },
     {
-      "source": "TechCrunch",
-      "summary": "OpenAI ne SpaceX se naya agreement kar liya — us ke GPT-6 models, jin mein Astra aur Sol 6.2 shamil hain, Grok Build (pehle Cursor) mein available rahenge. August mein OpenAI ne SpaceX ke $60 billion mein Cursor khareedne ke baad 12 November se access khatam karne ka elan kiya tha. Deal mein models ke istemal par sakht protections bhi hain; financial terms nahi bataye gaye.",
-      "title": "OpenAI ne U-turn liya — GPT-6 Grok Build mein rahega",
-      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
+      "source": "BetaNews",
+      "summary": "China ki MiniMax ne apna flagship model M4 launch kar diya — 2.74 trillion total parameters, har token par 66 billion active, aur 1 million token context window. Khaas baat ye hai ke model Huawei ke Ascend 950DT chips ke liye tune kiya gaya hai — company ka dawa hai ke per-chip throughput 1,589 tokens/sec hai, jo Nvidia GB300 par chalne wale models ke barabar hai. Filhal sirf paid API par available hai; open weights safety reviews ke baad 'kuch hafton mein' aayenge.",
+      "title": "MiniMax M4: 2.74 trillion parameters, Huawei chips par — Nvidia ki zaroorat nahi?",
+      "url": "https://betanews.com/article/minimax-m4-model-api-launch/"
     },
     {
-      "source": "European Commission",
-      "summary": "European Commission ne preliminary findings mein kaha ke Meta ne Facebook aur Instagram par scam ads se users ko bachane mein Digital Services Act ki khilafwarzi ki — lakhon deceptive ads ne EU mein arabon impressions banaye. Scammers AI deepfakes se mashhoor shakhsiyat ki shakal mein investment scams chala rahe the. Agar findings confirm hui to Meta par us ki global turnover ka 6% tak jurmana lag sakta hai. Meta ne findings ko 'firmly reject' kar diya.",
-      "title": "EU ka Meta par ilzam: crore scam ads, arabon impressions",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
+      "source": "BleepingComputer",
+      "summary": "European Commission ne preliminary finding mein kaha ke Meta ne Digital Services Act ki khilaf-warzi ki — Facebook aur Instagram par lakhon scam ads, jin ke billions impressions thay, rokne mein nakami hui. Ads mein AI-generated celebrity impersonation wali fake investment schemes shamil hain. Agar finding confirm hui to Meta par us ki global annual turnover ka 6% tak jurmana lag sakta hai (lag bhag $12bn). Meta ne findings reject kar di hain — kehta hai 2025 mein 159 million scam ads hataye, jin mein se 92% report hone se pehle.",
+      "title": "EU ne Meta ko scam ads par warning — 6% turnover tak jurmana ho sakta hai",
+      "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/"
     },
     {
       "source": "Channel News Asia",
-      "summary": "Anthropic ne elan kiya ke wo 2027 ke shuru mein India mein aik applied frontier AI lab kholega, jahan local engineers government agencies, research idaron aur non-profits ke sath mil kar Claude ko public services, healthcare, agriculture, skilling aur cyber defence mein istemal karenge. India Claude.ai ki US ke baad doosri sab se bari market hai; Anthropic pehle hi CERT-In aur National e-Governance Division ke sath kaam kar raha hai.",
-      "title": "Anthropic ka India mein applied AI lab — 2027 se shuru",
-      "url": "https://www.channelnewsasia.com/business/anthropic-launch-applied-frontier-ai-lab-in-india-in-early-2027-6602441"
-    },
-    {
-      "source": "Perplexity",
-      "summary": "Perplexity ne bataya ke aik autonomous LLM-driven agent ne Oct–Nov mein do hafte tak us ke systems par hamla kiya, Amazon Bedrock credentials churaane ki koshish mein 2 November ko 13 minute mein taqreeban 48,000 requests bhej di. Hamla open-source Cairn harness se chalaya gaya tha. Perplexity ke controls ne har probe rok di — koi data ya credentials leak nahi hue. Lekin usi attacker ne doosri do companies mein ghus kar credentials chura liye, jin ko Perplexity ne khabardar kar diya.",
-      "title": "AI hacker ne Perplexity par 13 minute mein 48,000 attacks kiye — sab fail",
-      "url": "https://www.perplexity.ai/en-GB/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker"
+      "summary": "AI coding agent Devin banane wali Cognition ne $3 billion se zyada raise kar liye — valuation $78 billion, jo September ke $48bn se 60% zyada hai. Company ki annualised revenue run-rate $900 million se barh kar $1.4 billion ho gayi. Saath hi Devin ko AWS Transform mein integrate kar diya gaya hai, taake purani legacy code ko modernise kiya ja sake. Round ko Founders Fund, General Catalyst, Lightspeed, Khosla Ventures aur Avenir ne lead kiya.",
+      "title": "Devin wali Cognition $78bn ki ho gayi — $3bn raise, revenue $1.4bn run-rate",
+      "url": "https://www.channelnewsasia.com/business/ai-startup-cognition-valued-78-billion-in-3-billion-funding-round-6603351"
     }
   ],
   "pakistan": [
     {
-      "source": "The Express Tribune",
-      "summary": "US Treasury ki FinCEN ne UBL ki UAE branches ko dollar correspondent banking se kaatne ki tajweez di — ilzam hai ke Iranian shadow-banking networks se munsalik transactions hue. Khabar par UBL ke shares 10% gir gaye aur KSE-100 index 2,852 points (1.61%) gir kar 174,242 par band hua; UBL akele taqreeban aadhe nuqsan ka zimmedar raha. UBL ne internal investigation shuru kar di hai aur kaha hai ke Pakistan operations is se mutasir nahi honge.",
-      "title": "UBL par US pabandi ki khabar — PSX 2,852 points gir gaya",
-      "url": "https://tribune.com.pk/story/2643789/psx-plunges-2852-points-on-us-treasury-move"
+      "source": "Reuters",
+      "summary": "Balochistan ke Chagai district mein Barrick Mining ke Reko Diq copper-gold project ke camp par hamla hua — militants ne kai afraad ko yarghamal bana liya, jin mein foreign nationals bhi shamil hain. CM Sarfraz Bugti ke mutabiq security forces ka rescue operation jari hai; aik military official ne bataya ke 3-4 yarghamal hain aur koi civilian ya foreign casualty nahi hui. Balochistan government ne hamle ka ilzaam BLA par lagaya, jabke BLF ne zimmedari qabool ki. Barrick ne pehle hi security concerns ki wajah se project ka review mid-2027 tak extend kar rakha hai.",
+      "title": "Reko Diq par hamla — foreigners samait yarghamal, rescue operation jari",
+      "url": "https://www.reuters.com/world/asia-pacific/militants-attack-barricks-reko-diq-project-pakistan-take-hostages-2026-12-04/"
     },
     {
-      "source": "Islamabad Insider",
-      "summary": "PM Shehbaz Sharif aaj (4 December) Tehran mein 18th ECO Summit mein shirkat karenge, jahan wo Iranian President Masoud Pezeshkian aur doosre leaders se mulaqat bhi karenge. Summit ka theme 'Prosperous ECO Region through Stronger Solidarity and Integration' hai. Ye dorah un ke Russia visit ke foran baad ho raha hai, jahan unhon ne Putin se mulaqat aur pehli railway cargo January mein bhejne ka elan kiya tha.",
-      "title": "PM Shehbaz aaj Tehran mein — ECO Summit mein shirkat",
-      "url": "https://islamabad-insider.com/pm-shehbaz-to-visit-iran-on-friday-for-eco-summit/"
-    },
-    {
-      "source": "Dawn",
-      "summary": "Government ne petrol Rs2 per litre mehnga kar diya — ab Rs312 per litre, jabke high-speed diesel Rs340 par barqarar hai. OGRA notification ke mutabiq nayi qeematein 3 December se lagu hain. Petrol par Rs114 aur diesel par Rs100 per litre taxes aur duties lage hue hain. Ye izafa Middle East tanaza ke baad global oil market ki volatility ke darmiyan aaya hai.",
-      "title": "Petrol Rs2 mehnga — ab Rs312 per litre",
-      "url": "https://www.dawn.com/news/2048567"
-    },
-    {
-      "source": "ARY News",
-      "summary": "Punjab government ne Lahore mein E-Swap electric bike-sharing service launch kar di — pehle phase mein 25 stations, har station par 20 e-bikes, aur 8 park-and-ride locations. Ride Rs39.9 se shuru hoti hai (pehle 5 minute ya 2 km), phir har agle 5 minute/2 km par Rs29.9. ESwap Share app se CNIC aur driving licence se register kar ke QR scan kar ke bike unlock ki ja sakti hai.",
-      "title": "Lahore mein E-Swap e-bike sharing — ride sirf Rs39.9 se",
-      "url": "https://arynews.tv/punjab-launches-e-swap-electric-bike-sharing-service-rides-start-at-rs39-9"
-    },
-    {
-      "source": "Business Recorder",
-      "summary": "Federal cabinet ne manzoori de di ke Rs1,000 ka note polymer (plastic) par chhapega, aur Rs10 aur Rs20 ke paper notes band kar ke un ki jagah sikke jari kiye jayenge. Nayi series mein Rs50, Rs100, Rs500, Rs1,000 aur Rs5,000 ke notes honge, launch 23 March 2027 ko tajweez hai. Wajah: jaali notes ka barhta khatra aur chhoti denominations ki printing cost bachana.",
-      "title": "Rs1,000 ka note ab plastic ka — Rs10, Rs20 ke note khatam, sikke aayenge",
-      "url": "https://www.brecorder.com/news/40451817"
+      "source": "Reuters",
+      "summary": "PM Shehbaz Sharif ne Tehran mein ECO Summit ke mauqe par Iran aur US ke darmiyan talks ki mezbaani Islamabad mein karne ki peshkash dobara ki — kaha ke dialogue aur diplomacy hi ikhtilafat khatam karne ka rasta hai. Iranian President Pezeshkian ne bhi kaha ke Iran US se dialogue ke liye tayyar hai, magar apne defence ke haq par qaim hai. Shehbaz ne Russia ka pehla official visit mukammal kar ke Tehran pohanchay thay; summit ke baad wo Pakistan wapas aa gaye.",
+      "title": "Shehbaz ne Iran-US talks ki mezbaani ki peshkash — Islamabad mein baat-cheet?",
+      "url": "https://www.reuters.com/world/asia-pacific/pakistan-pm-offers-host-iran-us-talks-islamabad-2026-12-04/"
     },
     {
       "source": "Dawn",
-      "summary": "JUI-F ne Maulana Fazlur Rehman ki alleged house arrest aur Sindh leader Rashid Mahmood Soomro ki giraftari ke khilaf Sindh ke shehron — Karachi, Sukkur, Larkana, Jacobabad — mein protest rallies nikali. Party ne warning di ke agar 5 December tak leaders reha na hue to 7 December se mulk bhar mein highways aur railway stations block kiye jayenge. Hukumat ne detention ki tardid ki hai; Larkana Bar Association ne bhi giraftari ki muzammat ki.",
-      "title": "JUI-F ki Sindh bhar mein protest — 7 Dec se highways band karne ki dhamki",
-      "url": "https://www.dawn.com/news/2048606"
+      "summary": "United Bank Limited ne internal investigation shuru kar di — US Treasury ki FinCEN ne tajweez di hai ke bank ki UAE branches ko US financial system se kaat diya jaye, kyunke ilzaam hai ke unhon ne January 2024 se $775 million se zyada ki transactions Iranian shadow banking networks se judi companies ke liye process ki thin. US ne UBL ke aik Dubai employee Omer Farooq Butt par bhi sanctions lagaye. UBL aur State Bank ne wazeh kiya ke action sirf UAE branches tak mehdood hai — Pakistan mein operations par koi asar nahi. UAE central bank ne bhi UBL branches mein AML violations paye.",
+      "title": "UBL ne internal probe shuru — US ne UAE branches par Iran-linked ilzaam lagaye",
+      "url": "https://www.dawn.com/news/2048721"
+    },
+    {
+      "source": "Dawn",
+      "summary": "Hukoomat ne OGRA notification ke zariye petrol ki qeemat Re1 kam kar ke Rs311 per litre aur high-speed diesel Rs2 barha kar Rs342 per litre kar di — nayi qeematein 4 December se laagu hain. Petrol par Rs114 aur diesel par Rs100 per litre taxes aur duties ab bhi lag rahe hain. 17 July se fuel prices taqreeban rozana revise ho rahi hain, Iran-US tensions ke baad international market ki fluctuations ki wajah se.",
+      "title": "Petrol Re1 sasta (Rs311), diesel Rs2 mehnga (Rs342) — rozana qeematon ka silsila jari",
+      "url": "https://www.dawn.com/news/2048799"
+    },
+    {
+      "source": "Geo News",
+      "summary": "Pakistan aur Russia ki ITMO University (St Petersburg) ne MoU sign kar liya — 1,000 Pakistani students AI aur IT ki taleem ke liye Russia jayenge, aur hukoomat un ke tamam taleemi akhrajaat uthayegi. Selection agle 50 dinon mein merit par hogi — chaaron provinces, Gilgit-Baltistan aur Azad Kashmir se. PM Shehbaz ne kaha ke ye mauqa un honhaar students ke liye hai jin ke walidain higher education ka kharcha nahi utha sakte. ITMO mein abhi sirf 35 Pakistani students parh rahe hain — PM ne umeed zahir ki ke ye tadad 3,500 tak jaye.",
+      "title": "1,000 Pakistani students Russia jayenge AI/IT parhne — hukoomat kharcha uthayegi",
+      "url": "https://www.geo.tv/latest/693821-pakistan-signs-mou-with-russian-university-to-train-1000-students-in-ai-it"
     }
   ]
 }
