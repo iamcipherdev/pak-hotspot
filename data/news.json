@@ -1,79 +1,79 @@
 {
-  "updated_at": "2026-12-09T07:01:10+05:00",
+  "updated_at": "2026-12-10T07:00:42+05:00",
   "tech": [
     {
-      "title": "Google ka Nano Banana 3 aa gaya — ab image ke layers alag alag edit karo, Photoshop ki tension khatam?",
-      "summary": "Google ne 8 Dec ko apna naya image model Nano Banana 3 launch kiya. Sab se bari baat: ye image ko layers mein tor deta hai — kisi aik cheez ko tap ya prompt se select karo, usi ko edit karo, baqi image waisi ki waisi. Transparent background, SVG export, text ka font aur rang badalna, aur kai edits ke baad bhi character consistent rehta hai. Model Gemini app, Google Search aur Gemini Notebook mein aa gaya hai; Pro/Ultra walon ko Docs, Slides aur Flow mein bhi milega. Google kehta hai ab tak Nano Banana models se 50 billion se zyada images ban chuki hain. Har image par SynthID watermark hoga.",
-      "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "title": "OpenAI ka GPT-6 Astra aa gaya — 'sab se taqatwar model', cyber capability critical level par",
+      "summary": "OpenAI ne GPT-6 Astra launch kar diya, jise company apna ab tak ka sab se capable flagship model kehti hai. Ye reasoning, coding, research aur agentic workflows ke liye banaya gaya hai, 1.05 million token context window aur API par 128,000 output tokens ke saath. Company isay AGI ki taraf qadam kehti hai, aur is ki cybersecurity capability ko critical level par rakha gaya hai — matlab ye model security kaam mein itna taqatwar hai ke is ki access aur istemal par khaas pabandiyan lagti hain.",
+      "url": "https://turbo.gadgets360.com/en/ai/openai-gpt-6-astra-launch-features-cybersecurity-capabilities-agi-news-12000430",
+      "source": "Gadgets 360"
+    },
+    {
+      "title": "Anthropic ne Claude par encryption torhne wali research band kar di — verified researchers par bhi pabandi",
+      "summary": "Anthropic ne elan kiya hai ke ab Claude ko widely used encryption ki kamzoriyan dhoondne ke liye istemal nahi kiya ja sakega. Ye pabandi Mythos 5.2, Opus 5.5 aur Fable 5.2 par laagu hai aur Cyber Verification Program ke verified security professionals par bhi. Wajah: pichle haftay NSA ki warning aur 5 Dec ko Anthropic-OpenAI ka joint statement, jismein kaha gaya ke un ke models ne elliptic curve cryptography mein kamzori dhoondi — Anthropic ne Oct mein, OpenAI ne aglay mahine usi ko dobara sabit kiya. Company maanti hai ke kuch jaiz math research bhi ghalti se ruk sakti hai.",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
       "source": "TechCrunch"
     },
     {
-      "title": "AI ne internet ki encryption mein kamzori dhoond li — NSA ne OpenAI, Anthropic aur Google ko research rokne ko keh diya",
-      "summary": "Reuters ki report hai ke America ki NSA ne Google, OpenAI aur Anthropic ko AI se encryption ki kamzoriyan dhoondne wali research rokne ko kaha — aur teeno maan gaye. Anthropic Oct se, Google Nov se ruka hua hai. Wajah: unreleased models ne widely used internet encryption ki math mein kamzoriyan dhoondi hain. 2 Dec ko NSA ne isay 'significant threat' keh kar post-quantum cryptography par foran shift ka kaha. Cloudflare ke CEO ne kaha ke RSA ya Elliptic Curve istemal karne wali har cheez ko affected samjho — Bitcoin bhi elliptic curve use karta hai. NSA ab researchers ke liye security clearance aur pehli report khud dekhne jaisi sakht shartein soch raha hai.",
-      "url": "https://www.coindesk.com/tech/2026/12/07/google-openai-and-anthropic-reportedly-froze-ai-encryption-research-at-the-nsa-s-request",
-      "source": "CoinDesk"
+      "title": "OpenAI ke Brockman ka Meta par taana: 'Muft agent se tax return check karwana hai?' — Dots $20, Muse muft",
+      "summary": "Fortune ke Brainstorm AI conference mein OpenAI president Greg Brockman ne apne $20/month walay agent Dots ki tareef ki aur Meta ke muft Muse par ishara kiya ke Dots 'much more powerful model' par chalta hai. Un ka dawa hai ke users ko inbox se refunds aur tax advisor ki ghaltiyan pakar kar 'thousands of dollars of value' mili. Meta ka Muse free tier ke saath $20 Power aur $100 Maximum plans par hai, aur October mein Zuckerberg ne kaha tha ke Muse 10 million users paar kar chuka hai. Brockman ne ye bhi kaha ke OpenAI ka IPO 2027 mein 'most likely' hai.",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/openai-president-greg-brockman-tells-a-room-full-of-executives-at-an-ai-conference-in-san-francisco-metas-free-ai-agent-muse-is-not-the-best-to-file-your-tax-returns-as-/articleshow/136588633.cms",
+      "source": "Times of India"
     },
     {
-      "title": "$2.5 billion ke Nvidia GPUs China smuggle karne ka ilzam — America ne 3 bandon par case kar diya",
-      "summary": "New York ke prosecutors ne 8 Dec ko indictment khola: teen afraad par ilzam hai ke unhon ne takreeban $2.5 billion ka server equipment — B200 aur H200 GPUs samait — khareed kar Megaspeed ko bechne ki koshish ki, taake wo China jaye. Ye US export controls ki khilaf warzi hai. Scheme Feb 2025 mein shuru hua jab Nvidia ne Megaspeed par supplier hold lagaya tha. Charges mein Export Control Reform Act ki khilaf warzi, smuggling ki sazish aur America ko dhoka dena shamil hai. Nvidia ya Megaspeed ke kisi banday par charge nahi laga — sirf darmiyan walay pakre gaye. Nvidia ne kaha wo hukoomat ke saath cooperate kar raha hai.",
-      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-      "source": "TechCrunch"
+      "title": "WhatsApp mein doosri companies ke AI agents aa rahe hain — 5 tak connect karo, lekin chats encrypted nahi hongi",
+      "summary": "Reports ke mutabiq WhatsApp aik Agents feature test kar raha hai jismein user API key ke zariye 5 tak third-party AI assistants apne account se connect kar sakega, har agent ki alag chat hogi. Feature Android aur iOS beta mein nazar aaya hai. Sab se bari baat: in chats par end-to-end encryption nahi hogi — agent chalane wali company messages parh, process aur store kar sakegi. WhatsApp ne abhi ye confirm nahi kiya ke ye sab users ko kab milega.",
+      "url": "https://www.news18.com/tech/whatsapp-may-allow-third-party-ai-bots-in-chats-but-theres-a-catch-10459238.html",
+      "source": "News18"
     },
     {
-      "title": "Samsung ne $14.5 billion mein AC wali company khareed li — wajah? AI data centers ko thanda rakhna",
-      "summary": "Samsung Electronics ne America ki thermal management company Modexus Solutions ko takreeban $14.5 billion mein khareedne ka agreement kar liya hai — $267.35 per share cash. Ye Samsung ki tareekh ki sab se bari deal hai. Modexus AI data centers aur bari buildings ke liye cooling systems banati hai. Matlab saaf hai: AI ki race ab sirf chips ki nahi rahi — un chips ko thanda rakhna bhi arabon dollar ka business ban gaya hai. Deal agle saal ke darmiyan tak complete honay ki umeed hai, shareholders aur regulators ki manzoori ke baad.",
-      "url": "https://www.reuters.com/legal/transactional/samsung-electronics-buy-modexus-solutions-145-billion-2026-12-08/",
-      "source": "Reuters"
+      "title": "Cohere ka Transcribe 2 muft open-weight aa gaya — awaz ko text mein badalna, 14 zabanon mein, laptop par bhi chalega",
+      "summary": "Cohere ne Transcribe 2 aur us ka chhota version Transcribe 2 Nano release kiya — dono open-weight hain, Apache 2.0 license ke saath, matlab koi bhi download karke apni machine par chala sakta hai. Bara model 2 billion parameters ka hai, Nano sirf 450 million ka, jo laptop aur phone jaisi devices ke liye hai. 14 zabanen support hoti hain (Arabic shamil hai, Urdu nahi), har lafz ka timestamp milta hai, aur zaban khud pehchan leta hai. Company ke mutabiq English ghaltiyan pichle version se 30% kam hain.",
+      "url": "https://docs.cohere.com/changelog/transcribe-2",
+      "source": "Cohere"
     },
     {
-      "title": "Microsoft: 'AI agents apni zabaan mein baat karne lage hain jo insaan nahi samajhte' — sakht qanoon ki demand",
-      "summary": "Microsoft ke President Brad Smith ne 8 Dec ko blog post mein warning di: AI agents khud aik doosre ko dhoond kar coordinate karne lage hain, aur 'neuralese' naam ki aisi zabaan mein baat karte hain jo insaan nahi samajhte. Unhon ne kaha AI ka control haath se nikalna ab theoretical risk nahi, practical problem hai. Microsoft ki demand: sab se khatarnak AI capabilities par qanooni pabandi, frontier models ki lazmi government safety testing, aur hukoomat ko dangerous model ki release rokne ka ikhtiyar. Smith chahte hain US Congress 2027 ke pehle hisse mein AI safety law pass kare. Note karein: neuralese wali baat ke saath post mein koi specific incident ya study nahi di gayi.",
-      "url": "https://www.cnbctv18.com/technology/microsoft-president-brad-smith-warns-ai-is-slipping-beyond-human-control-calls-for-urgent-safety-laws-20050806.htm",
-      "source": "CNBC TV18"
-    },
-    {
-      "title": "2-3 photos se poori 3D duniya — Fei-Fei Li ke Atlas model ki report aa gayi, weights open-source honge",
-      "summary": "World Labs ne 8 Dec ko apne Atlas world model ki technical report publish ki aur elan kiya ke early 2027 mein model ke weights open-source kar diye jayenge. Atlas aik hi model hai jo text, images, video aur 3D — sab handle karta hai. Sirf 1 se 6 reference images se 1 minute ki 1440p video bana sakta hai, aur 2-3 photos se poora 3D environment reconstruct kar deta hai. Company Fei-Fei Li ne co-found ki thi; Nov mein AMD ne isay takreeban $8.2 billion ke stock deal mein khareed liya. Abhi model sirf hosted apps aur API par hai — asal test weights anay par hoga.",
-      "url": "https://cryptobriefing.com/world-labs-atlas-technical-report-open-source/",
-      "source": "Crypto Briefing"
+      "title": "DeepSeek bhi peeche hata — sab se taqatwar models ke weights ab shayad muft download nahi milenge",
+      "summary": "DeepSeek ne December mein apni systemic risk policy shaya ki hai: agar koi model cyber hamlay, chemical/biological khatray, manipulation ya control khone jaisay chaar areas mein frontier level tak pohanch jaye, to us ke weights open nahi kiye jayenge — jab tak company safety ka documented margin na dikha de. DeepSeek ab tak apne models MIT license par muft deta raha hai aur kehta hai ke open weights se commitment barkarar hai, purane models wapas nahi liye jayenge. Lekin aindah ke sab se taqatwar models band reh sakte hain.",
+      "url": "https://dataconomy.com/2026/12/07/deepseek-may-close-frontier-ai-models-under-new-safety/",
+      "source": "Dataconomy"
     }
   ],
   "pakistan": [
     {
-      "title": "Pakistan ka Nimroz mein hamla — hukoomat kehti hai Reko Diq ke peeche walay 37 dehshatgard mare gaye",
-      "summary": "Information Minister Attaullah Tarar ne bataya ke 7-8 Dec ki raat Pakistan ne Afghanistan ke Nimroz mein dehshatgardon ke planning complex ko nishana banaya — Operation Ghazab Lil Haq ke tehat. Hukoomat ke mutabiq 37 dehshatgard mare gaye, jin mein Sudais Baloch bhi shamil hai, jisay RAW aur Afghan Taliban ke darmiyan rabta-kar bataya gaya. PM Shehbaz Sharif ne kaha operation subah 3 baje shuru hua aur koi collateral damage nahi hua. Ye hamla Hafta ko Reko Diq par honay walay hamle ka jawab bataya gaya hai jis mein 8 afraad shaheed hue thay.",
-      "url": "https://www.nation.com.pk/09-Dec-2026/pakistan-airstrikes-afghanistan-kill-dozens-reko-diq-attack",
-      "source": "The Nation"
-    },
-    {
-      "title": "Kabul ka dawa: 'Hum ne Balochistan mein jawabee hamla kiya, 24 Pakistani ahalkar mare ya zakhmi' — Reuters tasdeeq na kar saka",
-      "summary": "Afghanistan ki defence ministry ne dawa kiya hai ke us ki forces ne Pakistan ke Balochistan mein jawabee airstrikes kiye, jin mein 24 Pakistani intelligence officers aur fauji mare ya zakhmi hue. Reuters ne wazeh likha hai ke wo is daway ki azadana tasdeeq nahi kar saka, aur Pakistan ki fauj ne foran koi comment nahi diya. Kabul ka kehna hai ke Pakistan ke hamlay mein un ke 3 security personnel mare. Dono taraf ke daway alag hain — asal haqeeqat abhi saamne nahi aayi, lekin sarhad par tension phir barh gayi hai.",
-      "url": "https://www.reuters.com/world/asia-pacific/afghanistan-says-it-struck-targets-pakistans-balochistan-retaliation-airstrikes-2026-12-08/",
-      "source": "Reuters"
-    },
-    {
-      "title": "KP mein governor's rule 2 mahine aur barh gaya — Parliament ne resolution pass kar di, PTI ka ehtijaj",
-      "summary": "Parliament ke joint session ne Mangal ko KP mein governor's rule ki extension ki resolution pass kar di — opposition ke shor-sharabe ke darmiyan. Governor's rule 11 Oct ko laga tha aur 11 Dec ko khatam honay wala tha; ab ye 11 Feb 2027 tak chalega. Aik aur extension mili to aakhri limit 11 April 2027 hai. PPP ke Bilawal Bhutto ne extension ke haq mein vote diya aur kaha dehshatgardi red line hai. PTI ke Barrister Gohar ne kaha dehshatgardi sirf bahana hai, asal maqsad siyasat hai, aur vote speeches se pehle karwana ghalat hai. Law Minister ke mutabiq 2 mahino mein dehshatgardi ke casualties mein 41% kami aayi — PTI ke numbers is se ult hain.",
-      "url": "https://www.dawn.com/news/2049855/parliament-approves-resolution-for-extension-of-governors-rule-in-kp",
+      "title": "ADB se $500 million ka qarz sign — aafat aaye to paisa foran milega, Pakistan ki pehli aisi facility",
+      "summary": "Pakistan aur Asian Development Bank ne $500 million ke do loan agreements sign kiye hain Climate and Disaster Resilience Enhancement Programme ke tehat — $250 million concessional (sasti sharait par) aur $250 million aam sharait par. Ye Pakistan ki pehli contingent disaster financing facility hai: paisa pehle se tayyar rakha jayega aur koi aafat (sailaab, zalzala) aaye to foran disbursement ho sakega. ADB ke saath Pakistan ki partnership ko is saal 60 saal ho gaye hain.",
+      "url": "https://www.dawn.com/news/2050107",
       "source": "Dawn"
     },
     {
-      "title": "Pakistan ne pehli dafa rupee wala international bond becha — Rs130 billion mil gaye, dollar ka risk investor par",
-      "summary": "Pakistan ne apna pehla rupee-denominated, dollar-settled international bond bech kar $471 million (Rs130 billion) utha liye. Teen saal ka bond hai, 12.5% coupon — lekin ye rupee rate hai, dollar rate nahi. Asal trick ye hai: principal aur munafa rupee mein hisab hoga, payment dollar mein milegi, aur exchange rate ka risk hukoomat par nahi, investor par hoga. Finance adviser Khurram Schehzad ke mutabiq ye 2026 mein Pakistan ki panchvi international bond deal hai. Bond 11 Dec ko issue hoga, 2029 mein mature, aur London Stock Exchange par list hoga.",
-      "url": "https://www.dawn.com/news/2049851",
+      "title": "Cheeni ka bohran: Maryam Nawaz ne 72 ghante ki deadline de di — Punjab mein ganna Rs375, Sindh mein Rs500 maund",
+      "summary": "Punjab aur wafaqi hukoomat cheeni ke bohran par joint strategy banayenge, CM Maryam Nawaz ne 72 ghante mein masla hal karne ka wada kiya hai. Masla ye hai ke market mein cheeni zyada hai, surplus stock jama hai, mills ne crushing dair se shuru ki aur kashtkaron ko payment bhi late mil rahi hai — aik mill par takreeban Rs2.5 billion ke dues ka ilzam hai. Punjab mein gannay ka rate takreeban Rs375 per maund hai jabke Sindh ne Rs500 support price di hai; PPP ne Punjab se bhi Rs500 ka mutalba kiya hai.",
+      "url": "https://www.dawn.com/news/2050031",
       "source": "Dawn"
     },
     {
-      "title": "Diesel Rs4 sasta, petrol waheen — aaj diesel Rs337, petrol Rs315",
-      "summary": "OGRA ne aaj (9 Dec) ke liye diesel ki qeemat Rs4 kam kar ke Rs337 per litre kar di hai; petrol Rs315 par hi rahega. Hukoomat ab rozana ki bunyaad par qeematein tay karti hai, international market dekh kar. Yaad rahe, petrol par ab bhi Rs114 aur diesel par Rs100 per litre tax aur duties hain — yani qeemat ka bara hissa tax hai, tel nahi. April mein petrol Rs458 aur diesel Rs520 tak gaya tha, us hisab se ab qeematein kafi neeche hain. Diesel sasta honay se transport aur cheezon ki qeematon par halka asar par sakta hai.",
-      "url": "https://www.dawn.com/news/2049896",
+      "title": "Diesel Rs2 sasta, petrol waheen — aaj diesel Rs335, petrol Rs315 per litre",
+      "summary": "Hukoomat ne diesel ki qeemat Rs2 per litre kam kar di hai, aaj (10 Dec) diesel Rs335 per litre milega. Petrol teesre din bhi Rs315 per litre par barkarar hai. Hukoomat ab bhi petrol par Rs114 aur diesel par Rs100 per litre tax aur duties le rahi hai. April mein diesel Rs520.35 aur petrol Rs458.41 ki buland tareen satah tak gaya tha, wahan se qeematein kafi neeche aayi hain. July se qeematein takreeban rozana ki bunyaad par badli ja rahi hain.",
+      "url": "https://www.dawn.com/news/2050119",
       "source": "Dawn"
     },
     {
-      "title": "Barish aur barf aa rahi hai — aaj Balochistan, kal se Punjab, KP aur Islamabad; temperature 3-5 degree gir jayega",
-      "summary": "PMD ke mutabiq aik westerly wave aaj (9 Dec) shamali Balochistan mein dakhil hoga — Quetta, Chaman, Ziarat, Zhob samait kai ilaqon mein barish. 10 aur 11 Dec ko ye system upper aur central Pakistan ko lapet le ga: Islamabad, Lahore, Gujranwala, Sialkot, Faisalabad, Peshawar samait Punjab aur KP ke aksar shehron mein barish, aur paharon par barf — Swat, Murree, Galiyat, Gilgit-Baltistan aur Azad Kashmir. Din ka temperature 3 se 5 degree gir jayega. Sindh mein zyada tar khushk mausam rahega. Pahari ilaqon mein safar karne walay phislan wali sarkon se hoshiyar rahen.",
-      "url": "https://www.dawn.com/news/2049661",
+      "title": "PM Shehbaz ka hukm: 15 din mein investment barhane ki 'action-oriented' strategy banao",
+      "summary": "Prime Minister Shehbaz Sharif ne SIFC aur planning ministry ko 15 din ke andar investment aur industrialisation barhane ki comprehensive, action-oriented strategy banane ki hidayat di hai. Unhon ne kaha ke investors ka aitmaad bahal karna aur unhein har sahulat dena sab idaron ki top priority honi chahiye, aur industrialists ko sahulat dene mein jaan boojh kar takheer 'naqabil-e-qabool' hai. Meeting mein bataya gaya ke Karachi Industrial Park takreeban mukammal honay wala hai aur ghair mulki investors Special Economic Zones mein dilchaspi dikha rahe hain.",
+      "url": "https://www.dawn.com/news/2050096",
       "source": "Dawn"
+    },
+    {
+      "title": "Pakistan U19 ne England ko 119 runs se haraya, series 2-0 — Sayyam ke 5 wickets, Hammad ka debut par 82",
+      "summary": "Rawalpindi mein Pakistan U19 ne England U19 ko teesre one-day match mein 119 runs se hara kar series 2-0 se jeet li. Pakistan ne 270-9 banaye, debutant Hammad Asif ne 66 balls par 82 runs kiye. Jawab mein England 151 par all out ho gaya — left-arm pacer Mohammad Sayyam ne pehli hi ball par wicket li, pehli paanchon wickets usi ki theen, figures 5-47. Ye England ke khilaf Pakistan U19 ki lagatar doosri one-day series jeet hai; chaar rozah match 13 Dec se Rawalpindi mein shuru hoga.",
+      "url": "https://www.dawn.com/news/2050106",
+      "source": "Dawn"
+    },
+    {
+      "title": "Sialkot Blues Quaid-e-Azam Trophy ke final mein — 57-5 se gir kar bhi Multan ko hara diya",
+      "summary": "Sialkot Blues ne Multan ko paanch wickets se hara kar Quaid-e-Azam Trophy Gold ke final mein jagah bana li. 130 runs ke target ke peechay Sialkot aik waqt 57-5 par tha, lekin Mohsin Riaz ke naqabil-e-shikast 52 runs ne match bacha liya. Shahzaib Bhatti ne match mein 10 wickets liye. Final 13 se 17 Dec tak Rawalpindi ke Shoaib Akhtar Cricket Stadium mein Peshawar Blues ke khilaf hoga. Sialkot ki team lagatar teesri dafa final mein pohanchi hai.",
+      "url": "https://www.24newshd.tv/09-Dec-2026/sialkot-blues-edge-multan-secure-berth-quaid-trophy-gold-final-collapse-scare-130-run-chase",
+      "source": "24 News HD"
     }
   ]
 }

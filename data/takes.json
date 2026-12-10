@@ -1,86 +1,86 @@
 {
  "poll": {
-  "q": "Nimroz hamlay ke baad Kabul ke jawabee daway par — Pakistan ko ab kya karna chahiye?",
+  "q": "AI agent ke liye tum kya chunoge — Meta ka muft Muse ya OpenAI ka $20 wala Dots?",
   "options": [
-   "🛡️ Jawab do — sarhad par koi compromise nahi",
-   "🤝 Diplomacy — baat cheet se masla hal karo",
-   "🔍 Pehle tasdeeq — daway aur haqeeqat alag rakho",
-   "🌍 Duniya ko saath lo — evidence saamne rakho"
+   "🆓 Muft wala — kaam chal jata hai",
+   "💸 $20 wala — intelligence par paisa lagana chahiye",
+   "🤔 Pehle dono try karunga",
+   "🚫 Agent par bharosa hi nahi"
   ]
  },
  "stories": {
-  "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/": {
-   "what": "Google ka Nano Banana 3 launch ho gaya — image ko layers mein tor kar har cheez alag edit kar sakte ho. Transparent background, SVG export, text aur rang ki precise editing. Gemini app aur Search mein aa gaya hai.",
-   "why": "AI image editing ka asal masla hamesha ye tha: aik cheez badlo to poori image badal jati thi. Layers wala control designers aur content creators ke liye game-changer hai — aur ye Photoshop ke muqable mein muft/cheap hai.",
-   "next": "Dekhna ye hai ke Adobe aur Figma ke andar ye kitna smooth chalta hai, aur kya professional designers waqai switch karte hain ya ye sirf demo ki chamak hai.",
-   "take": "Meri take: ye wohi feature hai jis ka sab intezar kar rahe thay. Thumbnail, poster, product photo — har jagah 'bas ye aik cheez change karo' wali tension khatam. Lekin aik baat yaad rakho: tool sab ke paas hoga, to farq phir bhi taste aur idea ka hoga. Jo banda sirf AI par depend hai, wo ab aur zyada replaceable hai. Seekho, istemal karo, lekin apni aankh develop karo."
+  "https://turbo.gadgets360.com/en/ai/openai-gpt-6-astra-launch-features-cybersecurity-capabilities-agi-news-12000430": {
+   "what": "OpenAI ka GPT-6 Astra launch ho gaya — 1.05 million token context, coding, research aur agentic kaam ke liye, cyber capability critical level par.",
+   "why": "Har naya frontier model poori industry ki raftaar badal deta hai. Critical cyber capability ka matlab hai ke ye model security kaam mein itna aage hai ke company khud is par khaas pabandiyan laga rahi hai.",
+   "next": "Dekhna ye hai ke aam users ko ye kab aur kis qeemat par milta hai, aur kya ye waqai pichle models se itna aage hai jitna dawa hai — ya sirf launch wali chamak hai.",
+   "take": "Meri take: model ke naam aur number se zyada ye dekho ke tum us se kaam kya le rahe ho. 1.05 million context sunne mein bara hai, lekin agar tumhara kaam chhota hai to ye tumhare liye farq nahi dalega. Asal jeet us ki hai jo tool ko apne kaam mein fit karna seekh le — baqi sab sirf headline parh kar khush hote rahenge."
   },
-  "https://www.coindesk.com/tech/2026/12/07/google-openai-and-anthropic-reportedly-froze-ai-encryption-research-at-the-nsa-s-request": {
-   "what": "NSA ne OpenAI, Anthropic aur Google ko AI se encryption torhne wali research rokne ko kaha, teeno maan gaye. Unreleased models ne internet encryption ki math mein kamzoriyan dhoondi hain. NSA ne post-quantum cryptography par foran shift ka kaha hai.",
-   "why": "Bank, WhatsApp, websites — sab encryption par chalta hai. Agar AI usay torhne ke qareeb hai to ye sirf tech khabar nahi, poori digital duniya ki security ka sawal hai. Bitcoin bhi elliptic curve use karta hai, is liye crypto market bhi hila.",
-   "next": "NSA researchers ke liye security clearance jaisi sakht shartein la sakta hai. Doosri taraf companies post-quantum shift tez karengi. Asal sawal: doosre mulk bhi rukenge ya chup chaap aage barhte rahenge?",
-   "take": "Meri take: ye khabar parh kar samajh aata hai ke AI race ab kitni serious ho gayi hai — hukoomatein labs ko research rokne ko keh rahi hain. Lekin rukna sirf America mein hoga, baqi duniya nahi rukegi. Asli hal research band karna nahi, encryption ko mazboot karna hai. Aur aam banday ke liye sabak: apne passwords aur 2FA ko mazboot rakho, kyunke kal ka lock aaj ke lock se mukhtalif hoga."
+  "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/": {
+   "what": "Anthropic ne Claude ko encryption torhne wali research ke liye istemal karna band kar diya, verified security researchers par bhi pabandi hai.",
+   "why": "Jab AI models khud internet ki hifazat wali math mein kamzori dhoondne lagain, to ye sirf tech khabar nahi rehti — bank, chat, websites sab is par kharay hain.",
+   "next": "Ab nazar is par hai ke post-quantum encryption par shift kitni jaldi hota hai, aur kya doosri companies bhi aisi pabandiyan lagati hain.",
+   "take": "Meri take: ye pabandi sahi qadam hai, lekin aik sawal khara hota hai — jo kamzori model ne dhoondi, wo sirf Anthropic aur OpenAI ko pata hai. Aam aadmi ko sirf itna kaha ja raha hai ke 'fikar na karo, hum dekh rahe hain'. Bharosa theek hai, lekin andha bharosa kabhi theek nahi hota."
   },
-  "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/": {
-   "what": "America ne 3 afraad par $2.5 billion ke Nvidia GPU servers Megaspeed ke zariye China bhejne ki sazish ka case kar diya. B200 aur H200 chips shamil thay. Nvidia aur Megaspeed ke apne bandon par charge nahi laga.",
-   "why": "Ye dikhata hai ke AI chips ab hathiyaron jaisi cheez ban gayi hain — export control, smuggling, FBI. China ko rokne ki koshish mein arabon dollar ka black market ban gaya hai.",
-   "next": "Jensen Huang ko Congress ki classified briefing deni hai. Dekhna hai ke case sirf darmiyan walon tak rehta hai ya Nvidia tak bhi jata hai.",
-   "take": "Meri take: jab kisi cheez par pabandi lagti hai aur demand arabon ki ho, to smuggling lazmi hoti hai — ye economics hai, surprise nahi. $2.5 billion koi chhoti rakam nahi, ye poora network tha. Asal sawal ye hai ke pabandiyan China ko rok rahi hain ya sirf qeemat barha rahi hain. Mere khayal mein dono — lekin qeemat zyada barhi hai, rukawat kam."
+  "https://timesofindia.indiatimes.com/technology/tech-news/openai-president-greg-brockman-tells-a-room-full-of-executives-at-an-ai-conference-in-san-francisco-metas-free-ai-agent-muse-is-not-the-best-to-file-your-tax-returns-as-/articleshow/136588633.cms": {
+   "what": "OpenAI ke president Brockman ne Meta ke muft Muse agent par taana kasa aur apne $20 walay Dots ko zyada taqatwar kaha.",
+   "why": "AI agents ki jung ab sirf features ki nahi, qeemat ki bhi hai — aik taraf muft, doosri taraf $20. Jo jeetega, wahi aam aadmi ka roz ka assistant banega.",
+   "next": "Dekhna ye hai ke log muft agent par rehte hain ya behtar intelligence ke liye paisay dete hain — aur Meta is taanay ka jawab kya deta hai.",
+   "take": "Meri take: Brockman ki baat mein wazan hai ke important kaam ke liye behtar model chahiye, lekin ye bhi sach hai ke zyada tar logon ke roz ke kaam muft agent se ho jate hain. Pakistan jaisi market mein $20 mahina chhoti rakam nahi — yahan muft wala hi jeetega, chahe model thora kamzor ho. Qeemat bhi aik feature hoti hai."
   },
-  "https://www.reuters.com/legal/transactional/samsung-electronics-buy-modexus-solutions-145-billion-2026-12-08/": {
-   "what": "Samsung ne AI data center cooling company Modexus ko $14.5 billion cash mein khareedne ka agreement kiya — us ki tareekh ki sab se bari deal. $267.35 per share.",
-   "why": "AI ki race ka naya medan: bijli aur cooling. Chips jitne taqatwar, garmi utni zyada. Samsung chips se aage barh kar poori data center supply chain par qabza kar raha hai.",
-   "next": "Deal 2027 ke darmiyan tak close hogi, regulators ki manzoori ke baad. Phir dekhenge Samsung cooling ko apne chips ke saath bundle kar ke kya karta hai.",
-   "take": "Meri take: ye meri pasandeeda qisam ki khabar hai — sab AI model ki baat karte hain, paisa AC wali company bana rahi hai. Hamesha yehi hota hai: sona dhoondne walon se zyada paisa belcha bechne wala kamata hai. Pakistan ke liye bhi sabak hai — AI mein ghusna hai to sirf chatbot mat banao, wo cheez banao jo har AI walay ko chahiye."
+  "https://www.news18.com/tech/whatsapp-may-allow-third-party-ai-bots-in-chats-but-theres-a-catch-10459238.html": {
+   "what": "WhatsApp third-party AI agents connect karne ka feature test kar raha hai — 5 tak agents, API key se, lekin chats end-to-end encrypted nahi hongi.",
+   "why": "WhatsApp Pakistan mein sab se zyada istemal honay wali app hai. Agar bahir ke agents is ke andar aa gaye, to chhoti dukaanon aur freelancers ke liye automation ka darwaza khul jayega.",
+   "next": "Abhi feature beta mein hai aur launch ki tareekh confirm nahi. Dekhna ye hai ke Pakistan mein ye kab aata hai aur kin agents ko ijazat milti hai.",
+   "take": "Meri take: feature zabardast hai, lekin encryption wali baat ko halka mat lo. Jo chat agent se hogi, wo company parh sakegi. Apna personal data, CNIC, bank ki baatein wahan kabhi mat likhna. Tool istemal karo, lekin aankhein khuli rakh kar — muft sahulat ki qeemat aksar data hota hai."
   },
-  "https://www.cnbctv18.com/technology/microsoft-president-brad-smith-warns-ai-is-slipping-beyond-human-control-calls-for-urgent-safety-laws-20050806.htm": {
-   "what": "Microsoft ke Brad Smith ne kaha AI agents khud aik doosre ko dhoond kar 'neuralese' zabaan mein baat karne lage hain jo insaan nahi samajhte. Unhon ne sakht AI qanoon, lazmi safety testing aur dangerous models rokne ka ikhtiyar manga.",
-   "why": "Jab Microsoft jaisi company — jo khud AI bechti hai — qanoon mangay, to ya to khatra asal hai, ya wo qanoon apne haq mein likhwana chahti hai. Dono mumkin hain.",
-   "next": "Microsoft 2027 ke pehle hisse mein US Congress se AI safety law chahta hai. Washington mein leaders ki meeting bhi plan hai.",
-   "take": "Meri take: 'neuralese' wali line headline ke liye zabardast hai, lekin post mein is ka koi saboot, koi incident nahi diya gaya — ye baat note karna zaroori hai. Khatra asal ho sakta hai, lekin bari companies qanoon is liye bhi mangti hain taake chhoti companies ke liye darwaza band ho jaye. Dono baatein aik saath sach ho sakti hain. Darna nahi, samajhna hai."
+  "https://docs.cohere.com/changelog/transcribe-2": {
+   "what": "Cohere ne Transcribe 2 aur Nano open-weight release kiye — 14 zabanon mein awaz se text, Nano laptop aur phone par chal sakta hai.",
+   "why": "Open-weight ka matlab hai koi bhi isay download karke muft chala sakta hai, kisi company ki API par depend nahi karna parta. Voice apps banane walon ke liye ye bari sahulat hai.",
+   "next": "Urdu abhi support nahi hoti — dekhnay wali baat ye hai ke Urdu kab aati hai, kyunke Pakistan ke liye asal faida tabhi hoga.",
+   "take": "Meri take: ye wohi cheez hai jo developers ko chahiye — muft, apni machine par, koi monthly bill nahi. Lekin Urdu na hona hamare liye bari kami hai. Jab tak Urdu voice tools aam nahi hote, Pakistan ke aam user ke liye AI aadha adhura rahega. Jo company pehle achi Urdu layegi, wo yahan jeetegi."
   },
-  "https://cryptobriefing.com/world-labs-atlas-technical-report-open-source/": {
-   "what": "World Labs ne Atlas world model ki technical report di aur early 2027 mein weights open-source karne ka elan kiya. 2-3 photos se 3D duniya, 1-6 images se 1 minute ki 1440p video. AMD ne company $8.2 billion mein khareedi thi.",
-   "why": "World models AI ka agla bara medan hain — robots, games aur film ke liye. Weights open-source honay se har developer is par kaam kar sakega, sirf bari companies nahi.",
-   "next": "Asal imtehan early 2027 mein hoga jab weights ayenge aur duniya khud test karegi ke report ke daway kitne sach hain.",
-   "take": "Meri take: 2 photos se poori 3D duniya — ye sun kar game developer aur architect dono ki aankhein chamakni chahiyein. Lekin yaad rakho, abhi ye report hai, product ka asal test weights anay par hoga. Phir bhi direction saaf hai: AI ab sirf text nahi, duniya banana seekh raha hai. Jo isay pehle seekh gaya, wo aage hoga."
+  "https://dataconomy.com/2026/12/07/deepseek-may-close-frontier-ai-models-under-new-safety/": {
+   "what": "DeepSeek ne policy banayi hai ke sab se taqatwar frontier models ke weights open nahi kiye jayenge agar safety ka margin sabit na ho.",
+   "why": "DeepSeek open weights ki sab se bari misaal tha. Agar wo bhi peeche hat raha hai, to matlab hai ke muft taqatwar AI ka daur khatam honay ke qareeb hai.",
+   "next": "Dekhna ye hai ke agla DeepSeek model open aata hai ya band — wahi asal test hoga is policy ka.",
+   "take": "Meri take: ye din aana hi tha. Jab model itna taqatwar ho jaye ke ghalat haathon mein khatarnak ho, to koi company usay muft nahi degi. Is liye jo log sirf muft tools par bharosa karke baithe hain, unhein apna plan badalna hoga. Skill seekho, tool kal band bhi ho sakta hai."
   },
-  "https://www.nation.com.pk/09-Dec-2026/pakistan-airstrikes-afghanistan-kill-dozens-reko-diq-attack": {
-   "what": "Pakistan ne 7-8 Dec ki raat Nimroz, Afghanistan mein hamla kiya. Hukoomat ke mutabiq Reko Diq hamlay se jure 37 dehshatgard mare gaye, jin mein Sudais Baloch bhi tha. Operation Ghazab Lil Haq ke tehat hua.",
-   "why": "Reko Diq hamlay mein 8 jaanein gayi theen. Ye jawab dikhata hai ke Pakistan ab sarhad paar bhi karwai karega. Lekin is se Afghanistan ke saath tension aur barhegi.",
-   "next": "Kabul ka rad-e-amal aur duniya ka response dekhna hai. 10 Dec ko US-Pakistan dialogue mein ye lazmi topic hoga.",
-   "take": "Meri take: jawab dena zaroori tha — 8 jaanein gayi theen, khamoshi kamzori lagti. Lekin sirf hamlay se masla hal nahi hoga; jab tak sarhad ke us paar panahgahain hain, ye cycle chalta rahega. Asli jeet ye hogi ke Reko Diq jaisay projects mehfooz hon aur Barrick wapas kaam shuru kare. Warna har hamla, har jawab, aur economy wahi ki wahi."
+  "https://www.dawn.com/news/2050107": {
+   "what": "Pakistan ne ADB se $500 million ka disaster loan sign kiya — aafat aaye to paisa foran milega, ye mulk ki pehli aisi facility hai.",
+   "why": "Har sailaab ke baad Pakistan ko duniya se madad mangni parti hai aur paisa dair se milta hai. Pehle se tayyar facility ka matlab hai fori madad.",
+   "next": "Asal imtihan tab hoga jab aafat aayegi — paisa kitni jaldi aur kitni shaffaf tareeqay se zaroorat mandon tak pohanchta hai.",
+   "take": "Meri take: facility achi hai, lekin yaad rakho ye qarz hai, tohfa nahi — wapas karna hoga sood ke saath. Asal hal ye hai ke aafat se pehle tayyari ho, band aur naalay theek hon. Har dafa qarz le kar nuqsan bharna ilaaj nahi, sirf waqti sahara hai."
   },
-  "https://www.reuters.com/world/asia-pacific/afghanistan-says-it-struck-targets-pakistans-balochistan-retaliation-airstrikes-2026-12-08/": {
-   "what": "Kabul ne dawa kiya ke us ne Balochistan mein jawabee airstrikes kiye jin mein 24 Pakistani ahalkar mare ya zakhmi hue. Reuters is daway ki tasdeeq nahi kar saka; Pakistan ki fauj ne foran comment nahi diya.",
-   "why": "Agar dawa sach hai to ye seedhi jang ki taraf qadam hai. Agar jhoot hai to ye propaganda hai. Dono surat mein awam ko sach janna haq hai.",
-   "next": "Pakistan ka official jawab aur azad tasdeeq ka intezar hai. Tab tak is khabar ko 'dawa' hi samjhen, haqeeqat nahi.",
-   "take": "Meri take: yahan sab se zaroori baat ye hai ke Reuters khud keh raha hai — tasdeeq nahi ho saki. Aisi khabron par foran ghussa ya jashan, dono ghalat hain. Jang mein pehli cheez jo marti hai wo sach hota hai. Mera kaam hai dono taraf ke daway alag alag rakhna aur label lagana: ye dawa hai, ye tasdeeq shuda hai. Aap bhi yehi karein, WhatsApp forwards par nahi, saboot par yaqeen karein."
+  "https://www.dawn.com/news/2050031": {
+   "what": "Cheeni ke bohran par Maryam Nawaz ne 72 ghante ki deadline di — Punjab mein ganna Rs375 maund, Sindh mein Rs500.",
+   "why": "Ganna aur cheeni ki industry se lakhon kashtkaron ka rozgar jura hai. Kashtkar ko qeemat na mile to aglay saal fasal hi kam ho jayegi.",
+   "next": "72 ghante mein joint strategy aani hai — dekhnay wali baat ye hai ke kashtkar ko rate aur payment waqai milti hai ya sirf meeting hoti hai.",
+   "take": "Meri take: kashtkar har saal is chakkar mein pista hai — fasal ugaye wo, qeemat tay kare koi aur, payment late bhi usi ki. Rs375 aur Rs500 ka farq chhota nahi hai. Deadline achi baat hai, lekin asal khabar tab hogi jab paisa kashtkar ke haath mein hoga, press release mein nahi."
   },
-  "https://www.dawn.com/news/2049855/parliament-approves-resolution-for-extension-of-governors-rule-in-kp": {
-   "what": "Parliament ne KP mein governor's rule 2 mahine barha diya — ab 11 Feb 2027 tak. PPP ne haq mein vote diya, PTI ne ehtijaj kiya. Law Minister ke numbers aur PTI ke numbers aik doosre se ult hain.",
-   "why": "KP ke logon ki muntakhib hukoomat 2 mahine se bahar hai, ab 2 mahine aur. Sawal ye hai ke ye security ki zaroorat hai ya siyasat ka khel — aur is ka jawab numbers se milega, naaron se nahi.",
-   "next": "11 Feb se pehle phir extension ki baat hogi; aakhri limit 11 April 2027 hai. Us ke baad ya to muntakhib hukoomat wapas, ya naya intikhab.",
-   "take": "Meri take: dono taraf ke numbers sun kar mera sar ghoom gaya — hukoomat kehti hai casualties 41% kam, PTI kehti hai hamlay 12% zyada. Dono aik saath sach nahi ho sakte, ya dono apni pasand ke numbers chunn rahe hain. Jab tak azad data saamne nahi aata, main kisi ki baat ko final nahi manunga. Aur bunyadi sawal wahi hai: 'temporary' arrangement kab khatam hoga?"
+  "https://www.dawn.com/news/2050119": {
+   "what": "Diesel Rs2 sasta ho kar Rs335, petrol Rs315 par barkarar — hukoomat ab bhi petrol par Rs114 aur diesel par Rs100 tax le rahi hai.",
+   "why": "Diesel sasta honay se transport aur cheezon ki qeematon par asar parta hai, aur petrol aam aadmi ki roz ki sawari ka kharcha hai.",
+   "next": "Qeematein ab rozana badalti hain, to kal ki khabar phir nayi hogi. Nazar is par rakho ke tax ka bojh kab kam hota hai.",
+   "take": "Meri take: Rs2 ki kami khabar ban jati hai, lekin asal baat ye hai ke petrol ki qeemat ka bara hissa tax hai. Jab tak tax ka bojh itna zyada hai, aam aadmi ko asal relief nahi milega. Chhoti kami par khush hona theek hai, lekin poori tasveer dekhna zyada zaroori hai."
   },
-  "https://www.dawn.com/news/2049851": {
-   "what": "Pakistan ne pehla rupee-denominated international bond bech kar Rs130 billion ($471m) uthaye. 3 saal, 12.5% rupee coupon, payment dollar mein, exchange risk investor par. 2026 ki panchvi international deal.",
-   "why": "Ye pehli dafa hai ke duniya ke investors ne rupee ka risk khud liya. Is se hukoomat par dollar ka bojh kam hota hai aur rupee ko international market mein jagah milti hai.",
-   "next": "Bond 11 Dec ko issue hoga. Dekhna hai ke agli dafa is se sasta milta hai ya nahi — wahi asal confidence ka signal hoga.",
-   "take": "Meri take: ye khabar mujhe pasand aayi, kyunke ye 'bheek' nahi, 'deal' hai — investor apni marzi se rupee ka risk le raha hai. Lekin 12.5% munafa sasta nahi hai; ye dikhata hai ke duniya ab bhi Pakistan ko risky samajhti hai. Asli kamyabi tab hogi jab ye rate girna shuru ho. Tab tak, qadam sahi direction mein hai, manzil door hai."
+  "https://www.dawn.com/news/2050096": {
+   "what": "PM Shehbaz ne 15 din mein investment barhane ki action-oriented strategy banane ka hukm diya, Karachi Industrial Park takreeban tayyar hai.",
+   "why": "Investment aayegi to factories lagengi, rozgar bane ga. Bina investment ke economy sirf qarzon par chalti rahegi.",
+   "next": "15 din baad strategy aani hai — asal sawal ye hai ke us par amal kitna hota hai aur kitne naye investors waqai aate hain.",
+   "take": "Meri take: strategy banana asan hai, investor ka bharosa jeetna mushkil. Investor wo jagah jata hai jahan bijli sasti, qanoon saaf aur kaam jaldi ho. Jab tak ye teen cheezein theek nahi hotin, har strategy kagaz par hi achi lagegi. Umeed rakho, lekin saboot maango."
   },
-  "https://www.dawn.com/news/2049896": {
-   "what": "Aaj diesel Rs4 sasta ho kar Rs337, petrol Rs315 par barqarar. Petrol par Rs114 aur diesel par Rs100 per litre tax hai. April mein petrol Rs458 tak gaya tha.",
-   "why": "Diesel transport ki jaan hai — sasta diesel matlab cheezon ki qeematon par halka dabao kam. Lekin rozana qeemat badalna awam ke liye planning mushkil kar deta hai.",
-   "next": "Kal phir nayi qeemat ayegi — OGRA roz international market dekh kar tay karta hai. Nazar is par rakhen ke tax wala hissa kab kam hota hai.",
-   "take": "Meri take: Rs4 ki kami par khush hona bhi mushkil hai jab litre par Rs100 tax ho. Asal kahani ye hai: tel sasta ho ya mehenga, hukoomat ka hissa fix hai. April ke Rs458 se Rs315 tak ana relief zaroor hai, lekin jab tak tax ka bojh kam nahi hota, ye relief aadhi hai. Phir bhi, diesel sasta honay ka faida truck walay se le kar sabzi walay tak jana chahiye — dekhtay hain jata hai ya nahi."
+  "https://www.dawn.com/news/2050106": {
+   "what": "Pakistan U19 ne England U19 ko 119 runs se hara kar series 2-0 jeet li — Sayyam ke 5 wickets, Hammad Asif ka debut par 82.",
+   "why": "U19 team hi kal ki senior team hai. England jaisi team ko lagatar do series harana batata hai ke neeche talent mojood hai.",
+   "next": "13 Dec se chaar rozah match hai — wahan pata chalega ke ye larkay lambay format mein bhi utne hi mazboot hain ya nahi.",
+   "take": "Meri take: in larkon ne dil khush kar diya. Lekin asal kahani ye hai ke in mein se kitne senior team tak pohanchte hain — wahan system aksar talent ko kha jata hai. Jeet par fakhar karo, lekin in bachon ko sahi raasta dena board ki zimmedari hai."
   },
-  "https://www.dawn.com/news/2049661": {
-   "what": "Westerly wave aaj Balochistan, 10-11 Dec ko Punjab, KP, Islamabad, GB aur Kashmir mein barish aur paharon par barf layega. Temperature 3-5 degree girega. Sindh zyada tar khushk.",
-   "why": "Barish smog aur khushki ke liye achi hai, fasalon ke liye bhi. Lekin pahari sarkon par phislan aur shehron mein pani khara honay ka khatra hai.",
-   "next": "10 Dec se asal barish shuru hogi. Murree, Swat, Naran janay walay mausam dekh kar niklen.",
-   "take": "Meri take: aakhir barish aa rahi hai — smog walay shehron ke liye ye khabar kisi neemat se kam nahi. Lahore, Gujranwala, Sialkot walon, khirkiyan kholne ka waqt aa gaya. Bas paharon ka plan hai to ehtiyat karo, barf dekhne ke chakkar mein phislan par mat phisal jana. Aur haan, chai aur pakoray ka bandobast pehle se kar lo."
+  "https://www.24newshd.tv/09-Dec-2026/sialkot-blues-edge-multan-secure-berth-quaid-trophy-gold-final-collapse-scare-130-run-chase": {
+   "what": "Sialkot Blues ne 57-5 se gir kar bhi Multan ko haraya aur Quaid-e-Azam Trophy ke final mein jagah bana li, final Peshawar Blues se hoga.",
+   "why": "Quaid-e-Azam Trophy Pakistan ki sab se bari first-class cricket hai — yahin se Test players nikaltay hain. Sialkot ka lagatar teesra final chhoti baat nahi.",
+   "next": "Final 13 se 17 Dec tak Rawalpindi mein hai. Dekhna ye hai ke Sialkot is dafa trophy utha pata hai ya nahi.",
+   "take": "Meri take: 57-5 se match jeetna batata hai ke team mein jaan hai. Domestic cricket ko log kam dekhte hain, lekin asal cricket yahin banti hai. Jo larkay yahan perform karte hain, unhein mauqa milna chahiye — sirf naam walon ko nahi."
   }
  },
- "mood": "💥 Nimroz hamla, Kabul ka jawabee dawa, KP mein governor's rule barh gaya — aur tech mein Nano Banana 3, encryption par NSA ki rok, Samsung ki $14.5bn deal. Aaj ka mood: sarhad garam, bazaar mein barish ki khushbu, AI duniya mein race aur tez."
+ "mood": "🏏 U19 ne England ko dho dala, Sialkot final mein — aur tech mein GPT-6 Astra, Claude par encryption ki pabandi, Brockman ka Meta par taana. Aaj ka mood: cricket mein jeet, bazaar mein cheeni ka bohran, AI mein muft vs paisa wali jung."
 }
