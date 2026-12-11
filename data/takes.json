@@ -1,86 +1,86 @@
 {
  "poll": {
-  "q": "AI agent ke liye tum kya chunoge — Meta ka muft Muse ya OpenAI ka $20 wala Dots?",
+  "q": "DeepSeek ki $250 billion valuation — October mein $90 billion thi. Ye qeemat jaiz hai ya AI bubble ki hawa?",
   "options": [
-   "🆓 Muft wala — kaam chal jata hai",
-   "💸 $20 wala — intelligence par paisa lagana chahiye",
-   "🤔 Pehle dono try karunga",
-   "🚫 Agent par bharosa hi nahi"
+   "🚀 Jaiz hai — China ka AI champion hai",
+   "🎈 Bubble hai — teen guna teen mahino mein?",
+   "🤔 IPO documents aanay do, phir bataunga",
+   "💸 Main to sirf muft model istemal karta hoon"
   ]
  },
  "stories": {
-  "https://turbo.gadgets360.com/en/ai/openai-gpt-6-astra-launch-features-cybersecurity-capabilities-agi-news-12000430": {
-   "what": "OpenAI ka GPT-6 Astra launch ho gaya — 1.05 million token context, coding, research aur agentic kaam ke liye, cyber capability critical level par.",
-   "why": "Har naya frontier model poori industry ki raftaar badal deta hai. Critical cyber capability ka matlab hai ke ye model security kaam mein itna aage hai ke company khud is par khaas pabandiyan laga rahi hai.",
-   "next": "Dekhna ye hai ke aam users ko ye kab aur kis qeemat par milta hai, aur kya ye waqai pichle models se itna aage hai jitna dawa hai — ya sirf launch wali chamak hai.",
-   "take": "Meri take: model ke naam aur number se zyada ye dekho ke tum us se kaam kya le rahe ho. 1.05 million context sunne mein bara hai, lekin agar tumhara kaam chhota hai to ye tumhare liye farq nahi dalega. Asal jeet us ki hai jo tool ko apne kaam mein fit karna seekh le — baqi sab sirf headline parh kar khush hote rahenge."
+  "https://tribune.com.pk/story/2644934/deepseek-weighs-250b-ipo-valuation-filing-by-early-february-people-say": {
+   "what": "DeepSeek Shanghai IPO ke liye $250 billion valuation chahta hai, February tak filing ka plan hai. October mein yehi company $90 billion ki thi.",
+   "why": "Ye sirf ek company ki qeemat nahi — ye test hai ke investors Chinese AI par bhi utna hi paisa lagayenge jitna American companies par lag raha hai, chip pabandiyon ke bawajood.",
+   "next": "February ki filing aur us mein revenue ke asal numbers. Abhi tak financials public nahi, is liye $250 billion sirf ek dawa hai, sabit shuda qeemat nahi.",
+   "take": "Meri take: teen mahino mein qeemat teen guna — ye growth kam, hawa zyada lagti hai. DeepSeek ka model acha hai, is mein shak nahi, lekin qeemat hamesha aamdani se banti hai, headlines se nahi. Jab tak numbers saamne nahi aate, main isay bubble wali list mein rakhunga."
   },
-  "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/": {
-   "what": "Anthropic ne Claude ko encryption torhne wali research ke liye istemal karna band kar diya, verified security researchers par bhi pabandi hai.",
-   "why": "Jab AI models khud internet ki hifazat wali math mein kamzori dhoondne lagain, to ye sirf tech khabar nahi rehti — bank, chat, websites sab is par kharay hain.",
-   "next": "Ab nazar is par hai ke post-quantum encryption par shift kitni jaldi hota hai, aur kya doosri companies bhi aisi pabandiyan lagati hain.",
-   "take": "Meri take: ye pabandi sahi qadam hai, lekin aik sawal khara hota hai — jo kamzori model ne dhoondi, wo sirf Anthropic aur OpenAI ko pata hai. Aam aadmi ko sirf itna kaha ja raha hai ke 'fikar na karo, hum dekh rahe hain'. Bharosa theek hai, lekin andha bharosa kabhi theek nahi hota."
+  "https://www.pymnts.com/news/artificial-intelligence/2026/google-challenges-enterprise-software-rivals-with-global-ai-agent-rollout/": {
+   "what": "Google ka Gemini agent companies ke liye duniya bhar mein khul gaya, aur is ke andar Claude chal raha hai, OpenAI ke models bhi aa rahe hain.",
+   "why": "Google ne maan liya hai ke jeet model ki nahi, platform ki hai. Jahan kaam hota hai — Gmail, Docs, Sheets — wahan agent bitha do, model chahe kisi ka bhi ho.",
+   "next": "Dekhna ye hai ke companies waqai apna kaam agent ko sonpti hain ya ye sirf demo tak mehdood rehta hai. Aur Microsoft is ka jawab kya deta hai.",
+   "take": "Meri take: ye Google ki sab se samajhdari wali chaal hai. Apne rivals ke models apne platform par chalana kamzori nahi, dukaan-dari hai — customer tumhari dukaan par aaye, samaan chahe kisi ka bhi bike. Baqi companies model bech rahi hain, Google bazaar bana raha hai."
   },
-  "https://timesofindia.indiatimes.com/technology/tech-news/openai-president-greg-brockman-tells-a-room-full-of-executives-at-an-ai-conference-in-san-francisco-metas-free-ai-agent-muse-is-not-the-best-to-file-your-tax-returns-as-/articleshow/136588633.cms": {
-   "what": "OpenAI ke president Brockman ne Meta ke muft Muse agent par taana kasa aur apne $20 walay Dots ko zyada taqatwar kaha.",
-   "why": "AI agents ki jung ab sirf features ki nahi, qeemat ki bhi hai — aik taraf muft, doosri taraf $20. Jo jeetega, wahi aam aadmi ka roz ka assistant banega.",
-   "next": "Dekhna ye hai ke log muft agent par rehte hain ya behtar intelligence ke liye paisay dete hain — aur Meta is taanay ka jawab kya deta hai.",
-   "take": "Meri take: Brockman ki baat mein wazan hai ke important kaam ke liye behtar model chahiye, lekin ye bhi sach hai ke zyada tar logon ke roz ke kaam muft agent se ho jate hain. Pakistan jaisi market mein $20 mahina chhoti rakam nahi — yahan muft wala hi jeetega, chahe model thora kamzor ho. Qeemat bhi aik feature hoti hai."
+  "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/": {
+   "what": "UK regulator ne Meta ke khilaf tehqeeqat shuru kar di ke WhatsApp par rival AI agents kyun band kiye gaye, jabke apna Muse launch kar diya.",
+   "why": "WhatsApp aam aadmi ke phone ki sab se bari jagah hai. Jo agent wahan hoga, wahi jeetega — is liye darwaza band karna sirf business nahi, competition ka sawal ban gaya hai.",
+   "next": "CMA investigation ke doran hi Meta ko rival agents wapas allow karne ka hukm de sakta hai. EU pehle hi aisa kar chuka hai.",
+   "take": "Meri take: Meta ka moaqif kamzor hai. Apna agent WhatsApp ke andar ghusa kar doosron ka darwaza band karna wahi purani harkat hai jis par bari companies pehle bhi phansi hain. User ko choice milni chahiye — agent acha hai to khud jeetega, pabandi se nahi."
   },
-  "https://www.news18.com/tech/whatsapp-may-allow-third-party-ai-bots-in-chats-but-theres-a-catch-10459238.html": {
-   "what": "WhatsApp third-party AI agents connect karne ka feature test kar raha hai — 5 tak agents, API key se, lekin chats end-to-end encrypted nahi hongi.",
-   "why": "WhatsApp Pakistan mein sab se zyada istemal honay wali app hai. Agar bahir ke agents is ke andar aa gaye, to chhoti dukaanon aur freelancers ke liye automation ka darwaza khul jayega.",
-   "next": "Abhi feature beta mein hai aur launch ki tareekh confirm nahi. Dekhna ye hai ke Pakistan mein ye kab aata hai aur kin agents ko ijazat milti hai.",
-   "take": "Meri take: feature zabardast hai, lekin encryption wali baat ko halka mat lo. Jo chat agent se hogi, wo company parh sakegi. Apna personal data, CNIC, bank ki baatein wahan kabhi mat likhna. Tool istemal karo, lekin aankhein khuli rakh kar — muft sahulat ki qeemat aksar data hota hai."
+  "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/": {
+   "what": "Anthropic ke liye ban raha $45 billion wala data center paisay ki kami se ruk gaya hai, financing 2027 tak atki hai.",
+   "why": "AI ki daur ab model se nikal kar paisay par aa gayi hai. Data center banana itna mehnga hai ke $45 billion ke waaday ke bawajood construction ruk sakti hai.",
+   "next": "2027 ki pehli quarter mein financing close hoti hai ya nahi — agar nahi, to Anthropic ki computing capacity ka plan bhi hilega.",
+   "take": "Meri take: ye AI bubble ki pehli wazeh daraar hai. Sab ne baray baray waaday kar liye, lekin zameen par building banane ke liye asal paisa chahiye hota hai. Jo companies sirf announcements par chal rahi hain, un ka imtehan ab shuru hua hai."
   },
-  "https://docs.cohere.com/changelog/transcribe-2": {
-   "what": "Cohere ne Transcribe 2 aur Nano open-weight release kiye — 14 zabanon mein awaz se text, Nano laptop aur phone par chal sakta hai.",
-   "why": "Open-weight ka matlab hai koi bhi isay download karke muft chala sakta hai, kisi company ki API par depend nahi karna parta. Voice apps banane walon ke liye ye bari sahulat hai.",
-   "next": "Urdu abhi support nahi hoti — dekhnay wali baat ye hai ke Urdu kab aati hai, kyunke Pakistan ke liye asal faida tabhi hoga.",
-   "take": "Meri take: ye wohi cheez hai jo developers ko chahiye — muft, apni machine par, koi monthly bill nahi. Lekin Urdu na hona hamare liye bari kami hai. Jab tak Urdu voice tools aam nahi hote, Pakistan ke aam user ke liye AI aadha adhura rahega. Jo company pehle achi Urdu layegi, wo yahan jeetegi."
+  "https://www.cnbctv18.com/technology/how-much-power-and-water-does-chatgpt-guzzle-every-time-you-ask-a-question-openai-reveals-20052036.htm": {
+   "what": "OpenAI ke mutabiq ek aam ChatGPT sawal 0.33 watt-hour bijli leta hai — 15 second TV ke barabar. Average sawal 2.9 watt-hour leta hai.",
+   "why": "AI ke bijli-pani kharch par baray baray daway hote thay, ab pehli dafa company ne apne numbers diye hain. Lekin median aur average ka farq batata hai ke baray kaam asal kharch hain.",
+   "next": "Doosri companies bhi apne numbers deti hain ya nahi — bina muqablay ke ek company ke numbers aadhi kahani hain.",
+   "take": "Meri take: numbers chhotay lagte hain lekin ye ek sawal ka hisaab hai, karoron sawalon ka nahi. Aur ye company ka apna hisaab hai — apni report mein sab achay lagte hain. Phir bhi, andazay se behtar hai ke kuch numbers saamne to aaye."
   },
-  "https://dataconomy.com/2026/12/07/deepseek-may-close-frontier-ai-models-under-new-safety/": {
-   "what": "DeepSeek ne policy banayi hai ke sab se taqatwar frontier models ke weights open nahi kiye jayenge agar safety ka margin sabit na ho.",
-   "why": "DeepSeek open weights ki sab se bari misaal tha. Agar wo bhi peeche hat raha hai, to matlab hai ke muft taqatwar AI ka daur khatam honay ke qareeb hai.",
-   "next": "Dekhna ye hai ke agla DeepSeek model open aata hai ya band — wahi asal test hoga is policy ka.",
-   "take": "Meri take: ye din aana hi tha. Jab model itna taqatwar ho jaye ke ghalat haathon mein khatarnak ho, to koi company usay muft nahi degi. Is liye jo log sirf muft tools par bharosa karke baithe hain, unhein apna plan badalna hoga. Skill seekho, tool kal band bhi ho sakta hai."
+  "https://www.cnn.com/2026/12/09/us/ai-attacks-us-unemployment-intl-hnk?cid=external-feeds_iluminar_meta": {
+   "what": "America ki 17 states ke berozgari systems par AI-involved hamlay hue, kai websites band karni parin, criminal investigation chal rahi hai.",
+   "why": "Ye wohi khatra hai jis ki warning di ja rahi thi — AI ab sirf chat nahi karta, sarkari systems par hamla bhi kar sakta hai, aur nishana woh log hain jo pehle hi berozgar hain.",
+   "next": "Investigation se pata chalega ke hamla kis ne kiya aur kitna data gaya. Saath hi ye sawal bhi uthay ga ke puranay sarkari systems kab modern honge.",
+   "take": "Meri take: asal masla AI nahi, purana system hai. Jo darwaza saalon se kamzor tha, AI ne sirf usay tezzi se dhakka diya. Pakistan ke liye bhi sabak wazeh hai — digital system banana asaan hai, usay mehfooz rakhna asal kaam hai."
   },
-  "https://www.dawn.com/news/2050107": {
-   "what": "Pakistan ne ADB se $500 million ka disaster loan sign kiya — aafat aaye to paisa foran milega, ye mulk ki pehli aisi facility hai.",
-   "why": "Har sailaab ke baad Pakistan ko duniya se madad mangni parti hai aur paisa dair se milta hai. Pehle se tayyar facility ka matlab hai fori madad.",
-   "next": "Asal imtihan tab hoga jab aafat aayegi — paisa kitni jaldi aur kitni shaffaf tareeqay se zaroorat mandon tak pohanchta hai.",
-   "take": "Meri take: facility achi hai, lekin yaad rakho ye qarz hai, tohfa nahi — wapas karna hoga sood ke saath. Asal hal ye hai ke aafat se pehle tayyari ho, band aur naalay theek hon. Har dafa qarz le kar nuqsan bharna ilaaj nahi, sirf waqti sahara hai."
+  "https://www.dawn.com/news/2050497": {
+   "what": "Pakistan aur America ki siyasi baat cheet takreeban 10 saal baad dobara shuru hui, markaz dehshatgardi aur maeeshat raha.",
+   "why": "America Pakistan ki exports ka bara bazaar hai aur Reko Diq jaisay projects mein us ki dilchaspi hai. Talukaat ki ye bahaali seedha trade aur investment par asar dalegi.",
+   "next": "Tariff deal aur BLA ki UN listing par American support — ye do cheezein batayengi ke baat cheet sirf tasveeron tak thi ya asal nateeja bhi nikla.",
+   "take": "Meri take: baat cheet dobara shuru hona achi khabar hai, lekin Pakistan ko is dafa sirf security wala kirdar nahi, trade wala hissa bhi lena hoga. Warna har dafa ki tarah mulaqatein hongi, tasveerein hongi, aur aam aadmi ko kuch nahi milega."
   },
-  "https://www.dawn.com/news/2050031": {
-   "what": "Cheeni ke bohran par Maryam Nawaz ne 72 ghante ki deadline di — Punjab mein ganna Rs375 maund, Sindh mein Rs500.",
-   "why": "Ganna aur cheeni ki industry se lakhon kashtkaron ka rozgar jura hai. Kashtkar ko qeemat na mile to aglay saal fasal hi kam ho jayegi.",
-   "next": "72 ghante mein joint strategy aani hai — dekhnay wali baat ye hai ke kashtkar ko rate aur payment waqai milti hai ya sirf meeting hoti hai.",
-   "take": "Meri take: kashtkar har saal is chakkar mein pista hai — fasal ugaye wo, qeemat tay kare koi aur, payment late bhi usi ki. Rs375 aur Rs500 ka farq chhota nahi hai. Deadline achi baat hai, lekin asal khabar tab hogi jab paisa kashtkar ke haath mein hoga, press release mein nahi."
+  "https://www.dawn.com/news/2050494": {
+   "what": "Aurangzeb ke mutabiq America ke saath tariff deal bohat qareeb hai, aur StocksPK app se stock account online khul sakega.",
+   "why": "Tariff deal exports ke liye ahem hai, aur StocksPK aam aadmi — khaas tor par naujawanon — ke liye stock market ka darwaza khol sakta hai. Investors 463,000 se barh kar 705,000 ho chukay hain.",
+   "next": "Deal sign hoti hai ya 'bohat qareeb' hi rehti hai. Aur StocksPK par asal mein kitne naye log account kholte hain.",
+   "take": "Meri take: StocksPK sahi qadam hai — account kholna dinon se minutes mein aana chahiye tha, bohat pehle. Lekin app se zyada zaroori hai ke logon ko samjhaya jaye ke stock market jua nahi hai. Bina samajh ke paisa lagana, paisa ganwana hai."
   },
-  "https://www.dawn.com/news/2050119": {
-   "what": "Diesel Rs2 sasta ho kar Rs335, petrol Rs315 par barkarar — hukoomat ab bhi petrol par Rs114 aur diesel par Rs100 tax le rahi hai.",
-   "why": "Diesel sasta honay se transport aur cheezon ki qeematon par asar parta hai, aur petrol aam aadmi ki roz ki sawari ka kharcha hai.",
-   "next": "Qeematein ab rozana badalti hain, to kal ki khabar phir nayi hogi. Nazar is par rakho ke tax ka bojh kab kam hota hai.",
-   "take": "Meri take: Rs2 ki kami khabar ban jati hai, lekin asal baat ye hai ke petrol ki qeemat ka bara hissa tax hai. Jab tak tax ka bojh itna zyada hai, aam aadmi ko asal relief nahi milega. Chhoti kami par khush hona theek hai, lekin poori tasveer dekhna zyada zaroori hai."
+  "https://www.brecorder.com/news/40453068": {
+   "what": "Defence production ke liye nayi authority ka ordinance Senate mein pesh hua, private sector ko shamil karne ka plan hai.",
+   "why": "Agar defence industry private sector ke saath mil kar exports barhati hai to ye maeeshat ke liye bara mauqa ho sakta hai — lekin sarkari idaron ko corporatise karna hamesha mushkil kaam raha hai.",
+   "next": "Ordinance par amal kitni tezzi se hota hai aur private companies ko asal mein kaam milta hai ya ye sirf kagzi tabdeeli rehti hai.",
+   "take": "Meri take: khayal acha hai, lekin Pakistan mein authority banana asaan aur usay chalana mushkil hota hai. Asal imtehan ye hai ke private company ko order milta hai ya sirf ek aur daftar khul jata hai. Niyat se zyada nateeja dekho."
   },
-  "https://www.dawn.com/news/2050096": {
-   "what": "PM Shehbaz ne 15 din mein investment barhane ki action-oriented strategy banane ka hukm diya, Karachi Industrial Park takreeban tayyar hai.",
-   "why": "Investment aayegi to factories lagengi, rozgar bane ga. Bina investment ke economy sirf qarzon par chalti rahegi.",
-   "next": "15 din baad strategy aani hai — asal sawal ye hai ke us par amal kitna hota hai aur kitne naye investors waqai aate hain.",
-   "take": "Meri take: strategy banana asan hai, investor ka bharosa jeetna mushkil. Investor wo jagah jata hai jahan bijli sasti, qanoon saaf aur kaam jaldi ho. Jab tak ye teen cheezein theek nahi hotin, har strategy kagaz par hi achi lagegi. Umeed rakho, lekin saboot maango."
+  "https://bloompakistan.com/kse-100-closes-at-170560-after-losing-1373-points-in-psx/": {
+   "what": "KSE-100 Thursday ko 1,373 points gir kar 170,560 par band hua, UBL ne akele 458 points giraye.",
+   "why": "Ek hi bank ka itna wazan batata hai ke market chand baray stocks par khari hai. UBL ki khabar ne poori market ko hila diya.",
+   "next": "UBL par dabao kam hota hai ya selling aur barhti hai — aur naye investors StocksPK se aate hain to market ka wazan phail sakta hai.",
+   "take": "Meri take: ek din ki girawat par ghabrana nahi chahiye, lekin ye zaroor samajhna chahiye ke market abhi bhi chand naamon ke saharay hai. Jo log sirf index dekh kar paisa lagate hain, wo asal mein chand companies par daao laga rahe hote hain."
   },
-  "https://www.dawn.com/news/2050106": {
-   "what": "Pakistan U19 ne England U19 ko 119 runs se hara kar series 2-0 jeet li — Sayyam ke 5 wickets, Hammad Asif ka debut par 82.",
-   "why": "U19 team hi kal ki senior team hai. England jaisi team ko lagatar do series harana batata hai ke neeche talent mojood hai.",
-   "next": "13 Dec se chaar rozah match hai — wahan pata chalega ke ye larkay lambay format mein bhi utne hi mazboot hain ya nahi.",
-   "take": "Meri take: in larkon ne dil khush kar diya. Lekin asal kahani ye hai ke in mein se kitne senior team tak pohanchte hain — wahan system aksar talent ko kha jata hai. Jeet par fakhar karo, lekin in bachon ko sahi raasta dena board ki zimmedari hai."
+  "https://www.dawn.com/news/2050448": {
+   "what": "Dams mein pani pichle saal se takreeban aadha reh gaya hai, rabi mein 22% kami ki peshangoi hai aur gandum ki kami 3-4 million tonne tak ho sakti hai.",
+   "why": "Gandum aam aadmi ki roti hai. Pani kam, paidawar kam, to aata mehnga — aur is ka bojh sab se pehle ghareeb par parta hai.",
+   "next": "February-March mein import aati hai, lekin wo Sindh ki katai ke waqt hogi — kisanon ko dar hai ke qeematein gir jayengi. Dono taraf nuqsan ka khatra hai.",
+   "take": "Meri take: ye masla barish ka kam, planning ka zyada hai. Har saal wohi kahani — pehle kami, phir hurried import, phir kisan naraz. Jab tak pani aur gandum ka hisaab pehle se nahi hoga, roti mehngi hoti rahegi aur bayan saste."
   },
-  "https://www.24newshd.tv/09-Dec-2026/sialkot-blues-edge-multan-secure-berth-quaid-trophy-gold-final-collapse-scare-130-run-chase": {
-   "what": "Sialkot Blues ne 57-5 se gir kar bhi Multan ko haraya aur Quaid-e-Azam Trophy ke final mein jagah bana li, final Peshawar Blues se hoga.",
-   "why": "Quaid-e-Azam Trophy Pakistan ki sab se bari first-class cricket hai — yahin se Test players nikaltay hain. Sialkot ka lagatar teesra final chhoti baat nahi.",
-   "next": "Final 13 se 17 Dec tak Rawalpindi mein hai. Dekhna ye hai ke Sialkot is dafa trophy utha pata hai ya nahi.",
-   "take": "Meri take: 57-5 se match jeetna batata hai ke team mein jaan hai. Domestic cricket ko log kam dekhte hain, lekin asal cricket yahin banti hai. Jo larkay yahan perform karte hain, unhein mauqa milna chahiye — sirf naam walon ko nahi."
+  "https://www.dawn.com/news/2050267": {
+   "what": "Pakistan women pehla T20I West Indies se 6 wickets se haar gayin, Claxton ke 64 ne 136 ka target asaan kar diya.",
+   "why": "Pakistan 85-1 se 135-7 tak gaya — darmiyan mein raftaar toot gayi. Aur Claxton ke do catches drop hue, wahi match palat gaya.",
+   "next": "Doosra T20I series bachane ka mauqa hai. Batting mein darmiyani overs aur fielding — yehi do cheezein theek karni hongi.",
+   "take": "Meri take: haar se zyada takleef drop catches ki hai. 135 ka score defend ho sakta tha agar mauqay pakray jate. Talent hai is team mein, lekin match jeetna mauqay pakarne ka naam hai — aur wahan hum abhi bhi peeche hain."
   }
  },
- "mood": "🏏 U19 ne England ko dho dala, Sialkot final mein — aur tech mein GPT-6 Astra, Claude par encryption ki pabandi, Brockman ka Meta par taana. Aaj ka mood: cricket mein jeet, bazaar mein cheeni ka bohran, AI mein muft vs paisa wali jung."
+ "mood": "🤝 Pakistan-America baat cheet 10 saal baad dobara, tariff deal qareeb — lekin PSX gira, dams mein pani aadha, women team haar gayi. Tech mein DeepSeek ka $250 billion dawa aur $45 billion data center ruka. Aaj ka mood: umeed bhi hai, hisaab bhi mangta hai."
 }

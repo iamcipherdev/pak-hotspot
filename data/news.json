@@ -1,79 +1,79 @@
 {
-  "updated_at": "2026-12-10T07:00:42+05:00",
+  "updated_at": "2026-12-11T06:58:57+05:00",
   "tech": [
     {
-      "title": "OpenAI ka GPT-6 Astra aa gaya — 'sab se taqatwar model', cyber capability critical level par",
-      "summary": "OpenAI ne GPT-6 Astra launch kar diya, jise company apna ab tak ka sab se capable flagship model kehti hai. Ye reasoning, coding, research aur agentic workflows ke liye banaya gaya hai, 1.05 million token context window aur API par 128,000 output tokens ke saath. Company isay AGI ki taraf qadam kehti hai, aur is ki cybersecurity capability ko critical level par rakha gaya hai — matlab ye model security kaam mein itna taqatwar hai ke is ki access aur istemal par khaas pabandiyan lagti hain.",
-      "url": "https://turbo.gadgets360.com/en/ai/openai-gpt-6-astra-launch-features-cybersecurity-capabilities-agi-news-12000430",
-      "source": "Gadgets 360"
+      "source": "The Express Tribune (Reuters)",
+      "summary": "Reuters ke mutabiq Chinese AI company DeepSeek Shanghai ki STAR Market mein IPO ke liye takreeban $250 billion valuation chahti hai aur February 6 tak documents jama karane ka plan hai, trading mid-2027 mein mumkin hai. October mein company $90 billion se zyada ki valuation par paisa utha chuki thi, yani chand mahino mein qeemat takreeban teen guna. Lekin valuation aur timeline abhi final nahi, DeepSeek ne comment bhi nahi diya, aur US chip pabandiyan is ke liye bara risk hain.",
+      "title": "DeepSeek ka $250 billion wala dawa — Shanghai IPO ki tayyari, October mein qeemat $90 billion thi",
+      "url": "https://tribune.com.pk/story/2644934/deepseek-weighs-250b-ipo-valuation-filing-by-early-february-people-say"
     },
     {
-      "title": "Anthropic ne Claude par encryption torhne wali research band kar di — verified researchers par bhi pabandi",
-      "summary": "Anthropic ne elan kiya hai ke ab Claude ko widely used encryption ki kamzoriyan dhoondne ke liye istemal nahi kiya ja sakega. Ye pabandi Mythos 5.2, Opus 5.5 aur Fable 5.2 par laagu hai aur Cyber Verification Program ke verified security professionals par bhi. Wajah: pichle haftay NSA ki warning aur 5 Dec ko Anthropic-OpenAI ka joint statement, jismein kaha gaya ke un ke models ne elliptic curve cryptography mein kamzori dhoondi — Anthropic ne Oct mein, OpenAI ne aglay mahine usi ko dobara sabit kiya. Company maanti hai ke kuch jaiz math research bhi ghalti se ruk sakti hai.",
-      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-      "source": "TechCrunch"
+      "source": "PYMNTS",
+      "summary": "Google ne apna Gemini agent for business globally expand kar diya hai. Ye Gmail, Docs aur Sheets samait Google Workspace ke andar kaam karega, aur 'minis' naam ke chhote coworker agents bhi hain jo bina code ke repeat walay kaam karenge. Sab se bari baat: companies ab is agent ke andar Anthropic ke Claude Opus 5.5 aur Sonnet 5.5 bhi chala sakti hain, aur aglay haftay OpenAI ke models bhi preview mein aa rahe hain — yani Google apne rivals ke models bhi apne platform par bech raha hai.",
+      "title": "Google ka Gemini agent duniya bhar ki companies ke liye khul gaya — andar Claude bhi chalega, OpenAI bhi aa raha hai",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/google-challenges-enterprise-software-rivals-with-global-ai-agent-rollout/"
     },
     {
-      "title": "OpenAI ke Brockman ka Meta par taana: 'Muft agent se tax return check karwana hai?' — Dots $20, Muse muft",
-      "summary": "Fortune ke Brainstorm AI conference mein OpenAI president Greg Brockman ne apne $20/month walay agent Dots ki tareef ki aur Meta ke muft Muse par ishara kiya ke Dots 'much more powerful model' par chalta hai. Un ka dawa hai ke users ko inbox se refunds aur tax advisor ki ghaltiyan pakar kar 'thousands of dollars of value' mili. Meta ka Muse free tier ke saath $20 Power aur $100 Maximum plans par hai, aur October mein Zuckerberg ne kaha tha ke Muse 10 million users paar kar chuka hai. Brockman ne ye bhi kaha ke OpenAI ka IPO 2027 mein 'most likely' hai.",
-      "url": "https://timesofindia.indiatimes.com/technology/tech-news/openai-president-greg-brockman-tells-a-room-full-of-executives-at-an-ai-conference-in-san-francisco-metas-free-ai-agent-muse-is-not-the-best-to-file-your-tax-returns-as-/articleshow/136588633.cms",
-      "source": "Times of India"
+      "source": "Engadget",
+      "summary": "Britain ke competition regulator CMA ne Meta ke khilaf investigation khol di hai ke kya company ne WhatsApp par third-party AI agents ki access rok kar competition law tora hai. CMA ka kehna hai ke Meta ne November mein apna Muse agent UK mein launch kiya aur saath hi competing agents ki access band karne ke qadam uthaye. Regulator investigation ke doran hi Meta ko rival agents wapas allow karne par majboor kar sakta hai. Meta ka jawab hai ke WhatsApp Business API mein dakhal ki koi wajah nahi.",
+      "title": "UK ne Meta ke khilaf tehqeeqat shuru kar di — WhatsApp par doosri companies ke AI agents kyun band kiye?",
+      "url": "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/"
     },
     {
-      "title": "WhatsApp mein doosri companies ke AI agents aa rahe hain — 5 tak connect karo, lekin chats encrypted nahi hongi",
-      "summary": "Reports ke mutabiq WhatsApp aik Agents feature test kar raha hai jismein user API key ke zariye 5 tak third-party AI assistants apne account se connect kar sakega, har agent ki alag chat hogi. Feature Android aur iOS beta mein nazar aaya hai. Sab se bari baat: in chats par end-to-end encryption nahi hogi — agent chalane wali company messages parh, process aur store kar sakegi. WhatsApp ne abhi ye confirm nahi kiya ke ye sab users ko kab milega.",
-      "url": "https://www.news18.com/tech/whatsapp-may-allow-third-party-ai-bots-in-chats-but-theres-a-catch-10459238.html",
-      "source": "News18"
+      "source": "TechCrunch",
+      "summary": "Nvidia-backed company Nscale ne West Virginia mein Anthropic ke liye ban raha Monarch Compute Campus ka kaam rokna shuru kar diya hai, kyun ke project ki mukammal financing abhi tak secure nahi hui. Anthropic ne is campus par Nvidia chips istemal karne ke liye $45 billion tak kharch karne ka waada kiya tha. Nscale ko umeed hai ke financing 2027 ki pehli quarter mein close ho jayegi, lekin tab tak kaam ruka rahega — ye AI data centers ke liye paisay ki tangi ki wazeh nishani hai.",
+      "title": "$45 billion wala Anthropic data center ruk gaya — paisa khatam, construction pause",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
     },
     {
-      "title": "Cohere ka Transcribe 2 muft open-weight aa gaya — awaz ko text mein badalna, 14 zabanon mein, laptop par bhi chalega",
-      "summary": "Cohere ne Transcribe 2 aur us ka chhota version Transcribe 2 Nano release kiya — dono open-weight hain, Apache 2.0 license ke saath, matlab koi bhi download karke apni machine par chala sakta hai. Bara model 2 billion parameters ka hai, Nano sirf 450 million ka, jo laptop aur phone jaisi devices ke liye hai. 14 zabanen support hoti hain (Arabic shamil hai, Urdu nahi), har lafz ka timestamp milta hai, aur zaban khud pehchan leta hai. Company ke mutabiq English ghaltiyan pichle version se 30% kam hain.",
-      "url": "https://docs.cohere.com/changelog/transcribe-2",
-      "source": "Cohere"
+      "source": "CNBC TV18",
+      "summary": "OpenAI ki report ke mutabiq ek aam (median) ChatGPT ya Codex query 0.33 watt-hour bijli leti hai, takreeban 15 second TV dekhne ke barabar, aur data center par sirf 0.002 millilitre pani — til ke danay jitna. Bijli banane mein lagne wala pani mila kar ye 0.91 millilitre banta hai. Lekin average query 2.9 watt-hour leti hai, yani baray aur mushkil sawal aam sawal se kahin zyada kharch karte hain. March se July 2026 tak average bijli kharch 27% kam bhi hua hai.",
+      "title": "Ek ChatGPT sawal kitni bijli khata hai? OpenAI ne khud hisaab bata diya — 0.33 watt-hour",
+      "url": "https://www.cnbctv18.com/technology/how-much-power-and-water-does-chatgpt-guzzle-every-time-you-ask-a-question-openai-reveals-20052036.htm"
     },
     {
-      "title": "DeepSeek bhi peeche hata — sab se taqatwar models ke weights ab shayad muft download nahi milenge",
-      "summary": "DeepSeek ne December mein apni systemic risk policy shaya ki hai: agar koi model cyber hamlay, chemical/biological khatray, manipulation ya control khone jaisay chaar areas mein frontier level tak pohanch jaye, to us ke weights open nahi kiye jayenge — jab tak company safety ka documented margin na dikha de. DeepSeek ab tak apne models MIT license par muft deta raha hai aur kehta hai ke open weights se commitment barkarar hai, purane models wapas nahi liye jayenge. Lekin aindah ke sab se taqatwar models band reh sakte hain.",
-      "url": "https://dataconomy.com/2026/12/07/deepseek-may-close-frontier-ai-models-under-new-safety/",
-      "source": "Dataconomy"
+      "source": "CNN",
+      "summary": "America mein kam az kam 17 states ke unemployment systems par AI-involved cyber hamlay hue hain, jis ke baad Kansas, Maryland, Texas aur Wisconsin samait kai states ki websites offline karni parin. Hamla is liye pakra gaya ke claimants ke email aur bank details mein baray paimanay par tabdeeliyan huin aur maray hue logon ke naam par bhi claims aaye. US Labor Department ne criminal investigation ki tasdeeq ki hai, aur South Carolina mein takreeban 2,400 workers ka data download honay ki khabar hai.",
+      "title": "AI hamlay ne America ki 17 states ke berozgari system hila diye — kai websites band, criminal investigation shuru",
+      "url": "https://www.cnn.com/2026/12/09/us/ai-attacks-us-unemployment-intl-hnk?cid=external-feeds_iluminar_meta"
     }
   ],
   "pakistan": [
     {
-      "title": "ADB se $500 million ka qarz sign — aafat aaye to paisa foran milega, Pakistan ki pehli aisi facility",
-      "summary": "Pakistan aur Asian Development Bank ne $500 million ke do loan agreements sign kiye hain Climate and Disaster Resilience Enhancement Programme ke tehat — $250 million concessional (sasti sharait par) aur $250 million aam sharait par. Ye Pakistan ki pehli contingent disaster financing facility hai: paisa pehle se tayyar rakha jayega aur koi aafat (sailaab, zalzala) aaye to foran disbursement ho sakega. ADB ke saath Pakistan ki partnership ko is saal 60 saal ho gaye hain.",
-      "url": "https://www.dawn.com/news/2050107",
-      "source": "Dawn"
+      "source": "Dawn",
+      "summary": "Pakistan aur America ne Thursday ko Bilateral Political Consultations dobara shuru kar diye, jo takreeban ek dahai mein pehla in-person round hai. US Under Secretary Allison Hooker ne Foreign Secretary Asim Iftikhar Ahmad, PM Shehbaz Sharif aur Field Marshal Asim Munir se mulaqatein kein. Baat cheet ka markaz counterterrorism, trade, investment aur energy raha. Pakistan BLA aur doosray Baloch groups ki UN listing ke liye American support bhi chahta hai, khaas tor par 4-5 December ko Reko Diq par hamlay ke baad.",
+      "title": "Pakistan-America siyasi baat cheet takreeban 10 saal baad dobara shuru — dehshatgardi aur maeeshat markaz mein",
+      "url": "https://www.dawn.com/news/2050497"
     },
     {
-      "title": "Cheeni ka bohran: Maryam Nawaz ne 72 ghante ki deadline de di — Punjab mein ganna Rs375, Sindh mein Rs500 maund",
-      "summary": "Punjab aur wafaqi hukoomat cheeni ke bohran par joint strategy banayenge, CM Maryam Nawaz ne 72 ghante mein masla hal karne ka wada kiya hai. Masla ye hai ke market mein cheeni zyada hai, surplus stock jama hai, mills ne crushing dair se shuru ki aur kashtkaron ko payment bhi late mil rahi hai — aik mill par takreeban Rs2.5 billion ke dues ka ilzam hai. Punjab mein gannay ka rate takreeban Rs375 per maund hai jabke Sindh ne Rs500 support price di hai; PPP ne Punjab se bhi Rs500 ka mutalba kiya hai.",
-      "url": "https://www.dawn.com/news/2050031",
-      "source": "Dawn"
+      "source": "Dawn",
+      "summary": "Finance Minister Muhammad Aurangzeb ne kaha hai ke Pakistan America ke saath tariff arrangement aur baray trade agreement ko final karne ke bohat qareeb hai. Unhon ne IT, energy, agriculture aur critical minerals mein American investment ki dawat di. Isi din SECP par StocksPK app launch hui, jis se stock market account online khul sakega — hadaf investors ki tadaad 2.5 million tak le jana hai, jo November ke akhir mein 705,000 thi, saal ke shuru ke 463,000 se barh kar.",
+      "title": "Aurangzeb: America ke saath tariff aur trade deal 'bohat qareeb' hai — StocksPK app bhi launch",
+      "url": "https://www.dawn.com/news/2050494"
     },
     {
-      "title": "Diesel Rs2 sasta, petrol waheen — aaj diesel Rs335, petrol Rs315 per litre",
-      "summary": "Hukoomat ne diesel ki qeemat Rs2 per litre kam kar di hai, aaj (10 Dec) diesel Rs335 per litre milega. Petrol teesre din bhi Rs315 per litre par barkarar hai. Hukoomat ab bhi petrol par Rs114 aur diesel par Rs100 per litre tax aur duties le rahi hai. April mein diesel Rs520.35 aur petrol Rs458.41 ki buland tareen satah tak gaya tha, wahan se qeematein kafi neeche aayi hain. July se qeematein takreeban rozana ki bunyaad par badli ja rahi hain.",
-      "url": "https://www.dawn.com/news/2050119",
-      "source": "Dawn"
+      "source": "Business Recorder",
+      "summary": "Hukoomat ne Senate mein Defence Industrial Production and Regulatory Authority of Pakistan Ordinance 2026 pesh kar diya hai. Is ke tehat defence production ke sarkari idaray corporatise honge, private sector ko shamil kiya jayega aur defence exports barhane ki koshish hogi. Ordinance ke mutabiq Pakistan ki defence production ki salahiyat abhi tak poori tarah istemal nahi hui. Isi session mein opposition leader Raja Nasir Abbas ne kaha ke opposition hukoomat girane ke 'ganday khel' ka hissa nahi banegi aur dialogue ke liye tayyar hai.",
+      "title": "Defence production ke liye nayi authority ka ordinance Senate mein pesh — private sector ko shamil karne ka plan",
+      "url": "https://www.brecorder.com/news/40453068"
     },
     {
-      "title": "PM Shehbaz ka hukm: 15 din mein investment barhane ki 'action-oriented' strategy banao",
-      "summary": "Prime Minister Shehbaz Sharif ne SIFC aur planning ministry ko 15 din ke andar investment aur industrialisation barhane ki comprehensive, action-oriented strategy banane ki hidayat di hai. Unhon ne kaha ke investors ka aitmaad bahal karna aur unhein har sahulat dena sab idaron ki top priority honi chahiye, aur industrialists ko sahulat dene mein jaan boojh kar takheer 'naqabil-e-qabool' hai. Meeting mein bataya gaya ke Karachi Industrial Park takreeban mukammal honay wala hai aur ghair mulki investors Special Economic Zones mein dilchaspi dikha rahe hain.",
-      "url": "https://www.dawn.com/news/2050096",
-      "source": "Dawn"
+      "source": "Bloom Pakistan",
+      "summary": "Thursday ko Pakistan Stock Exchange mein broad-based selling hui aur KSE-100 index 1,373 points (0.80%) gir kar 170,560.77 par band hua, halanke din ke doran ye 172,344 tak gaya tha. Sab se zyada dabao United Bank par raha, jis ne akele 458 points giraye; MCB, FFC, OGDC aur HBL ne bhi index ko neechay dhakela. Kul takreeban 475 million shares ka karobar hua, jis ki qeemat Rs18.14 billion rahi.",
+      "title": "PSX mein girawat: KSE-100 1,373 points gir kar 170,560 par band — UBL sab se bara bojh",
+      "url": "https://bloompakistan.com/kse-100-closes-at-170560-after-losing-1373-points-in-psx/"
     },
     {
-      "title": "Pakistan U19 ne England ko 119 runs se haraya, series 2-0 — Sayyam ke 5 wickets, Hammad ka debut par 82",
-      "summary": "Rawalpindi mein Pakistan U19 ne England U19 ko teesre one-day match mein 119 runs se hara kar series 2-0 se jeet li. Pakistan ne 270-9 banaye, debutant Hammad Asif ne 66 balls par 82 runs kiye. Jawab mein England 151 par all out ho gaya — left-arm pacer Mohammad Sayyam ne pehli hi ball par wicket li, pehli paanchon wickets usi ki theen, figures 5-47. Ye England ke khilaf Pakistan U19 ki lagatar doosri one-day series jeet hai; chaar rozah match 13 Dec se Rawalpindi mein shuru hoga.",
-      "url": "https://www.dawn.com/news/2050106",
-      "source": "Dawn"
+      "source": "Dawn",
+      "summary": "Dawn ke mutabiq Pakistan ko mushkil rabi season ka samna hai — Sindh, Balochistan aur southern Punjab mein barish ki kami se khushk saali jaisi surat hai. Tarbela, Mangla aur Chashma mein kul storage 4.8 million acre feet hai, pichle saal isi waqt ke 9.1 MAF ke muqablay mein takreeban aadha. Irsa ne rabi mein Sindh aur Punjab ke liye 22% pani ki kami ki peshangoi ki hai. Gandum ki salana zaroorat 31-32 million tonne hai jabke paidawar 29.61 million tonne rahi, aur kami 3-4 million tonne tak ho sakti hai — import February-March 2027 mein aayegi.",
+      "title": "Rabi ka imtehan: dams mein pani pichle saal se aadha, gandum ki kami 3-4 million tonne tak mumkin",
+      "url": "https://www.dawn.com/news/2050448"
     },
     {
-      "title": "Sialkot Blues Quaid-e-Azam Trophy ke final mein — 57-5 se gir kar bhi Multan ko hara diya",
-      "summary": "Sialkot Blues ne Multan ko paanch wickets se hara kar Quaid-e-Azam Trophy Gold ke final mein jagah bana li. 130 runs ke target ke peechay Sialkot aik waqt 57-5 par tha, lekin Mohsin Riaz ke naqabil-e-shikast 52 runs ne match bacha liya. Shahzaib Bhatti ne match mein 10 wickets liye. Final 13 se 17 Dec tak Rawalpindi ke Shoaib Akhtar Cricket Stadium mein Peshawar Blues ke khilaf hoga. Sialkot ki team lagatar teesri dafa final mein pohanchi hai.",
-      "url": "https://www.24newshd.tv/09-Dec-2026/sialkot-blues-edge-multan-secure-berth-quaid-trophy-gold-final-collapse-scare-130-run-chase",
-      "source": "24 News HD"
+      "source": "Dawn",
+      "summary": "West Indies women ne Roseau mein pehla T20I 6 wickets se jeet kar series mein 1-0 ki bartari le li. Pakistan ne Shawaal Zulfiqar ke 42 aur Sidra Amin ke 35 ki madad se 135-7 banaye, lekin Deandra Dottin ke 3 wickets ne raftaar tor di. Jawab mein Jahzara Claxton ne 50 balls par 64 aur Shemaine Campbelle ne 40 banaye, aur dono ki 92 runs ki partnership ne match khatam kar diya. Claxton ko do catches bhi drop hue — wahi match ka turning point bana.",
+      "title": "Pakistan women ko pehle T20I mein shikast — West Indies ne 136 ka target 17 balls pehle poora kar liya",
+      "url": "https://www.dawn.com/news/2050267"
     }
   ]
 }
