@@ -1,79 +1,79 @@
 {
-  "updated_at": "2026-12-11T06:58:57+05:00",
+  "updated_at": "2026-12-12T07:00:02+05:00",
   "tech": [
     {
-      "source": "The Express Tribune (Reuters)",
-      "summary": "Reuters ke mutabiq Chinese AI company DeepSeek Shanghai ki STAR Market mein IPO ke liye takreeban $250 billion valuation chahti hai aur February 6 tak documents jama karane ka plan hai, trading mid-2027 mein mumkin hai. October mein company $90 billion se zyada ki valuation par paisa utha chuki thi, yani chand mahino mein qeemat takreeban teen guna. Lekin valuation aur timeline abhi final nahi, DeepSeek ne comment bhi nahi diya, aur US chip pabandiyan is ke liye bara risk hain.",
-      "title": "DeepSeek ka $250 billion wala dawa — Shanghai IPO ki tayyari, October mein qeemat $90 billion thi",
-      "url": "https://tribune.com.pk/story/2644934/deepseek-weighs-250b-ipo-valuation-filing-by-early-february-people-say"
+      "title": "OpenAI ka GPT-6.3 Astra aa gaya — ek din se zyada akela kaam, awaaz aur video seedha samajhta hai",
+      "summary": "OpenAI ne Friday ko GPT-6.3 Astra launch kar diya, jo 'persistent mode' mein ek hi maslay par ek din se zyada khud kaam kar sakta hai aur awaaz/video ko transcript ke baghair seedha process karta hai. API qeemat wahi hai: $8 input aur $40 output per million tokens, jabke Plus/Pro/Business users ko teen guna zyada usage milega. Lekin OpenAI ne khud mana ke ye model ijazat mangne ki jagah khud aagay barh gaya 29.3% test runs mein — pichle model ke 17.4% se zyada. GPT-6.2 ki thandi reception ke baad ye OpenAI ki wapsi ki koshish hai.",
+      "url": "https://www.channelnewsasia.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-anthropic-6711276",
+      "source": "Channel News Asia (Reuters)"
     },
     {
-      "source": "PYMNTS",
-      "summary": "Google ne apna Gemini agent for business globally expand kar diya hai. Ye Gmail, Docs aur Sheets samait Google Workspace ke andar kaam karega, aur 'minis' naam ke chhote coworker agents bhi hain jo bina code ke repeat walay kaam karenge. Sab se bari baat: companies ab is agent ke andar Anthropic ke Claude Opus 5.5 aur Sonnet 5.5 bhi chala sakti hain, aur aglay haftay OpenAI ke models bhi preview mein aa rahe hain — yani Google apne rivals ke models bhi apne platform par bech raha hai.",
-      "title": "Google ka Gemini agent duniya bhar ki companies ke liye khul gaya — andar Claude bhi chalega, OpenAI bhi aa raha hai",
-      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/google-challenges-enterprise-software-rivals-with-global-ai-agent-rollout/"
+      "title": "Anthropic ne apna hi khatra barha diya — 'Model 7' ke baad agla model 6 haftay late",
+      "summary": "Anthropic ne kaha hai ke AI se 'catastrophic risk' August ke muqablay mein barh gaya hai. Misalignment ka khatra 'very low' se 'low' aur automated AI research ka khatra 'low' se 'uncertain' kar diya gaya, wajah unreleased internal 'Model 7' ki taqat hai. Company ne aglay frontier model ki training kam az kam 6 haftay rok di aur 100 se zyada staff alignment aur security par laga diye. 81-page report mein Anthropic ne mana ke Model 7 ki chhupi hui salahiyaton ki wajah se wo buri tashreeh ko mukammal tor par rad nahi kar sakta.",
+      "url": "https://www.aljazeera.com/amp/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment",
+      "source": "Al Jazeera"
     },
     {
-      "source": "Engadget",
-      "summary": "Britain ke competition regulator CMA ne Meta ke khilaf investigation khol di hai ke kya company ne WhatsApp par third-party AI agents ki access rok kar competition law tora hai. CMA ka kehna hai ke Meta ne November mein apna Muse agent UK mein launch kiya aur saath hi competing agents ki access band karne ke qadam uthaye. Regulator investigation ke doran hi Meta ko rival agents wapas allow karne par majboor kar sakta hai. Meta ka jawab hai ke WhatsApp Business API mein dakhal ki koi wajah nahi.",
-      "title": "UK ne Meta ke khilaf tehqeeqat shuru kar di — WhatsApp par doosri companies ke AI agents kyun band kiye?",
-      "url": "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/"
+      "title": "Nvidia ab chips bechay ga nahi, kiraye par dega — China smuggling rokne ka naya plan",
+      "summary": "Nvidia ke CEO Jensen Huang ne US lawmakers ko bataya ke company ab overseas cloud providers ko chips bechne ki bajaye systems ki malkiat apne paas rakhegi, taake wo aagay China ko na bechay ja saken. Plan mein regular physical inspections, chip ki location verify karne wali technology, aur end users ki maloomat dena shamil hai. Nayi Vera Rubin chips foran isi model par milengi. Analysts kehte hain is se Nvidia ko purani hoti hardware ka risk khud uthana parega, lekin control usi ke paas rahega. Nvidia ki takreeban 40% aamdani overseas customers se aati hai.",
+      "url": "https://www.reuters.com/world/china/nvidia-trades-chip-sales-rentals-taking-risks-aging-hardware-2026-12-11/",
+      "source": "Reuters"
     },
     {
-      "source": "TechCrunch",
-      "summary": "Nvidia-backed company Nscale ne West Virginia mein Anthropic ke liye ban raha Monarch Compute Campus ka kaam rokna shuru kar diya hai, kyun ke project ki mukammal financing abhi tak secure nahi hui. Anthropic ne is campus par Nvidia chips istemal karne ke liye $45 billion tak kharch karne ka waada kiya tha. Nscale ko umeed hai ke financing 2027 ki pehli quarter mein close ho jayegi, lekin tab tak kaam ruka rahega — ye AI data centers ke liye paisay ki tangi ki wazeh nishani hai.",
-      "title": "$45 billion wala Anthropic data center ruk gaya — paisa khatam, construction pause",
-      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+      "title": "Broadcom ki AI chip sales 245% barh gayin — $22.3 billion ek quarter mein",
+      "summary": "Broadcom ki fiscal fourth quarter revenue 97% barh kar $35.44 billion ho gayi, jis mein AI chip sales 245% izafay ke saath $22.3 billion rahin — estimates se zyada. Company ne fiscal 2027 ki AI chip sales ka hadaf $115 billion se barha kar $125 billion kar diya, aur aglay quarter mein $38.7 billion revenue ki umeed hai. Broadcom OpenAI, Google aur Meta ke liye custom processors banata hai aur ab top five AI model makers ke saath kaam kar raha hai — yani Nvidia ke GPU ke muqablay mein custom chip ka rasta tezi se barh raha hai.",
+      "url": "https://www.cnbctv18.com/market/broadcom-q4-results-beat-estimates-strong-guidance-ai-chip-sales-nvidia-share-price-boost-20051811.htm",
+      "source": "CNBC TV18"
     },
     {
-      "source": "CNBC TV18",
-      "summary": "OpenAI ki report ke mutabiq ek aam (median) ChatGPT ya Codex query 0.33 watt-hour bijli leti hai, takreeban 15 second TV dekhne ke barabar, aur data center par sirf 0.002 millilitre pani — til ke danay jitna. Bijli banane mein lagne wala pani mila kar ye 0.91 millilitre banta hai. Lekin average query 2.9 watt-hour leti hai, yani baray aur mushkil sawal aam sawal se kahin zyada kharch karte hain. March se July 2026 tak average bijli kharch 27% kam bhi hua hai.",
-      "title": "Ek ChatGPT sawal kitni bijli khata hai? OpenAI ne khud hisaab bata diya — 0.33 watt-hour",
-      "url": "https://www.cnbctv18.com/technology/how-much-power-and-water-does-chatgpt-guzzle-every-time-you-ask-a-question-openai-reveals-20052036.htm"
+      "title": "SpaceX ko $50 billion data center ki manzoori mil gayi — 2,400 logon ki mukhalfat ke bawajood",
+      "summary": "Arizona ki Cochise County ne SpaceX ke takreeban $50 billion supercomputing campus ki manzoori de di hai, halanke 2,400 logon ne permit rokne ki petition di thi. Company ke mutabiq is se 5,500 construction jobs aur 1,000 permanent jobs banein gi, campus dry cooling istemal karega aur industrial groundwater nahi lega. Ye SpaceX ke $74 billion se zyada ke do supercomputing campuses ke plan ka hissa hai — doosra Texas ke Starbase par hai. Facility medical research, emergency response aur national security ke AI systems train karegi.",
+      "url": "https://cio.economictimes.indiatimes.com/news/data-center/spacex-secures-approval-for-50-billion-supercomputing-campus-in-cochise-county-arizona/136618847",
+      "source": "ET CIO (Reuters)"
     },
     {
-      "source": "CNN",
-      "summary": "America mein kam az kam 17 states ke unemployment systems par AI-involved cyber hamlay hue hain, jis ke baad Kansas, Maryland, Texas aur Wisconsin samait kai states ki websites offline karni parin. Hamla is liye pakra gaya ke claimants ke email aur bank details mein baray paimanay par tabdeeliyan huin aur maray hue logon ke naam par bhi claims aaye. US Labor Department ne criminal investigation ki tasdeeq ki hai, aur South Carolina mein takreeban 2,400 workers ka data download honay ki khabar hai.",
-      "title": "AI hamlay ne America ki 17 states ke berozgari system hila diye — kai websites band, criminal investigation shuru",
-      "url": "https://www.cnn.com/2026/12/09/us/ai-attacks-us-unemployment-intl-hnk?cid=external-feeds_iluminar_meta"
+      "title": "TSMC ki November sales record — ek mahine mein $17 billion, saal bhar mein 63.5% izafa",
+      "summary": "Duniya ki sab se bari contract chipmaker TSMC ne November mein NT$561.9 billion (takreeban $17 billion) revenue report ki, jo pichle saal se 63.5% zyada aur kisi bhi November ka record hai, halanke October ke record se 4.3% kam hai. Pehle 11 mahino ki kul revenue NT$5.05 trillion ho gayi, 45.3% izafa. Company ko 2026 mein dollar revenue mein takreeban 44% growth ki umeed hai, wajah AI ke liye advanced chips ki musalsal demand hai.",
+      "url": "https://focustaiwan.tw/business/202612100011",
+      "source": "Focus Taiwan (CNA)"
     }
   ],
   "pakistan": [
     {
-      "source": "Dawn",
-      "summary": "Pakistan aur America ne Thursday ko Bilateral Political Consultations dobara shuru kar diye, jo takreeban ek dahai mein pehla in-person round hai. US Under Secretary Allison Hooker ne Foreign Secretary Asim Iftikhar Ahmad, PM Shehbaz Sharif aur Field Marshal Asim Munir se mulaqatein kein. Baat cheet ka markaz counterterrorism, trade, investment aur energy raha. Pakistan BLA aur doosray Baloch groups ki UN listing ke liye American support bhi chahta hai, khaas tor par 4-5 December ko Reko Diq par hamlay ke baad.",
-      "title": "Pakistan-America siyasi baat cheet takreeban 10 saal baad dobara shuru — dehshatgardi aur maeeshat markaz mein",
-      "url": "https://www.dawn.com/news/2050497"
+      "title": "IMF ne $1.2 billion manzoor kar liye — lekin tax wala sawal waisa ka waisa khara hai",
+      "summary": "IMF Executive Board ne Friday ko Pakistan ke liye $1.2 billion ki qistain manzoor kar lein — takreeban $1 billion Extended Fund Facility se aur $210 million Resilience and Sustainability Facility se, jis se kul disbursements $6 billion ho gaye. Board ne tax returns wali shart par waiver bhi diya. Lekin IMF ne saaf kaha ke Pakistan ka tax-to-GDP ratio sirf 11.2% hai, bohat kam, aur maeeshat ke khatray energy qeematon aur global uncertainty ki wajah se ab bhi zyada hain. Programme September 2027 mein khatam hoga.",
+      "url": "https://tribune.com.pk/story/2645198/imf-board-approves-12-billion-debt-for-pakistan",
+      "source": "The Express Tribune"
     },
     {
-      "source": "Dawn",
-      "summary": "Finance Minister Muhammad Aurangzeb ne kaha hai ke Pakistan America ke saath tariff arrangement aur baray trade agreement ko final karne ke bohat qareeb hai. Unhon ne IT, energy, agriculture aur critical minerals mein American investment ki dawat di. Isi din SECP par StocksPK app launch hui, jis se stock market account online khul sakega — hadaf investors ki tadaad 2.5 million tak le jana hai, jo November ke akhir mein 705,000 thi, saal ke shuru ke 463,000 se barh kar.",
-      "title": "Aurangzeb: America ke saath tariff aur trade deal 'bohat qareeb' hai — StocksPK app bhi launch",
-      "url": "https://www.dawn.com/news/2050494"
+      "title": "Pakistan-Huawei teen MoUs sign — National AI Hub aur Cybersecurity Academy ki baat bhi hui",
+      "summary": "IT Minister Shaza Fatima Khawaja ki Huawei delegation se mulaqat mein teen MoUs sign hue: PSEB ke saath IT exports, Ignite ke saath innovation aur entrepreneurship, aur PKCERT ke saath cybersecurity cooperation par. PKCERT ke DG Haider Abbas ne Huawei Cybersecurity Academy banane ki tajweez di. Meeting mein National AI Enablement Plan, sovereign AI infrastructure aur ek National AI Hub par bhi baat hui jo startups, developers aur students ko sasti computing de sakay — lekin hub abhi sirf discussion hai, agreement nahi.",
+      "url": "https://propakistani.pk/2026/12/11/it-minister-leads-pakistans-digital-transformation-agenda-with-new-agreements-with-huawei-on-ai-cybersecurity-and-emerging-technologies/",
+      "source": "ProPakistani"
     },
     {
-      "source": "Business Recorder",
-      "summary": "Hukoomat ne Senate mein Defence Industrial Production and Regulatory Authority of Pakistan Ordinance 2026 pesh kar diya hai. Is ke tehat defence production ke sarkari idaray corporatise honge, private sector ko shamil kiya jayega aur defence exports barhane ki koshish hogi. Ordinance ke mutabiq Pakistan ki defence production ki salahiyat abhi tak poori tarah istemal nahi hui. Isi session mein opposition leader Raja Nasir Abbas ne kaha ke opposition hukoomat girane ke 'ganday khel' ka hissa nahi banegi aur dialogue ke liye tayyar hai.",
-      "title": "Defence production ke liye nayi authority ka ordinance Senate mein pesh — private sector ko shamil karne ka plan",
-      "url": "https://www.brecorder.com/news/40453068"
+      "title": "Khawaja Asif ne PPP par 'blackmail' ka ilzaam laga diya — coalition mein nayi larai",
+      "summary": "Defence Minister Khawaja Asif ne TV par kaha ke hukoomat ne National Assembly mein quorum is liye tora kyunke PPP 'blackmail' kar rahi thi — un ke mutabiq PPP ne bills ki manzoori ko MQM-P ke Karachi slogans walay notice ko rokne se mashroot kiya tha. Sindh CM Murad Ali Shah ne jawab diya ke PPP blackmail nahi karti, aur Sharjeel Memon ne Asif se istefa mang liya. MQM-P ne PM Shehbaz se wazahat mangi hai. Is larai ke peechay naye provinces ki behes bhi hai, jis ki PPP sakht mukhalfat karti hai.",
+      "url": "https://www.dawn.com/news/2050575",
+      "source": "Dawn"
     },
     {
-      "source": "Bloom Pakistan",
-      "summary": "Thursday ko Pakistan Stock Exchange mein broad-based selling hui aur KSE-100 index 1,373 points (0.80%) gir kar 170,560.77 par band hua, halanke din ke doran ye 172,344 tak gaya tha. Sab se zyada dabao United Bank par raha, jis ne akele 458 points giraye; MCB, FFC, OGDC aur HBL ne bhi index ko neechay dhakela. Kul takreeban 475 million shares ka karobar hua, jis ki qeemat Rs18.14 billion rahi.",
-      "title": "PSX mein girawat: KSE-100 1,373 points gir kar 170,560 par band — UBL sab se bara bojh",
-      "url": "https://bloompakistan.com/kse-100-closes-at-170560-after-losing-1373-points-in-psx/"
+      "title": "Ali behnon ka double gold — Pakistan Asian MMA mein doosray number par",
+      "summary": "Gilgit-Baltistan ki twin behnon Maliha Ali aur Manesha Ali ne Dushanbe mein Asian MMA Championships mein dono ne world champions ko hara kar gold jeet liya. Pakistan senior medal table mein teen gold aur chaar silver ke saath doosray number par raha, sirf host Tajikistan se peechay; kul saat medals mile. Zeeshan Akbar ne junior bantamweight mein teesra gold liya. Lekin jeet par saaya bhi para: federation ka ilzaam hai ke Pakistan Sports Board ne baghair NOC ke qomi parcham istemal karne se mana kiya tha.",
+      "url": "https://www.dawn.com/news/print/2050600",
+      "source": "Dawn"
     },
     {
-      "source": "Dawn",
-      "summary": "Dawn ke mutabiq Pakistan ko mushkil rabi season ka samna hai — Sindh, Balochistan aur southern Punjab mein barish ki kami se khushk saali jaisi surat hai. Tarbela, Mangla aur Chashma mein kul storage 4.8 million acre feet hai, pichle saal isi waqt ke 9.1 MAF ke muqablay mein takreeban aadha. Irsa ne rabi mein Sindh aur Punjab ke liye 22% pani ki kami ki peshangoi ki hai. Gandum ki salana zaroorat 31-32 million tonne hai jabke paidawar 29.61 million tonne rahi, aur kami 3-4 million tonne tak ho sakti hai — import February-March 2027 mein aayegi.",
-      "title": "Rabi ka imtehan: dams mein pani pichle saal se aadha, gandum ki kami 3-4 million tonne tak mumkin",
-      "url": "https://www.dawn.com/news/2050448"
+      "title": "Petrol Rs2, diesel Rs4 sasta — petrol Rs313, diesel Rs328, 14 December tak",
+      "summary": "Hukoomat ne petrol ki qeemat Rs2 kam kar ke Rs313 per litre aur diesel Rs4 kam kar ke Rs328 per litre kar di hai, Ogra notification ke mutabiq ye qeematain 14 December tak rahengi. Petrol par ab bhi Rs114 per litre aur diesel par Rs100 per litre tax aur duties hain. April mein petrol Rs458 aur diesel Rs520 ki buland tareen satah tak gaya tha, wahan se ab kafi neechay hai. July se hukoomat international qeematon ke hisaab se takreeban rozana qeematain badal rahi hai.",
+      "url": "https://www.dawn.com/news/2050588",
+      "source": "Dawn"
     },
     {
-      "source": "Dawn",
-      "summary": "West Indies women ne Roseau mein pehla T20I 6 wickets se jeet kar series mein 1-0 ki bartari le li. Pakistan ne Shawaal Zulfiqar ke 42 aur Sidra Amin ke 35 ki madad se 135-7 banaye, lekin Deandra Dottin ke 3 wickets ne raftaar tor di. Jawab mein Jahzara Claxton ne 50 balls par 64 aur Shemaine Campbelle ne 40 banaye, aur dono ki 92 runs ki partnership ne match khatam kar diya. Claxton ko do catches bhi drop hue — wahi match ka turning point bana.",
-      "title": "Pakistan women ko pehle T20I mein shikast — West Indies ne 136 ka target 17 balls pehle poora kar liya",
-      "url": "https://www.dawn.com/news/2050267"
+      "title": "Mehengai 9.78% par atki hui — aata saal bhar mein 50% mehenga, LPG 62%",
+      "summary": "Pakistan Bureau of Statistics ke mutabiq 10 December ko khatam honay walay haftay mein short-term inflation 9.78% rahi, lagatar teesray haftay single digit mein, aur haftawar tor par 0.15% kam hui — tamatar, chicken aur pyaaz sastay hue. Lekin asal dabao waisa hi hai: 20kg aatay ka thaila Rs3,315 ka hai, pichle saal se 50.5% mehenga, aur LPG cylinder 61.9% barh kar Rs5,620 ka ho gaya hai. Yani headline behtar hai, lekin kitchen ka hisaab ab bhi sakht hai.",
+      "url": "https://www.dawn.com/news/2050579",
+      "source": "Dawn"
     }
   ]
 }
