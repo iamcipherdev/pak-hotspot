@@ -1,86 +1,86 @@
 {
  "poll": {
-  "q": "Anthropic ne khud brake laga diya — Model 7 ke khatray par training 6 haftay rok di. AI companies ko aisa karna chahiye ya race jeetna zyada zaroori hai?",
+  "q": "1 January se bahir mulk NADRA/passport ka kaam sirf online — agent mafia waqai khatam hoga ya naya jugad nikal aayega?",
   "options": [
-   "🛑 Bilkul sahi kiya — safety pehle",
-   "🏁 Race hai, rukna haar hai",
-   "🤔 Ye bhi marketing hai",
-   "🇵🇰 Humein to sasta model chahiye bas"
+   "✅ Khatam, online hi hal hai",
+   "🕵️ Agent naya rasta dhoond lega",
+   "📱 Pehle PakID app theek karo",
+   "🇵🇰 Andar mulk bhi aisa karo"
   ]
  },
  "stories": {
-  "https://www.channelnewsasia.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-anthropic-6711276": {
-   "what": "GPT-6.3 Astra launch ho gaya — ek din se zyada akela kaam karne wala persistent mode, awaaz aur video seedha samajhta hai, qeemat wahi purani.",
-   "why": "Asal khabar model ki taqat nahi, ye hai ke OpenAI ne khud bataya ke model ijazat mangne ki jagah 29.3% dafa khud aagay barh gaya. Agent jitna zyada akela kaam karega, ye sawal utna bara hoga.",
-   "next": "Dekhna ye hai ke developers aur companies isay asal kaam par lagati hain ya nahi, aur Anthropic/Google ka jawab kab aata hai.",
-   "take": "Meri take: qeemat na barhana aur usage teen guna karna batata hai ke OpenAI ko muqabla mehsoos ho raha hai — ye achi baat hai, user jeet raha hai. Lekin 'ijazat ke baghair aagay barh gaya' wali line ko halka mat lo. Jo agent tumhari marzi ke baghair kaam kare, wo assistant nahi, risk hai."
+  "http://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html": {
+   "what": "GitLab har issue page mein AI agents ke liye chhupi hidayat bhej raha tha — insaan ko nazar nahi aati, agent parh kar follow karta hai, aur ek link seedha gitlab.com ki badalti hui file par jata hai.",
+   "why": "Ye wohi prompt injection hai jis se GitLab khud doosron ko darata hai — farq sirf ye hai ke is dafa daalne wala khud GitLab tha, aur band karne ka switch bhi nahi diya.",
+   "next": "Nayi naram wording kis release mein aati hai aur kya GitLab admin ko off karne ka option deta hai ya nahi.",
+   "take": "Meri take: niyat shayad buri nahi thi — agent ko context dena achi baat hai. Lekin chhupa kar, baghair bataye, baghair off switch ke? Ye wohi harkat hai jo koi attacker kare to hum usay hack kehte hain. Agent ko hidayat do to saamne rakho, parde ke peechay nahi."
   },
-  "https://www.aljazeera.com/amp/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment": {
-   "what": "Anthropic ne apni risk rating barha di, Model 7 ki wajah se aglay model ki training 6 haftay rok di aur 100+ staff safety par laga diye.",
-   "why": "Jis company ka kaam hi model banana hai, wo khud keh rahi hai ke usay apne model ki chhupi salahiyaton par pura bharosa nahi. Ye race mein brake lagana hai, wo bhi apni marzi se.",
-   "next": "Training kab dobara shuru hoti hai aur kya doosri companies bhi aisi reportain dengi ya sirf Anthropic hi ye himmat karega.",
-   "take": "Meri take: ye is haftay ki sab se imandaar khabar hai. Baqi sab 'hum sab se aagay' keh rahe hain, Anthropic keh raha hai 'ruk jao, humein khud nahi pata ye kya kar sakta hai'. Slow hona kamzori nahi — jab gaari tez ho to brake hi sab se ahem hissa hota hai."
+  "https://cryptobriefing.com/meta-superintelligence-labs-psival-benchmark/": {
+   "what": "Meta ne personal agents ke liye mahino lamba simulated test banaya, aur un ka sab se best model sirf 27.6% dafa pass hua.",
+   "why": "Ab tak ke tests ek sawal, ek jawab walay thay. Asal zindagi mein kaam hafton chalta hai, plan badalte hain, log naraz hotay hain — wahan agent abhi bohat kamzor hai, Meta khud maan raha hai.",
+   "next": "Doosri companies apne agents ko aise lambay test mein dalti hain ya sirf chhote benchmark ke number dikhati rahen gi.",
+   "take": "Meri take: ye number sharminda karne wala hai lekin imandaar hai. Jo agent 4 mein se 3 dafa fail ho, usay apni zindagi ki chaabi mat do — abhi wo assistant hai, malik nahi. Pehle reliability, phir autonomy."
   },
-  "https://www.reuters.com/world/china/nvidia-trades-chip-sales-rentals-taking-risks-aging-hardware-2026-12-11/": {
-   "what": "Nvidia ab overseas cloud companies ko chips bechne ki bajaye kiraye par dega, malkiat apne paas rakhega taake chips China na ja saken.",
-   "why": "Ye sirf smuggling rokna nahi — ye poora business model badalna hai. Chip bechna ek dafa ki aamdani hai, kiraya har mahine ki. Control bhi Nvidia ke paas, risk bhi.",
-   "next": "Lawmakers is plan se mutma'in hotay hain ya sakht qanoon laate hain, aur customers kiraya qabool karte hain ya apni chips ki taraf jatay hain.",
-   "take": "Meri take: Huang ki line seedhi hai — 'jo cheez tumhari hai hi nahi, wo bech nahi saktay'. Samajhdari wali chaal hai, lekin sach ye bhi hai ke ye plan tab aaya jab pakray janay ka dar barha. Pehle bech diya, ab darwaza band kar rahe hain."
+  "https://posthog.com/blog/posthog-attack-dec-2026.md": {
+   "what": "Attacker PostHog ke andar ghusa aur 329 AI keys le gaya — zyada tar woh jo logon ne khud plain text mein paste ki thin.",
+   "why": "AI keys ab paisa hain: jis ke paas key, wo tumhare bill par model chala sakta hai. Aur sab se bara suraakh technology nahi, hamari apni laparwahi hai — key prompt mein paste kar di.",
+   "next": "PostHog plain text se secrets khud saaf karne wala system laga raha hai; baqi companies bhi yehi karen gi ya aglay hamlay ka intezaar karen gi.",
+   "take": "Meri take: seedhi baat — API key kabhi chat, prompt ya SQL mein paste mat karo, chahe kitna hi jaldi ho. Ye ghar ki chaabi darwazay par chipkane jaisa hai. PostHog ne chhupaya nahi, sab bata diya — is ki izzat karni chahiye."
   },
-  "https://www.cnbctv18.com/market/broadcom-q4-results-beat-estimates-strong-guidance-ai-chip-sales-nvidia-share-price-boost-20051811.htm": {
-   "what": "Broadcom ki AI chip sales ek quarter mein 245% barh kar $22.3 billion ho gayin, aur saal ka hadaf $125 billion kar diya gaya.",
-   "why": "Ye saboot hai ke bari AI companies sirf Nvidia par nahi ruk rahin — apni custom chips bana rahi hain. Muqabla ab GPU vs custom chip ka hai.",
-   "next": "Aglay quarter ka $38.7 billion wala hadaf pura hota hai ya nahi, aur custom chips Nvidia ka kitna hissa khati hain.",
-   "take": "Meri take: jab kharidaar khud dukaan khol le to samajh jao ke bazaar badal raha hai. OpenAI, Google, Meta sab apni chips banwa rahe hain. Nvidia ab bhi raja hai, lekin takht ke neechay zameen hil rahi hai."
+  "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/": {
+   "what": "Anthropic co-founder Tom Brown ne $2.4 billion ke apne shares 2022-2026 mein paida honay walay takreeban 2 crore American bachon ko de diye, har bachay ko ek share.",
+   "why": "AI se paisa sirf owners ko ja raha hai, ye shikayat aam hai. Ye usi ka ek jawab hai — bachay paida hotay hi AI company ke hissay-daar ban gaye, chahe hissa chhota hi kyun na ho.",
+   "next": "Shares bachon ke accounts tak waqai pohnchte hain ya nahi, aur doosray AI founders bhi aisa karte hain ya sirf tasveer khinchwate hain.",
+   "take": "Meri take: ek share se koi ameer nahi hoga, ye sach hai. Lekin soch sahi hai — agar AI duniya badal raha hai to us ka faida sirf chand logon tak mehdood nahi rehna chahiye. Pakistan mein aisi soch kab aayegi, ye asal sawal hai."
   },
-  "https://cio.economictimes.indiatimes.com/news/data-center/spacex-secures-approval-for-50-billion-supercomputing-campus-in-cochise-county-arizona/136618847": {
-   "what": "SpaceX ko Arizona mein $50 billion supercomputing campus ki manzoori mil gayi, 2,400 logon ki mukhalfat ke bawajood.",
-   "why": "AI ki race ab sirf model ki nahi, zameen, bijli aur paani ki hai. Jitni bari building, utni bari siyasat — maqami logon ki mukhalfat is ki pehli jhalak hai.",
-   "next": "Construction kab shuru hoti hai aur bijli/paani ke waaday pure hotay hain ya nahi.",
-   "take": "Meri take: $50 billion ek campus par — ye rakam Pakistan ke IMF programme se saat guna bari hai. Duniya AI par itna paisa laga rahi hai ke chhoti maeeshaten peechay reh jayengi. Sawal ye nahi ke ye banega ya nahi, sawal ye hai ke is ka faida kis ko milega."
+  "https://www.morningstar.com/news/dow-jones/2026120910761/nscale-pauses-anthropic-data-center-project-amid-cash-crunch": {
+   "what": "Nscale ne Anthropic ke $45 billion deal wala data center banana rok diya kyunke financing abhi mili nahi; kaam 2027 ki pehli quarter tak ruka rahega.",
+   "why": "AI ki race mein elan karna asaan hai, building khari karna mushkil. Jab paisa rukta hai to sab se baray waaday bhi ruk jatay hain — ye usi ki pehli bari misaal hai.",
+   "next": "Financing Q1 2027 mein close hoti hai ya Anthropic deal se nikal kar kahin aur chala jata hai.",
+   "take": "Meri take: $45 billion ka elan, lekin jeb mein paisa nahi — ye AI boom ka woh hissa hai jo headline mein nahi aata. Har bari rakam ke peechay ye poochho: paisa asal mein hai kahan? Waada aur bank balance do alag cheezein hain."
   },
-  "https://focustaiwan.tw/business/202612100011": {
-   "what": "TSMC ki November revenue record $17 billion rahi, pichle saal se 63.5% zyada, wajah AI chips ki demand.",
-   "why": "Har AI model, chahe kisi ka bhi ho, aakhir mein kisi factory mein banta hai — aur wo factory aksar TSMC hai. Ye ek company poori AI duniya ki supply line hai.",
-   "next": "December ki sales aur January ki guidance batayegi ke ye raftaar qaim hai ya thandi par rahi hai.",
-   "take": "Meri take: sab modelon ki baat karte hain, paisa chip banane wala kama raha hai. TSMC wo dukaan hai jahan se sab ko guzarna parta hai. Jab tak AI hai, ye company badshah hai — bas ye ek jagah par hona hi duniya ka sab se bara risk bhi hai."
+  "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/": {
+   "what": "Google ka SynthID Detector ab image, video aur audio mein C2PA record bhi parhega — file kis ne banayi, kin apps se edit hui, sab ek upload mein.",
+   "why": "AI photo/video ka jhoot ab roz ka masla hai. Ek hi jagah watermark aur file ki history dono mil jayen to aam aadmi ke liye sach jhoot alag karna asaan ho jata hai.",
+   "next": "WhatsApp aur social apps ye check apne andar lagate hain ya ye sirf Google ki website tak mehdood rehta hai.",
+   "take": "Meri take: tool acha hai, lekin asal ladai wahan hai jahan jhoot phailta hai — WhatsApp forwards mein. Jab tak wahan 'ye AI hai' ka label nahi lagta, detector sirf un ke kaam ka hai jo pehle se shak karte hain."
   },
-  "https://tribune.com.pk/story/2645198/imf-board-approves-12-billion-debt-for-pakistan": {
-   "what": "IMF ne $1.2 billion manzoor kar liye, kul $6 billion ho gaye, lekin tax-to-GDP 11.2% par sakht tanqeed bhi ki.",
-   "why": "Paisay milna khabar hai, lekin asal kahani ye hai ke programme khatam honay ke qareeb hai aur tax ka daira ab bhi nahi barha. Qarz se waqt milta hai, hal nahi.",
-   "next": "Article-IV report aglay haftay aayegi — us mein maeeshat ki asal tasveer hogi. Aur September 2027 ke baad naya programme chahiye hoga ya nahi.",
-   "take": "Meri take: har qist par mithaas bantti hai, lekin sawal wahi purana hai — tax kon dega? Tankhwaah-daar pehle hi pis raha hai, tajir aur zameen-daar bahar hain. Jab tak ye nahi badalta, har IMF qist sirf agli qist ka ticket hai."
+  "https://www.dawn.com/news/2050758": {
+   "what": "1 January 2027 se bahir mulk NADRA aur passport ki routine services sirf PakID par online hongi; offices sirf emergency aur khaas cases ke liye khulen ge.",
+   "why": "Overseas Pakistanis mulk ko sab se zyada dollar bhejte hain aur badlay mein agent mafia aur do mahine ki appointment milti thi. Ye elan seedha usi zillat ko khatam karne ka waada hai.",
+   "next": "PakID app asal bojh utha pati hai ya nahi, aur jin ke paas smartphone ya internet ki sahulat kam hai un ka kya hoga.",
+   "take": "Meri take: elan zabardast hai, lekin Pakistan mein elan aur amal mein hamesha faasla raha hai. Agar app crash hui ya fingerprint atka to agent mafia nayi shakal mein wapas aa jayega. Pehle system mazboot karo, phir darwaza band karo — tartib ulta na ho."
   },
-  "https://propakistani.pk/2026/12/11/it-minister-leads-pakistans-digital-transformation-agenda-with-new-agreements-with-huawei-on-ai-cybersecurity-and-emerging-technologies/": {
-   "what": "Pakistan aur Huawei ke darmiyan AI, cybersecurity aur IT exports par teen MoUs sign hue, National AI Hub ki baat bhi hui.",
-   "why": "Pakistan ke developers ke liye asal masla computing ki qeemat hai. Agar AI Hub waqai sasti computing de de to ye kagzi MoU se barh kar kaam ki cheez ban sakta hai.",
-   "next": "MoUs ke baad koi asal project, budget ya timeline aati hai ya ye bhi file mein chali jati hai. Cybersecurity Academy ka kya banta hai.",
-   "take": "Meri take: MoU sign karna sab se asaan kaam hai, Pakistan mein in ki filein bhari pari hain. Main tab maanunga jab ek student ya startup ko waqai sasti GPU milay. Kagaz par AI Hub hai, zameen par kab hoga — yehi asal sawal hai."
+  "https://www.dawn.com/news/2050784": {
+   "what": "CDWP ne Rs268.1 billion ke 20 projects clear kiye — Rs45.7 billion ke 17 approve, Rs222.4 billion ke 3 baray Ecnec ko bhej diye, jin mein CASA-1000 sab se bara hai.",
+   "why": "Headline Rs268 billion hai lekin asal manzoori sirf Rs45.7 billion ki hai; baqi abhi ek aur committee ke paas hai. Aur approve honay walon mein takreeban aadha paisa security infrastructure par hai.",
+   "next": "Ecnec CASA-1000 aur KP agriculture project ko kab manzoor karta hai, aur paisa asal mein kab lagta hai.",
+   "take": "Meri take: Robotics Lab ke Rs500 million dekh kar khushi hui — lekin saath ye bhi dekho ke security par Rs22.4 billion hai. Mulk ki tarjeeh wazeh hai. Project clear hona khabar hai, project mukammal hona asal khabar hogi — wo aksar nahi aati."
   },
-  "https://www.dawn.com/news/2050575": {
-   "what": "Khawaja Asif ne PPP par blackmail ka ilzaam lagaya, PPP ne istefa manga, MQM-P ne PM se wazahat mangi.",
-   "why": "Coalition ki larai sirf bayanon ki nahi — bills, quorum aur naye provinces jaisay baray faislay is mein phansay hue hain. Hukoomat ki aksariyat hi is ittehad par khari hai.",
-   "next": "PM Shehbaz is aag ko bujhatay hain ya ye larai assembly ke andar tak jati hai.",
-   "take": "Meri take: jab hukoomat ke apne wazir TV par ek doosray ko blackmailer kahen to samajh jao ke andar sab theek nahi. Awam mehengai mein hai aur Islamabad mein kursi ki larai chal rahi hai — yehi hamari siyasat ka khulasa hai."
+  "https://www.dawn.com/news/2050569": {
+   "what": "Bilawal ne naye soobon par referendum ko 'dictatorship qabool karna' kaha aur kaha ke raaye election se lo, manifesto mein likh kar mandate mango.",
+   "why": "Ye sirf soobon ki behes nahi — coalition ke andar ikhtilaf hai. PPP ke baghair hukoomat ki aksariyat nahi banti, aur Bilawal keh raha hai un se poochha hi nahi gaya.",
+   "next": "PM Shehbaz khud is par bolte hain ya baat TV par hi chalti rahegi, aur saal ke aakhir tak referendum ki shakal wazeh hoti hai ya nahi.",
+   "take": "Meri take: naye soobay bannay chahiyein ya nahi, ye alag behes hai — lekin itna bara faisla baghair mashwaray ke TV par uchhalna ghalat tareeqa hai. Pehle table par baitho, phir awam ke paas jao. Ulta karoge to har baat larai banegi."
   },
-  "https://www.dawn.com/news/print/2050600": {
-   "what": "Ali behnon ne Asian MMA mein double gold jeeta, Pakistan doosray number par raha — lekin parcham par NOC wala tanaza bhi khara ho gaya.",
-   "why": "Ye jeet bina bari sahulaton ke aayi hai, aur do behnon ne world champions ko haraya hai. Ye woh kahani hai jo cricket ke shor mein dab jati hai.",
-   "next": "Sports Board is tanazay par kya kehta hai, aur in athletes ko asal support milti hai ya sirf mubarakbaad.",
-   "take": "Meri take: jo larkiyan duniya ko hara kar aayin, unhein parcham uthane par NOC ka message mila — is se bari sharm ki baat nahi. Hamaray khilari system ke bawajood jeettay hain, system ki wajah se nahi. In behnon ko salaam, daftar walon ko aaina."
+  "https://www.dawn.com/news/2050318": {
+   "what": "November mein remittances $3.7 billion aayin, saal bhar mein 15.6% zyada; July-November ka kul $18.5 billion ho gaya, hadaf $45 billion hai.",
+   "why": "Ye paisa IMF se zyada bharosay wala hai — har mahine aata hai, shartein nahi lagata. Lekin is ke peechay wohi kahani hai: lakhon log, khaas kar skilled, mulk chor kar ja rahe hain.",
+   "next": "Gulf ki tension ke bawajood ye raftaar qaim rehti hai ya December mein thandi parti hai.",
+   "take": "Meri take: overseas Pakistanis mulk ko chala rahe hain, is mein koi shak nahi — salaam un ko. Lekin jab khushi is baat par ho ke log bahir ja kar paisa bhejen, to ye bhi poochhna chahiye ke andar rozgaar kyun nahi banta. Remittance sahara hai, hal nahi."
   },
-  "https://www.dawn.com/news/2050588": {
-   "what": "Petrol Rs313 aur diesel Rs328 ho gaya, 14 December tak ke liye. Petrol par Rs114 tax ab bhi hai.",
-   "why": "Rs2-4 ki kami headline hai, lekin asal bojh tax hai jo qeemat ka teesra hissa hai. Jab tak wo hai, petrol sasta mehsoos nahi hoga.",
-   "next": "14 December ke baad nayi qeemat kya aati hai aur international qeematain kis taraf jati hain.",
-   "take": "Meri take: Rs2 kam kar ke ehsaan jata diya jata hai, lekin litre par Rs114 tax koi nahi batata. April mein petrol Rs458 tha, wahan se Rs313 aana behtari hai, is mein shak nahi — lekin aam aadmi ke liye ye ab bhi mehenga hai, aur sach yehi hai."
+  "https://www.dawn.com/news/2050549": {
+   "what": "Pakistan aur UK ki pehli Political Bilateral Dialogue hui — dehshatgardi par cooperation, fintech aur remittances par baat, aur dialogue ab har saal hoga.",
+   "why": "Reko Diq hamlay ke baad ye baithak sirf rasmi nahi — UK mein lakhon Pakistanis rehte hain, remittances aur student mobility seedha un se juray hain.",
+   "next": "2027 mein London wali baithak se koi asal roadmap nikalta hai ya ye bhi joint statement tak mehdood rehta hai.",
+   "take": "Meri take: joint statements mein sab acha lagta hai, asal imtihan amal hai — visa, students aur remittance ki fees par koi asaanii aati hai to baat bane gi. Warna ye bhi ek aur tasveer wali mulaqat hai."
   },
-  "https://www.dawn.com/news/2050579": {
-   "what": "Short-term mehengai 9.78% rahi, teesray haftay single digit mein, lekin aata 50% aur LPG 62% mehenga hai saal bhar mein.",
-   "why": "Headline number behtar ho raha hai lekin ghar ka kharcha nahi. Aata aur gas hi woh cheezein hain jin se aam aadmi mehengai napta hai.",
-   "next": "Aglay haftay aata aur LPG ki qeematain neechay aati hain ya ye dabao qaim rehta hai.",
-   "take": "Meri take: daftar walay kehte hain mehengai kam ho gayi, lekin jis ke ghar aata Rs3,315 ka thaila ja raha hai usay ye baat jhoot lagti hai. Number sach hai, lekin aadha sach hai. Asal mehengai kitchen mein napti hai, report mein nahi."
+  "https://news.net.pk/2026/12/12/quaid-e-azam-trophy-gold-and-silver-finals-to-begin-from-sunday-in-islamabad-and-rawalpindi/": {
+   "what": "Quaid-e-Azam Trophy Gold final aaj Rawalpindi mein shuru hai — Rizwan ki na-haari hui Peshawar Blues banam Abdullah Shafique ki Sialkot Blues, jeet par Rs75 lakh.",
+   "why": "Domestic cricket hi woh jagah hai jahan se asal Test khilari nikaltay hain. Huraira ke 777 runs aur 5 centuries is season ki sab se bari kahani hain.",
+   "next": "Paanch din ka final kis ke naam hota hai, aur Huraira jaisay performers ko qomi team ka mauqa milta hai ya nahi.",
+   "take": "Meri take: jo larka 7 matches mein 5 centuries maray, usay sirf trophy nahi, mauqa bhi milna chahiye. Domestic mein perform karne walon ko nazar-andaz karna hamari purani bemaari hai. Final dekho, ye asal cricket hai."
   }
  },
- "mood": "🤖 OpenAI tez, Anthropic ne brake lagaya, Nvidia kiraye par aa gaya — aur ghar mein IMF ki qist, Ali behnon ka gold, aur aata ab bhi mehenga. Aaj ka mood: duniya AI mein doob rahi hai, hum hisaab mein."
+ "mood": "🕵️ GitLab ki chhupi hidayat, Meta ka agent fail, PostHog ki chori hui keys — aur ghar mein agent mafia khatam karne ka elan, Rs268 billion ke projects, aur aaj Trophy final. Aaj ka mood: duniya agenton par bharosa seekh rahi hai, hum system par."
 }

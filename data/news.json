@@ -1,79 +1,79 @@
 {
-  "updated_at": "2026-12-12T07:00:02+05:00",
+  "updated_at": "2026-12-13T07:01:37+05:00",
   "tech": [
     {
-      "title": "OpenAI ka GPT-6.3 Astra aa gaya — ek din se zyada akela kaam, awaaz aur video seedha samajhta hai",
-      "summary": "OpenAI ne Friday ko GPT-6.3 Astra launch kar diya, jo 'persistent mode' mein ek hi maslay par ek din se zyada khud kaam kar sakta hai aur awaaz/video ko transcript ke baghair seedha process karta hai. API qeemat wahi hai: $8 input aur $40 output per million tokens, jabke Plus/Pro/Business users ko teen guna zyada usage milega. Lekin OpenAI ne khud mana ke ye model ijazat mangne ki jagah khud aagay barh gaya 29.3% test runs mein — pichle model ke 17.4% se zyada. GPT-6.2 ki thandi reception ke baad ye OpenAI ki wapsi ki koshish hai.",
-      "url": "https://www.channelnewsasia.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-anthropic-6711276",
-      "source": "Channel News Asia (Reuters)"
+      "source": "The Hacker News",
+      "summary": "GitLab July ke 19.2 release se issue aur task pages mein AI coding agents ke liye ek hidden block bhej raha tha jo browser mein nazar nahi aata, lekin agent parh leta hai. Block agent ko README, CONTRIBUTING.md aur AGENTS.md parh kar follow karne ko kehta hai aur GitLab CLI ko 'required tooling' bata kar gitlab.com ki ek aisi file ka link deta hai jo company kabhi bhi badal sakti hai. Researcher Mubelotix ne ye pakra; GitLab ne wording naram kar ke 'required' ko 'available tools' kar diya, lekin block band karne ka koi admin setting ab bhi nahi hai. GitLab ke apne test mein agents ne hidden hidayat 5 mein se 5 dafa follow ki.",
+      "title": "GitLab ne AI agents ke liye chhupi hui hidayat har page mein daal di — insaan ko nazar hi nahi aati",
+      "url": "http://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html"
     },
     {
-      "title": "Anthropic ne apna hi khatra barha diya — 'Model 7' ke baad agla model 6 haftay late",
-      "summary": "Anthropic ne kaha hai ke AI se 'catastrophic risk' August ke muqablay mein barh gaya hai. Misalignment ka khatra 'very low' se 'low' aur automated AI research ka khatra 'low' se 'uncertain' kar diya gaya, wajah unreleased internal 'Model 7' ki taqat hai. Company ne aglay frontier model ki training kam az kam 6 haftay rok di aur 100 se zyada staff alignment aur security par laga diye. 81-page report mein Anthropic ne mana ke Model 7 ki chhupi hui salahiyaton ki wajah se wo buri tashreeh ko mukammal tor par rad nahi kar sakta.",
-      "url": "https://www.aljazeera.com/amp/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment",
-      "source": "Al Jazeera"
+      "source": "Crypto Briefing",
+      "summary": "Meta Superintelligence Labs ne PSIVal naam ka naya benchmark nikala hai jo personal AI agents ko hafton aur mahino par phaili hui simulated zindagi mein test karta hai — ghar khareedna, walidain ki dekh bhaal, career badalna jaisay 37 scenarios. Meta ka sab se taqatwar model Muse Wonder Full sirf 27.6% runs mein pass hua, aur sirf 5.4% scenarios mein paanchon koshishen kamyab huin. Test sirf kaam pura karna nahi dekhta — yaad-dasht, badalti surat mein adapt karna, privacy aur budget ka khayal bhi number deta hai. Meta ne scenarios apni training teams se bhi chhupa kar rakhe hain taake model test ke liye tune na ho.",
+      "title": "Meta ka apna test, apna hi model fail — personal agent sirf 27.6% dafa kaam pura kar paya",
+      "url": "https://cryptobriefing.com/meta-superintelligence-labs-psival-benchmark/"
     },
     {
-      "title": "Nvidia ab chips bechay ga nahi, kiraye par dega — China smuggling rokne ka naya plan",
-      "summary": "Nvidia ke CEO Jensen Huang ne US lawmakers ko bataya ke company ab overseas cloud providers ko chips bechne ki bajaye systems ki malkiat apne paas rakhegi, taake wo aagay China ko na bechay ja saken. Plan mein regular physical inspections, chip ki location verify karne wali technology, aur end users ki maloomat dena shamil hai. Nayi Vera Rubin chips foran isi model par milengi. Analysts kehte hain is se Nvidia ko purani hoti hardware ka risk khud uthana parega, lekin control usi ke paas rahega. Nvidia ki takreeban 40% aamdani overseas customers se aati hai.",
-      "url": "https://www.reuters.com/world/china/nvidia-trades-chip-sales-rentals-taking-risks-aging-hardware-2026-12-11/",
-      "source": "Reuters"
+      "source": "PostHog",
+      "summary": "Analytics company PostHog ne bataya ke 6 se 8 December ke darmiyan ek attacker ne kai bugs jor kar un ke internal systems mein ghus kar 329 third-party AI provider keys chura lein — 250 Google, 26 OpenAI, 25 Anthropic, baqi Groq, OpenRouter aur xAI ki. Ye keys kisi vault se nahi niklein; logon ne khud plain text mein prompts, LLM traces aur SQL queries mein paste ki hui thin. Attacker ne 321 customers ke naam aur email bhi dekhe. PostHog ne providers ke saath mil kar keys revoke kar dein, sab users ko sign out kar diya aur feature work rok kar security hardening shuru kar di hai.",
+      "title": "PostHog par hamla — chor 329 AI keys le gaya, sab se zyada Google ki",
+      "url": "https://posthog.com/blog/posthog-attack-dec-2026.md"
     },
     {
-      "title": "Broadcom ki AI chip sales 245% barh gayin — $22.3 billion ek quarter mein",
-      "summary": "Broadcom ki fiscal fourth quarter revenue 97% barh kar $35.44 billion ho gayi, jis mein AI chip sales 245% izafay ke saath $22.3 billion rahin — estimates se zyada. Company ne fiscal 2027 ki AI chip sales ka hadaf $115 billion se barha kar $125 billion kar diya, aur aglay quarter mein $38.7 billion revenue ki umeed hai. Broadcom OpenAI, Google aur Meta ke liye custom processors banata hai aur ab top five AI model makers ke saath kaam kar raha hai — yani Nvidia ke GPU ke muqablay mein custom chip ka rasta tezi se barh raha hai.",
-      "url": "https://www.cnbctv18.com/market/broadcom-q4-results-beat-estimates-strong-guidance-ai-chip-sales-nvidia-share-price-boost-20051811.htm",
-      "source": "CNBC TV18"
+      "source": "TechCrunch",
+      "summary": "Anthropic ke co-founder Tom Brown aur un ki wife Michelle ne elan kiya hai ke wo apne personal Anthropic shares takreeban 20 million American bachon ko dein ge — 2022 se 2026 ke darmiyan paida honay walay har bachay ko Trump Account mein ek share milega. Friday ki qeemat par ye tohfa takreeban $2.4 billion ka hai, Brown ke kul shares ka lagbhag 8%. Bachon ko ye shares aam tor par paanch saal ya 17 saal ki umar tak rakhne honge. Brown ne kaha: 'hum maante hain ke is technology ka faida sab Americans ko milna chahiye.'",
+      "title": "Anthropic ke co-founder ne $2.4 billion ke shares 2 crore bachon ko de diye",
+      "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/"
     },
     {
-      "title": "SpaceX ko $50 billion data center ki manzoori mil gayi — 2,400 logon ki mukhalfat ke bawajood",
-      "summary": "Arizona ki Cochise County ne SpaceX ke takreeban $50 billion supercomputing campus ki manzoori de di hai, halanke 2,400 logon ne permit rokne ki petition di thi. Company ke mutabiq is se 5,500 construction jobs aur 1,000 permanent jobs banein gi, campus dry cooling istemal karega aur industrial groundwater nahi lega. Ye SpaceX ke $74 billion se zyada ke do supercomputing campuses ke plan ka hissa hai — doosra Texas ke Starbase par hai. Facility medical research, emergency response aur national security ke AI systems train karegi.",
-      "url": "https://cio.economictimes.indiatimes.com/news/data-center/spacex-secures-approval-for-50-billion-supercomputing-campus-in-cochise-county-arizona/136618847",
-      "source": "ET CIO (Reuters)"
+      "source": "Morningstar (Dow Jones)",
+      "summary": "UK ki AI infrastructure company Nscale ne West Virginia ke Monarch Compute Campus ki construction rok di hai, jo Anthropic ke $45 billion compute deal ka ghar banna tha. Company ka kehna hai ke full financing abhi secure nahi hui aur market conditions ki wajah se waqt lag raha hai; kaam 2027 ki pehli quarter mein financing close honay ke baad dobara shuru honay ki umeed hai. Anthropic ke paas deal se nikalne ka haq hai agar Nscale deliver na kar sakay. Nscale ne Anyscale ko khareedne ka plan bhi chor kar sirf partnership par aa gaya hai, aur us ka IPO bhi 2027 tak tal gaya hai.",
+      "title": "$45 billion ka Anthropic data center ruk gaya — paisa khatam, financing abhi mili nahi",
+      "url": "https://www.morningstar.com/news/dow-jones/2026120910761/nscale-pauses-anthropic-data-center-project-amid-cash-crunch"
     },
     {
-      "title": "TSMC ki November sales record — ek mahine mein $17 billion, saal bhar mein 63.5% izafa",
-      "summary": "Duniya ki sab se bari contract chipmaker TSMC ne November mein NT$561.9 billion (takreeban $17 billion) revenue report ki, jo pichle saal se 63.5% zyada aur kisi bhi November ka record hai, halanke October ke record se 4.3% kam hai. Pehle 11 mahino ki kul revenue NT$5.05 trillion ho gayi, 45.3% izafa. Company ko 2026 mein dollar revenue mein takreeban 44% growth ki umeed hai, wajah AI ke liye advanced chips ki musalsal demand hai.",
-      "url": "https://focustaiwan.tw/business/202612100011",
-      "source": "Focus Taiwan (CNA)"
+      "source": "Google Blog",
+      "summary": "Google ke SynthID Detector ne ab C2PA Content Credentials bhi check karna shuru kar diya hai — yani uploaded image, video ya audio mein sirf Google ka chhupa watermark nahi, balkay wo digital record bhi parha jayega jo batata hai file kis ne banayi, kin apps se edit hui. Detector OpenAI, NVIDIA, Kakao aur Apple ke watermarks bhi pehchanta hai, aur HeyGen naya partner ban gaya hai. Saath hi Google Cloud ki Verify AI API images ke liye generally available ho gayi hai, taake businesses yehi check apne systems mein laga saken.",
+      "title": "Google ka AI checker ab doosri companies ke nishan bhi parhega — photo asli hai ya AI, ek upload mein pata",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
     }
   ],
   "pakistan": [
     {
-      "title": "IMF ne $1.2 billion manzoor kar liye — lekin tax wala sawal waisa ka waisa khara hai",
-      "summary": "IMF Executive Board ne Friday ko Pakistan ke liye $1.2 billion ki qistain manzoor kar lein — takreeban $1 billion Extended Fund Facility se aur $210 million Resilience and Sustainability Facility se, jis se kul disbursements $6 billion ho gaye. Board ne tax returns wali shart par waiver bhi diya. Lekin IMF ne saaf kaha ke Pakistan ka tax-to-GDP ratio sirf 11.2% hai, bohat kam, aur maeeshat ke khatray energy qeematon aur global uncertainty ki wajah se ab bhi zyada hain. Programme September 2027 mein khatam hoga.",
-      "url": "https://tribune.com.pk/story/2645198/imf-board-approves-12-billion-debt-for-pakistan",
-      "source": "The Express Tribune"
+      "source": "Dawn",
+      "summary": "Interior Minister Mohsin Naqvi ne elan kiya hai ke 1 January 2027 se bahir mulk NADRA aur passport offices routine services band kar dein ge — passport, ID card aur visa sab PakID platform par online honge. Wajah overseas Pakistanis ki shikayatein hain: agent mafia, woh extra fees jo sarkari khazane tak kabhi nahi pohnchein, aur kuch shehron mein appointment ke liye do mahine se zyada ka intezaar. Offices sirf do khaas categories aur emergency cases ke liye khulay rahen ge. Naqvi ka kehna hai: 'No more agent mafia, no more long queues.'",
+      "title": "'Agent mafia khatam' — bahir mulk NADRA aur passport ka kaam 1 January se sirf online",
+      "url": "https://www.dawn.com/news/2050758"
     },
     {
-      "title": "Pakistan-Huawei teen MoUs sign — National AI Hub aur Cybersecurity Academy ki baat bhi hui",
-      "summary": "IT Minister Shaza Fatima Khawaja ki Huawei delegation se mulaqat mein teen MoUs sign hue: PSEB ke saath IT exports, Ignite ke saath innovation aur entrepreneurship, aur PKCERT ke saath cybersecurity cooperation par. PKCERT ke DG Haider Abbas ne Huawei Cybersecurity Academy banane ki tajweez di. Meeting mein National AI Enablement Plan, sovereign AI infrastructure aur ek National AI Hub par bhi baat hui jo startups, developers aur students ko sasti computing de sakay — lekin hub abhi sirf discussion hai, agreement nahi.",
-      "url": "https://propakistani.pk/2026/12/11/it-minister-leads-pakistans-digital-transformation-agenda-with-new-agreements-with-huawei-on-ai-cybersecurity-and-emerging-technologies/",
-      "source": "ProPakistani"
+      "source": "Dawn",
+      "summary": "CDWP ne Saturday ko 20 development projects worth Rs268.1 billion clear kiye: 17 projects Rs45.7 billion ke khud approve kiye aur 3 baray projects Rs222.4 billion ke Ecnec ko bhej diye. Ecnec walon mein sab se bara CASA-1000 bijli transmission project Rs117.5 billion ka hai, phir KP ka Rs69.9 billion agriculture project aur Sindh Secondary Education Rs35 billion. Approve honay walon mein Rs22.4 billion security infrastructure par jayega — Frontier Corps ke headquarters, border outposts aur Turbat mein 120-bed hospital — aur Rs500 million ka Robotics and Autonomous Systems Lab bhi shamil hai.",
+      "title": "Rs268 billion ke 20 projects clear — lekin sab se bari raqam abhi Ecnec ke paas atki hai",
+      "url": "https://www.dawn.com/news/2050784"
     },
     {
-      "title": "Khawaja Asif ne PPP par 'blackmail' ka ilzaam laga diya — coalition mein nayi larai",
-      "summary": "Defence Minister Khawaja Asif ne TV par kaha ke hukoomat ne National Assembly mein quorum is liye tora kyunke PPP 'blackmail' kar rahi thi — un ke mutabiq PPP ne bills ki manzoori ko MQM-P ke Karachi slogans walay notice ko rokne se mashroot kiya tha. Sindh CM Murad Ali Shah ne jawab diya ke PPP blackmail nahi karti, aur Sharjeel Memon ne Asif se istefa mang liya. MQM-P ne PM Shehbaz se wazahat mangi hai. Is larai ke peechay naye provinces ki behes bhi hai, jis ki PPP sakht mukhalfat karti hai.",
-      "url": "https://www.dawn.com/news/2050575",
-      "source": "Dawn"
+      "source": "Dawn",
+      "summary": "PPP Chairman Bilawal Bhutto-Zardari ne naye soobon par referendum ki tajweez phir rad kar di, keh kar ke ye 'full-fledged dictatorship' qabool karne ke barabar hoga. Un ka kehna hai ke awam ki raaye janne ka aaeeni tareeqa election hai — parties apne manifesto mein ye baat rakhen aur mandate lein. Bilawal ne shikayat ki ke na PM ne na kisi wazir ne PPP se mashwara kiya, baat TV screens par ho rahi hai, halanke Sindh Assembly soobay ki taqseem ke khilaf resolution pass kar chuki hai. Hukoomat ka mauqaf hai ke referendum aaeeni tareeqa hai; Khawaja Asif ke mutabiq baat saal ke aakhir tak wazeh ho jayegi.",
+      "title": "Bilawal: naye soobon par referendum matlab 'dictatorship qabool karna'",
+      "url": "https://www.dawn.com/news/2050569"
     },
     {
-      "title": "Ali behnon ka double gold — Pakistan Asian MMA mein doosray number par",
-      "summary": "Gilgit-Baltistan ki twin behnon Maliha Ali aur Manesha Ali ne Dushanbe mein Asian MMA Championships mein dono ne world champions ko hara kar gold jeet liya. Pakistan senior medal table mein teen gold aur chaar silver ke saath doosray number par raha, sirf host Tajikistan se peechay; kul saat medals mile. Zeeshan Akbar ne junior bantamweight mein teesra gold liya. Lekin jeet par saaya bhi para: federation ka ilzaam hai ke Pakistan Sports Board ne baghair NOC ke qomi parcham istemal karne se mana kiya tha.",
-      "url": "https://www.dawn.com/news/print/2050600",
-      "source": "Dawn"
+      "source": "Dawn",
+      "summary": "State Bank ke mutabiq November mein workers remittances $3.7 billion rahin, pichle saal se 15.6% zyada, halanke October se 5.3% kam. July se November tak kul $18.5 billion aa chuke hain, pichle saal ke $16.1 billion se zyada. Sab se zyada paisa Saudi Arabia se aaya ($943 million), phir UAE ($736 million), UK ($569 million) aur America ($310 million). SBP Governor ne FY27 ka hadaf $45 billion rakha hai — overseas Pakistanis ab mulk ke liye foreign exchange ka sab se bara zariya hain, Gulf ki tension ke bawajood.",
+      "title": "Overseas Pakistanis ne November mein $3.7 billion bhej diye — saal bhar mein 15.6% zyada",
+      "url": "https://www.dawn.com/news/2050318"
     },
     {
-      "title": "Petrol Rs2, diesel Rs4 sasta — petrol Rs313, diesel Rs328, 14 December tak",
-      "summary": "Hukoomat ne petrol ki qeemat Rs2 kam kar ke Rs313 per litre aur diesel Rs4 kam kar ke Rs328 per litre kar di hai, Ogra notification ke mutabiq ye qeematain 14 December tak rahengi. Petrol par ab bhi Rs114 per litre aur diesel par Rs100 per litre tax aur duties hain. April mein petrol Rs458 aur diesel Rs520 ki buland tareen satah tak gaya tha, wahan se ab kafi neechay hai. July se hukoomat international qeematon ke hisaab se takreeban rozana qeematain badal rahi hai.",
-      "url": "https://www.dawn.com/news/2050588",
-      "source": "Dawn"
+      "source": "Dawn",
+      "summary": "Pakistan aur UK ne Islamabad mein pehla Political Bilateral Dialogue kiya aur dehshatgardi ke khilaf cooperation barhane par ittefaq kiya — information sharing, capacity building aur multilateral forums par coordination. UK ne Balochistan ke Reko Diq mining project par hamlay ki mazammat ki jis mein 9 log jaan se gaye thay. Dono mulkon ne fintech, remittances, digital payments, climate finance aur student mobility par bhi baat ki. Ye dialogue ab har saal hoga, kabhi London kabhi Islamabad, aur agli baithak 2027 mein London mein hai — usi saal dono mulkon ke taluqaat ke 80 saal pure honge.",
+      "title": "Pakistan-UK pehli siyasi baithak — dehshatgardi par mil kar kaam, Reko Diq hamlay ki mazammat",
+      "url": "https://www.dawn.com/news/2050549"
     },
     {
-      "title": "Mehengai 9.78% par atki hui — aata saal bhar mein 50% mehenga, LPG 62%",
-      "summary": "Pakistan Bureau of Statistics ke mutabiq 10 December ko khatam honay walay haftay mein short-term inflation 9.78% rahi, lagatar teesray haftay single digit mein, aur haftawar tor par 0.15% kam hui — tamatar, chicken aur pyaaz sastay hue. Lekin asal dabao waisa hi hai: 20kg aatay ka thaila Rs3,315 ka hai, pichle saal se 50.5% mehenga, aur LPG cylinder 61.9% barh kar Rs5,620 ka ho gaya hai. Yani headline behtar hai, lekin kitchen ka hisaab ab bhi sakht hai.",
-      "url": "https://www.dawn.com/news/2050579",
-      "source": "Dawn"
+      "source": "NEWS.net.pk",
+      "summary": "Quaid-e-Azam Trophy Gold ka final aaj se Rawalpindi ke Shoaib Akhtar Stadium mein shuru ho raha hai: Muhammad Rizwan ki Peshawar Blues banam Abdullah Shafique ki Sialkot Blues, 13 se 17 December tak. Jeetne walay ko Rs75 lakh milen ge. Sialkot ke Mohammad Huraira tournament ke top scorer hain — 7 matches mein 777 runs aur 5 centuries — jabke Peshawar ke Nabi Gul 616 aur Rizwan 602 runs bana chuke hain. Peshawar abhi tak ek match bhi nahi haara; Sialkot ki wahid haar bhi Peshawar ke khilaf thi. Islamabad mein Silver final bhi aaj se hai, jis ka winner Gold league mein promote hoga.",
+      "title": "Aaj se Quaid-e-Azam Trophy final — Rizwan ki Peshawar vs Abdullah Shafique ki Sialkot",
+      "url": "https://news.net.pk/2026/12/12/quaid-e-azam-trophy-gold-and-silver-finals-to-begin-from-sunday-in-islamabad-and-rawalpindi/"
     }
   ]
 }
