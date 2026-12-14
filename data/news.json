@@ -1,79 +1,79 @@
 {
-  "updated_at": "2026-12-13T07:01:37+05:00",
+  "updated_at": "2026-12-14T07:02:01+05:00",
   "tech": [
     {
-      "source": "The Hacker News",
-      "summary": "GitLab July ke 19.2 release se issue aur task pages mein AI coding agents ke liye ek hidden block bhej raha tha jo browser mein nazar nahi aata, lekin agent parh leta hai. Block agent ko README, CONTRIBUTING.md aur AGENTS.md parh kar follow karne ko kehta hai aur GitLab CLI ko 'required tooling' bata kar gitlab.com ki ek aisi file ka link deta hai jo company kabhi bhi badal sakti hai. Researcher Mubelotix ne ye pakra; GitLab ne wording naram kar ke 'required' ko 'available tools' kar diya, lekin block band karne ka koi admin setting ab bhi nahi hai. GitLab ke apne test mein agents ne hidden hidayat 5 mein se 5 dafa follow ki.",
-      "title": "GitLab ne AI agents ke liye chhupi hui hidayat har page mein daal di — insaan ko nazar hi nahi aati",
-      "url": "http://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html"
+      "source": "The Threshold",
+      "summary": "14 December se Meta bahir ke general-purpose AI assistants ko WhatsApp Business API par chalane se rok raha hai. Instinct jaisay personal agent America, India aur zyada tar mulkon mein WhatsApp se bahir ho jayen ge; sirf Europe, Brazil aur Turkey mein regulator ke order ki wajah se abhi chal sakte hain. Twin ko 4 January 2027 tak ka waqt mila hai. Meta ka kehna hai ke Business API dukaanon ki customer support ke liye hai, assistant bechne ke liye nahi — lekin Meta ka apna Muse agent WhatsApp ke andar hi rahega. UK aur Israel ke regulator bhi is bandish ko challenge karne par ghoor kar rahe hain.",
+      "title": "Aaj se WhatsApp mein doosron ke AI assistant band — sirf Meta ka apna agent chalega",
+      "url": "https://thethreshold.media/blog/whatsapp-ai-agent-ban-december-14-instinct-muse-2026"
     },
     {
-      "source": "Crypto Briefing",
-      "summary": "Meta Superintelligence Labs ne PSIVal naam ka naya benchmark nikala hai jo personal AI agents ko hafton aur mahino par phaili hui simulated zindagi mein test karta hai — ghar khareedna, walidain ki dekh bhaal, career badalna jaisay 37 scenarios. Meta ka sab se taqatwar model Muse Wonder Full sirf 27.6% runs mein pass hua, aur sirf 5.4% scenarios mein paanchon koshishen kamyab huin. Test sirf kaam pura karna nahi dekhta — yaad-dasht, badalti surat mein adapt karna, privacy aur budget ka khayal bhi number deta hai. Meta ne scenarios apni training teams se bhi chhupa kar rakhe hain taake model test ke liye tune na ho.",
-      "title": "Meta ka apna test, apna hi model fail — personal agent sirf 27.6% dafa kaam pura kar paya",
-      "url": "https://cryptobriefing.com/meta-superintelligence-labs-psival-benchmark/"
-    },
-    {
-      "source": "PostHog",
-      "summary": "Analytics company PostHog ne bataya ke 6 se 8 December ke darmiyan ek attacker ne kai bugs jor kar un ke internal systems mein ghus kar 329 third-party AI provider keys chura lein — 250 Google, 26 OpenAI, 25 Anthropic, baqi Groq, OpenRouter aur xAI ki. Ye keys kisi vault se nahi niklein; logon ne khud plain text mein prompts, LLM traces aur SQL queries mein paste ki hui thin. Attacker ne 321 customers ke naam aur email bhi dekhe. PostHog ne providers ke saath mil kar keys revoke kar dein, sab users ko sign out kar diya aur feature work rok kar security hardening shuru kar di hai.",
-      "title": "PostHog par hamla — chor 329 AI keys le gaya, sab se zyada Google ki",
-      "url": "https://posthog.com/blog/posthog-attack-dec-2026.md"
+      "source": "MacRumors",
+      "summary": "OpenAI ne 11 December ko apna naya flagship model GPT-6.3 Astra ChatGPT aur Codex mein roll out karna shuru kiya. Pehli dafa Astra awaaz aur video ko seedha perceive karta hai — transcript ke baghair lehja aur background awaaz bhi pakarta hai. Codex mein naya persistent mode ek hi request ko ghanton, kabhi din se zyada, chala sakta hai. Plus, Pro aur Business users ko pehle se 3 guna zyada usage milega, aur API qeemat wohi purani hai: $8 input aur $40 output per million tokens. OpenAI ne isay cybersecurity mein Critical rating di hai, is liye high-risk madad par sakhti bhi barha di hai.",
+      "title": "GPT-6.3 Astra aa gaya — ab awaaz aur video seedha samajhta hai, kaam ghanton chalta hai",
+      "url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/"
     },
     {
       "source": "TechCrunch",
-      "summary": "Anthropic ke co-founder Tom Brown aur un ki wife Michelle ne elan kiya hai ke wo apne personal Anthropic shares takreeban 20 million American bachon ko dein ge — 2022 se 2026 ke darmiyan paida honay walay har bachay ko Trump Account mein ek share milega. Friday ki qeemat par ye tohfa takreeban $2.4 billion ka hai, Brown ke kul shares ka lagbhag 8%. Bachon ko ye shares aam tor par paanch saal ya 17 saal ki umar tak rakhne honge. Brown ne kaha: 'hum maante hain ke is technology ka faida sab Americans ko milna chahiye.'",
-      "title": "Anthropic ke co-founder ne $2.4 billion ke shares 2 crore bachon ko de diye",
-      "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/"
+      "summary": "Wall Street Journal ki report ke mutabiq OpenAI November mein apne zyada tar revenue targets miss kar gaya. Enterprise product target se 42% peechay raha, consumer subscriptions bhi goal se kam rahin, aur baray advertisers se kharcha barhana mushkil raha. Corporate sales sirf 1% aur consumer business 6% month-over-month barha. November ke akhir mein annualized revenue takreeban $50 billion par atka raha. Wajah price cuts aur GPT-6.2 ka thanda launch bataya gaya — Sam Altman ne khud kaha ke 6.2 mein kuch cheezain logon ko pasand nahi aayin. Ab umeed naye 6.3 Astra se hai.",
+      "title": "OpenAI ki kamai slow — November mein enterprise target se 42% peechay",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
     },
     {
-      "source": "Morningstar (Dow Jones)",
-      "summary": "UK ki AI infrastructure company Nscale ne West Virginia ke Monarch Compute Campus ki construction rok di hai, jo Anthropic ke $45 billion compute deal ka ghar banna tha. Company ka kehna hai ke full financing abhi secure nahi hui aur market conditions ki wajah se waqt lag raha hai; kaam 2027 ki pehli quarter mein financing close honay ke baad dobara shuru honay ki umeed hai. Anthropic ke paas deal se nikalne ka haq hai agar Nscale deliver na kar sakay. Nscale ne Anyscale ko khareedne ka plan bhi chor kar sirf partnership par aa gaya hai, aur us ka IPO bhi 2027 tak tal gaya hai.",
-      "title": "$45 billion ka Anthropic data center ruk gaya — paisa khatam, financing abhi mili nahi",
-      "url": "https://www.morningstar.com/news/dow-jones/2026120910761/nscale-pauses-anthropic-data-center-project-amid-cash-crunch"
+      "source": "OpenAI",
+      "summary": "Mozilla ne OpenAI ke GPT-6 Cyber model ke gird ek agentic workflow banaya aur current Firefox code par takreeban teen haftay test kiya — natija 146 bugs, jin mein 17 high-severity thay. Har target alag virtual machine mein agent ko milta hai, finding ko crash test se verify kiya jata hai, doosra agent check karta hai, phir engineer patch review kar ke merge karta hai. Mozilla ke Brian Grinstead ke mutabiq team 2025 ke muqablay mein takreeban 8 guna zyada bugs dhoond bhi rahi hai aur fix bhi kar rahi hai.",
+      "title": "Firefox mein AI ne 3 hafton mein 146 bugs dhoond liye — 17 high-severity",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security/"
     },
     {
-      "source": "Google Blog",
-      "summary": "Google ke SynthID Detector ne ab C2PA Content Credentials bhi check karna shuru kar diya hai — yani uploaded image, video ya audio mein sirf Google ka chhupa watermark nahi, balkay wo digital record bhi parha jayega jo batata hai file kis ne banayi, kin apps se edit hui. Detector OpenAI, NVIDIA, Kakao aur Apple ke watermarks bhi pehchanta hai, aur HeyGen naya partner ban gaya hai. Saath hi Google Cloud ki Verify AI API images ke liye generally available ho gayi hai, taake businesses yehi check apne systems mein laga saken.",
-      "title": "Google ka AI checker ab doosri companies ke nishan bhi parhega — photo asli hai ya AI, ek upload mein pata",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+      "source": "AI Frontier Post",
+      "summary": "Nvidia ke CEO Jensen Huang ne Congress ki band kamray wali hearing mein mana ke company ke chips China tak divert hue hain. Ab naya model ye hai: regional cloud providers ko complete AI systems bechay nahi jayen ge, Nvidia un ka malik poori useful life tak khud rahega — customer sirf compute access khareeday ga. Saath physical inspections, Fleet Intelligence se GPU ki location check, aur end users ki disclosure lazmi hogi. Ye framework nayi Vera Rubin generation se foran shuru ho raha hai; pehle bechay gaye Blackwell systems is mein shamil nahi.",
+      "title": "Nvidia ab system bechega nahi, malik khud rahega — chips China pohanchne ka iqraar",
+      "url": "https://aifrontierpost.com/articles/nvidia-keeps-ownership-ai-systems-chip-diversion/"
+    },
+    {
+      "source": "Google AI Studio",
+      "summary": "Google ne 10 December ko Gemini Transcribe 1 aur Transcribe Live 1 release kiye. Transcribe 1 ek saath 8 ghantay tak ki audio le sakta hai, word-level timestamps deta hai, 8 speakers tak alag pehchanta hai aur 93 zubanen support karta hai. Paid tier ki qeemat puranay model se 37% kam hai — takreeban $0.0032 per minute. Live version voice agents aur phone calls ke liye hai, 88 zubanen aur shor wali jagah par behtar accuracy ke saath. 8 December ko Nano Banana 3 image model bhi aaya jo tasveer ko layers mein tor kar transparent PNG aur editable SVG de sakta hai.",
+      "title": "Google ka Gemini Transcribe 1 — 8 ghantay ki audio, 93 zubanen, qeemat 37% kam",
+      "url": "https://aistudio.google.com/docs/changelog?hl=pl"
     }
   ],
   "pakistan": [
     {
       "source": "Dawn",
-      "summary": "Interior Minister Mohsin Naqvi ne elan kiya hai ke 1 January 2027 se bahir mulk NADRA aur passport offices routine services band kar dein ge — passport, ID card aur visa sab PakID platform par online honge. Wajah overseas Pakistanis ki shikayatein hain: agent mafia, woh extra fees jo sarkari khazane tak kabhi nahi pohnchein, aur kuch shehron mein appointment ke liye do mahine se zyada ka intezaar. Offices sirf do khaas categories aur emergency cases ke liye khulay rahen ge. Naqvi ka kehna hai: 'No more agent mafia, no more long queues.'",
-      "title": "'Agent mafia khatam' — bahir mulk NADRA aur passport ka kaam 1 January se sirf online",
-      "url": "https://www.dawn.com/news/2050758"
+      "summary": "IMF ne Friday ko Pakistan ke liye takreeban $1.2 billion ki release approve ki — $1 billion Extended Fund Facility se aur $205 million resilience fund se, kul disbursements takreeban $6 billion ho gaye. Tax returns ke missed target par waiver bhi mila. IMF ke mutabiq FY26 mein growth 3.7% rahi, FY27 mein 3.5% expected hai, November mein inflation 9.7% thi jo FY27 ke akhir tak 8% se neechay aani chahiye. Lekin Fund ne saaf kaha: bijli tariff waqt par adjust karo, circular debt dobara na bannay do, aur structural reform ke baghair stability tikegi nahi.",
+      "title": "IMF ne $1.2 billion manzoor kar liye — saath sakht reform ki warning bhi",
+      "url": "https://www.dawn.com/news/2050917"
+    },
+    {
+      "source": "Geo News",
+      "summary": "State Bank ki Monetary Policy Committee aaj Monday ko mil rahi hai aur market ki aksariyat ko umeed hai ke policy rate 12% par barqarar rahega. Topline Securities ke survey mein 92% participants status quo expect kar rahe hain. October mein rate 50 basis points barhaya gaya tha. November mein inflation 9.74% thi, lekin core inflation kam ho rahi hai, Brent crude takreeban 21% gir chuka hai aur reserves 4 December tak $21.62 billion tak pohanch gaye thay. IMF ne phir bhi kaha hai ke zaroorat paray to central bank sakhti ke liye tayyar rahe.",
+      "title": "Aaj State Bank ka faisla — market ko umeed hai rate 12% par hi rukega",
+      "url": "https://www.geo.tv/latest/694972-state-bank-of-pakistan-set-to-hold-policy-rate-as-imf-urges-vigilance-against-inflation-risks"
+    },
+    {
+      "source": "Express Tribune",
+      "summary": "Interior Minister Mohsin Naqvi ne Sunday ko Karachi mein President Asif Ali Zardari se un ki zaati rehaish par mulaqat ki. Koi official bayan nahi aaya; sources ke mutabiq Balochistan ki surat-e-haal, Reko Diq hamlay ke baad security, aur naye administrative units par baat hui. Zardari ne kaha ke baray qomi masail consensus se hal hon ge. PPP Sindh ki taqseem ke sakht khilaf hai, jabke Naqvi July se system reset aur naye units ki baat kar rahe hain. Mulaqat ke baad Naqvi Islamabad rawana ho gaye.",
+      "title": "Zardari-Naqvi mulaqat — naye soobon par band kamray mein baat, bahir khamoshi",
+      "url": "https://tribune.com.pk/story/2645452/zardari-naqvi-huddle-leaves-media-guessing"
     },
     {
       "source": "Dawn",
-      "summary": "CDWP ne Saturday ko 20 development projects worth Rs268.1 billion clear kiye: 17 projects Rs45.7 billion ke khud approve kiye aur 3 baray projects Rs222.4 billion ke Ecnec ko bhej diye. Ecnec walon mein sab se bara CASA-1000 bijli transmission project Rs117.5 billion ka hai, phir KP ka Rs69.9 billion agriculture project aur Sindh Secondary Education Rs35 billion. Approve honay walon mein Rs22.4 billion security infrastructure par jayega — Frontier Corps ke headquarters, border outposts aur Turbat mein 120-bed hospital — aur Rs500 million ka Robotics and Autonomous Systems Lab bhi shamil hai.",
-      "title": "Rs268 billion ke 20 projects clear — lekin sab se bari raqam abhi Ecnec ke paas atki hai",
-      "url": "https://www.dawn.com/news/2050784"
+      "summary": "PPP Secretary General Nayyer Hussain Bokhari ne Sunday ko federal ministers par tanqeed ki ke naye soobon ki baat karne walon mein himmat hai to masla federal cabinet mein layen. Unhon ne yaad dilaya ke maujooda hukoomat aur ministers ki kursiyan PPP ki support se hain, aur jo minister hukoomat ki policy se mutma'in nahi, wo resign kar de. MQM-P ko bhi kaha gaya ke dhamkiyan aur apni siyasi haisiyat se barh kar bayan na de — Sindh Assembly mein PPP ke paas two-thirds majority hai. PPP aur PML-N ittehadi hain lekin naye soobon par aamnay saamnay kharay hain.",
+      "title": "PPP ka federal ministers ko jawab: naye soobay chahiye to cabinet mein lao, bayan bazi band karo",
+      "url": "https://www.dawn.com/news/2050978"
     },
     {
       "source": "Dawn",
-      "summary": "PPP Chairman Bilawal Bhutto-Zardari ne naye soobon par referendum ki tajweez phir rad kar di, keh kar ke ye 'full-fledged dictatorship' qabool karne ke barabar hoga. Un ka kehna hai ke awam ki raaye janne ka aaeeni tareeqa election hai — parties apne manifesto mein ye baat rakhen aur mandate lein. Bilawal ne shikayat ki ke na PM ne na kisi wazir ne PPP se mashwara kiya, baat TV screens par ho rahi hai, halanke Sindh Assembly soobay ki taqseem ke khilaf resolution pass kar chuki hai. Hukoomat ka mauqaf hai ke referendum aaeeni tareeqa hai; Khawaja Asif ke mutabiq baat saal ke aakhir tak wazeh ho jayegi.",
-      "title": "Bilawal: naye soobon par referendum matlab 'dictatorship qabool karna'",
-      "url": "https://www.dawn.com/news/2050569"
+      "summary": "PCB Chairman Mohsin Naqvi ne Karachi National Stadium ka raat ko visit kar ke kaha ke upgrade ke baad ye Lahore ke Gaddafi Stadium se zyada khoobsurat aur modern facilities wala hoga. Purane enclosures aur stands giraye ja rahe hain, naye modern standards par bannay ge aur har enclosure se ground saaf nazar aana chahiye. Masla waqt ka hai: PSL 18 March se 2 May tak hai aur demolition abhi chal rahi hai. Naqvi ne khud kaha ke waqt bohat kam hai, dua karen ke kaam waqt par ho jaye.",
+      "title": "Karachi National Stadium Gaddafi se zyada khoobsurat hoga — Naqvi ka dawa, waqt kam",
+      "url": "https://www.dawn.com/news/2050953"
     },
     {
       "source": "Dawn",
-      "summary": "State Bank ke mutabiq November mein workers remittances $3.7 billion rahin, pichle saal se 15.6% zyada, halanke October se 5.3% kam. July se November tak kul $18.5 billion aa chuke hain, pichle saal ke $16.1 billion se zyada. Sab se zyada paisa Saudi Arabia se aaya ($943 million), phir UAE ($736 million), UK ($569 million) aur America ($310 million). SBP Governor ne FY27 ka hadaf $45 billion rakha hai — overseas Pakistanis ab mulk ke liye foreign exchange ka sab se bara zariya hain, Gulf ki tension ke bawajood.",
-      "title": "Overseas Pakistanis ne November mein $3.7 billion bhej diye — saal bhar mein 15.6% zyada",
-      "url": "https://www.dawn.com/news/2050318"
-    },
-    {
-      "source": "Dawn",
-      "summary": "Pakistan aur UK ne Islamabad mein pehla Political Bilateral Dialogue kiya aur dehshatgardi ke khilaf cooperation barhane par ittefaq kiya — information sharing, capacity building aur multilateral forums par coordination. UK ne Balochistan ke Reko Diq mining project par hamlay ki mazammat ki jis mein 9 log jaan se gaye thay. Dono mulkon ne fintech, remittances, digital payments, climate finance aur student mobility par bhi baat ki. Ye dialogue ab har saal hoga, kabhi London kabhi Islamabad, aur agli baithak 2027 mein London mein hai — usi saal dono mulkon ke taluqaat ke 80 saal pure honge.",
-      "title": "Pakistan-UK pehli siyasi baithak — dehshatgardi par mil kar kaam, Reko Diq hamlay ki mazammat",
-      "url": "https://www.dawn.com/news/2050549"
-    },
-    {
-      "source": "NEWS.net.pk",
-      "summary": "Quaid-e-Azam Trophy Gold ka final aaj se Rawalpindi ke Shoaib Akhtar Stadium mein shuru ho raha hai: Muhammad Rizwan ki Peshawar Blues banam Abdullah Shafique ki Sialkot Blues, 13 se 17 December tak. Jeetne walay ko Rs75 lakh milen ge. Sialkot ke Mohammad Huraira tournament ke top scorer hain — 7 matches mein 777 runs aur 5 centuries — jabke Peshawar ke Nabi Gul 616 aur Rizwan 602 runs bana chuke hain. Peshawar abhi tak ek match bhi nahi haara; Sialkot ki wahid haar bhi Peshawar ke khilaf thi. Islamabad mein Silver final bhi aaj se hai, jis ka winner Gold league mein promote hoga.",
-      "title": "Aaj se Quaid-e-Azam Trophy final — Rizwan ki Peshawar vs Abdullah Shafique ki Sialkot",
-      "url": "https://news.net.pk/2026/12/12/quaid-e-azam-trophy-gold-and-silver-finals-to-begin-from-sunday-in-islamabad-and-rawalpindi/"
+      "summary": "Sindh ke Chief Minister Murad Ali Shah ne Saturday ko 2026 ki aakhri anti-polio campaign ka aghaz kiya. 12 se 18 December tak Sindh ke tamam 30 districts mein 10.33 million se zyada paanch saal se kam umar bachon ko polio drops pilaye jayen ge, 80,000 se zyada frontline workers sakht security mein kaam karen ge. Chhe mah se paanch saal ke bachon ko Vitamin A bhi milega. CM ne kaha ke surat-e-haal behtar hui hai lekin Karachi aur Kashmore ke environmental samples mein virus milna abhi bhi fikar ki baat hai. Bachcha reh jaye to helpline 1166 par call karen.",
+      "title": "Saal ki aakhri polio muhim shuru — Sindh mein 1 crore se zyada bachay target",
+      "url": "https://www.dawn.com/news/2050856"
     }
   ]
 }
