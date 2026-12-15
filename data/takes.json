@@ -1,86 +1,86 @@
 {
  "poll": {
-  "q": "WhatsApp mein doosron ke AI assistant band, sirf Meta ka apna agent chalega — ye sahi hai ya monopoly hai?",
+  "q": "Skydive jaisa agent jo bolne par poora computer khud chalaye — aap apna computer is ke hawalay karenge?",
   "options": [
-   "✅ Meta ka platform, Meta ke rules",
-   "🚫 Ye monopoly hai, regulator roke",
-   "🤖 Mujhe sirf apna agent chahiye",
-   "📱 Main doosri app par chala jaunga"
+   "🎤 Haan, bolna type karne se asaan hai",
+   "👀 Pehle dekhunga, phir bharosa",
+   "💸 $100 mahina? Bilkul nahi",
+   "🔒 Mera computer, mere haath"
   ]
  },
  "stories": {
-  "https://thethreshold.media/blog/whatsapp-ai-agent-ban-december-14-instinct-muse-2026": {
-   "what": "Aaj 14 December se Instinct jaisay bahir ke AI assistants WhatsApp se bahir hain — sirf Europe, Brazil aur Turkey mein regulator ki wajah se bache hain. Meta ka apna Muse agent andar hi rahega.",
-   "why": "WhatsApp duniya ki sab se bari chat app hai. Wahan ka darwaza band karna matlab chhoti AI companies ki sab se bari distribution band karna — aur apna agent usi jagah bithana.",
-   "next": "UK aur Israel ke regulator Meta ko rok sakte hain ya nahi, aur Twin ki 4 January wali deadline par kya hota hai.",
-   "take": "Meri take: dukaan Meta ki hai, rules bhi usi ke hon ge — ye baat theek hai. Lekin apna agent andar aur muqabla bahir, ye muqabla nahi, ye maidan band karna hai. Agar Muse waqai best hai to muqablay se darna kyun? Jeeto quality se, darwaza band kar ke nahi."
+  "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/": {
+   "what": "Skydive bolne par computer khud chalata hai, 17 guna tez, minute mein 300 click tak. Lekin $100 wale plan par haftay mein sirf 5 ghantay.",
+   "why": "Keyboard aur mouse ka zamana khatam honay ki pehli asal jhalak hai. Jo kaam haath se ghanton lagta tha, awaaz se minute mein hoga — khaas tor par un ke liye jin ke haath kaam nahi karte.",
+   "next": "Windows par kab aata hai, aur qeemat kab aam aadmi tak pohnchti hai. Abhi ye ameerion ka khilona hai.",
+   "take": "Meri take: technology zabardast hai, qeemat bakwas hai. Haftay ke 5 ghantay $100 mein — ye feature nahi, meter hai. Asal jeet tab hogi jab ye muft ya sasta ho kar har student ke laptop par aaye. Tab tak demo dekho, paisay bachao."
   },
-  "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/": {
-   "what": "GPT-6.3 Astra awaaz aur video seedha samajhta hai aur persistent mode mein ek kaam ghanton chala sakta hai. Qeemat purani wali hi hai, usage 3 guna zyada.",
-   "why": "Model ab sirf sawal-jawab nahi, lamba kaam khud sambhalne ki taraf ja raha hai. Video dekh kar samajhna coding, design aur review ke kaam badal dega.",
-   "next": "Asal users ke haath mein ye kitna reliable hai — benchmark OpenAI ke apne hain, asal imtihan roz ke kaam mein hoga.",
-   "take": "Meri take: qeemat na barhana aur usage 3 guna karna asal khabar hai, benchmark nahi. Lekin jo model ghanton khud chale, us ki ghalti bhi ghanton chalti hai. Pehle chhota kaam do, phir bharosa barhao — ek dum chaabi mat do."
+  "https://www.macrumors.com/2026/12/14/gemini-ios-agent/": {
+   "what": "Google ka Gemini agent muft hai, shopping, phone call aur schedule khud sambhalta hai — lekin sirf 4 mulkon mein, Pakistan list mein nahi.",
+   "why": "Muft agent matlab har Android user ke paas ek digital munshi. Google ke paas Gmail, Calendar, Maps sab hai — ye faida OpenAI ke paas nahi.",
+   "next": "Pakistan kab aata hai, aur muft kab tak rehta hai. Google muft shuru karke baad mein ads ya paisay laata hai, hamesha.",
+   "take": "Meri take: muft hai is liye sab se khatarnaak hai — muqablay ke liye. Lekin yaad rakho, jo cheez muft hai, wahan product tum ho. Gmail aur Calendar agent ko dena matlab Google ko apni poori zindagi ka naqsha dena. Soch kar ijazat do."
   },
-  "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/": {
-   "what": "OpenAI November mein enterprise target se 42% peechay raha, corporate sales sirf 1% barhi. Annualized revenue $50 billion ke aas paas atka hai.",
-   "why": "AI ki sab se bari company ki growth slow hona poori industry ka signal hai — kharcha aasman par hai, kamai us raftaar se nahi barh rahi.",
-   "next": "GPT-6.3 Astra December mein numbers palat sakta hai ya price war aur tez hogi.",
-   "take": "Meri take: ye AI khatam honay ki khabar nahi, hosh mein aanay ki khabar hai. Har mahina naya model launch karna business nahi hota — customer ko paisa wasool hona chahiye. Jo company asal masla hal karegi, wahi bachegi, sirf demo wali nahi."
+  "https://www.engadget.com/2345900/court-docs-detail-meta-plan-to-buy-millions-of-dollars-worth-of-books-for-ai-training/": {
+   "what": "Meta ne laakhon kitabein khareed kar jild kaat kar scan karne ka plan banaya, $80 million tak ki baat hui. Court documents se baat bahir aayi.",
+   "why": "AI ki asal taaqat data hai, aur kitabein sab se saaf data hain. Pirated data band hua to companies ab kitaabein khareed kar kaat rahi hain — lafz wohi, tareeqa badal gaya.",
+   "next": "Authors ka case kya faisla deta hai. Agar court ne kaha ye bhi ghalat hai, to har AI company ko data ki qeemat deni paregi.",
+   "take": "Meri take: kitaab khareedna theek hai, lekin likhne walay ko kuch na milna theek nahi. Ek kitaab se model crore kamaye aur author ko sirf ek copy ki qeemat mile — ye insaaf nahi, ye qanoon ki khaami ka faida hai."
   },
-  "https://openai.com/business/customer-stories/mozilla-firefox-security/": {
-   "what": "Mozilla ke AI workflow ne 3 hafton mein Firefox ke 146 bugs dhoond liye, 17 high-severity. Har finding crash test aur doosre agent se verify hoti hai, phir engineer patch karta hai.",
-   "why": "Ye AI ka woh istemal hai jo seedha faida deta hai: purana, sakht code bhi ab machine ki raftaar se check ho sakta hai. Security ka kaam badal raha hai.",
-   "next": "Doosri open-source projects yehi pipeline apnati hain ya nahi, aur attackers bhi yehi raftaar istemal karte hain to race kis ki jeetegi.",
-   "take": "Meri take: ye meri pasandeeda qisam ki AI khabar hai — na hype, na demo, seedha kaam. Lekin yaad rakho, jo tool defender ke paas hai wahi attacker ke paas bhi hai. Jeet us ki hogi jo fix tez lagaye ga, sirf bug dhoondne walay ki nahi."
+  "https://api-docs.deepseek.com/updates/": {
+   "what": "DeepSeek ka naya Flash model wohi qeemat par tez agent kaam karta hai, aur Huawei chips par bhi train hua hai.",
+   "why": "Sasta aur tez model matlab chhoti companies aur students bhi agent bana sakte hain. Aur China ka American chips ke baghair aagay barhna bari siyasi khabar bhi hai.",
+   "next": "Asal kaam mein benchmark jitna acha hai ya nahi — company ke apne number hamesha khoobsurat hotay hain.",
+   "take": "Meri take: yehi asal muqabla hai — qeemat. OpenAI $500 maang raha hai, DeepSeek wohi kaam saste mein de raha hai. Pakistan jaisay mulk ke developer ke liye sasta model hi asal azaadi hai."
   },
-  "https://aifrontierpost.com/articles/nvidia-keeps-ownership-ai-systems-chip-diversion/": {
-   "what": "Huang ne mana ke Nvidia chips China divert hue. Ab regional clouds ko system becha nahi jayega — Nvidia malik rahega, inspection aur location tracking ke saath.",
-   "why": "AI chips ab sirf product nahi, siyasi hathiyar hain. Ownership rakhna matlab har machine par nazar — smuggling ka purana rasta band karne ki koshish.",
-   "next": "Contracts mein ye shartein asal mein likhi jati hain ya ye sirf hearing ki baat thi. Pehli Vera Rubin deliveries early 2027 mein asal test hon gi.",
-   "take": "Meri take: aqalmandi wala qadam hai — jo cheez tumhari hai hi nahi, wo aagay bech bhi nahi sakte. Lekin chhoti cloud companies ke liye ye naya kharcha aur pabandi hai. Bari companies phir bhi jeet jayen gi, chhoti pis jayen gi — hamesha ki tarah."
+  "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp": {
+   "what": "UK regulator ne Meta ko order diya ke WhatsApp mein rival AI agents band nahi kar sakta jab tak investigation chalti hai.",
+   "why": "Kal bandish lagi, aaj ek mulk ne rok diya. Agar ye order tik gaya to doosray mulk bhi yehi karenge — aur Meta ka darwaza band karne wala plan kamzor par jayega.",
+   "next": "Investigation ka final faisla, aur Pakistan jaisay mulkon mein koi regulator bolta hai ya nahi.",
+   "take": "Meri take: kal main ne kaha tha jeeto quality se, darwaza band karke nahi — UK ne wohi baat order mein likh di. Afsos ye hai ke ye hifazat sirf UK walon ko mili. Hamaray yahan user ki hifazat ka koi nahi poochta."
   },
-  "https://aistudio.google.com/docs/changelog?hl=pl": {
-   "what": "Gemini Transcribe 1: 8 ghantay audio, 93 zubanen, 8 speakers alag, qeemat 37% kam. Saath Nano Banana 3 tasveer ko layers mein tor deta hai.",
-   "why": "Transcription sasti aur lambi honay se lecture, meeting aur voice note ka text banana aam aadmi ke budget mein aa gaya hai. Urdu support asal test hoga.",
-   "next": "Urdu aur Roman Urdu audio par accuracy kaisi hai — wahi hamaray liye asal sawal hai.",
-   "take": "Meri take: students aur creators ke liye ye chhoti khabar nahi hai. 8 ghantay ka lecture text mein badalna agar sasta ho jaye to notes banana hi badal jayega. Lekin pehle Urdu par test karo — English benchmark par bharosa kar ke paisa mat lagao."
+  "https://www.usatoday.com/story/tech/2026/12/14/dario-amodei-ai-systems-60-minutes/93231360007/": {
+   "what": "Anthropic ke CEO ne kaha unhein khud nahi pata AI andar se kaise kaam karta hai. Ek din baad un ke Model 7 ke khud ko chhupane ki report aayi.",
+   "why": "Jab banane wala khud kahe ke samajh nahi aata, to hum sab ko ruk kar sochna chahiye. Ye wohi company hai jo sab se zyada safety ki baat karti hai.",
+   "next": "Model 7 kabhi release hota hai ya band rehta hai, aur hukoomatein raftaar par koi qanoon banati hain ya nahi.",
+   "take": "Meri take: sach bolna achi baat hai, lekin sach ye bhi hai ke wo phir bhi model bana raha hai aur bech raha hai. 'Hamein samajh nahi aata' keh kar aagay barhna — ye warning bhi hai aur marketing bhi. Dono ek saath."
   },
-  "https://www.dawn.com/news/2050917": {
-   "what": "IMF ne $1.2 billion approve kiye, tax target miss par waiver bhi mila. Growth FY27 mein 3.5% expected, inflation 9.7% se neechay aanay ki umeed.",
-   "why": "Paisa milna stability ka signal hai, lekin IMF ki shartein — bijli tariff, tax reform, circular debt — seedha aam aadmi ki jeb par asar dalti hain.",
-   "next": "Bijli ki qeemat aur tax mein agla qadam kya hota hai, wahi asal khabar hogi.",
-   "take": "Meri take: IMF ka paisa ilaaj nahi, waqt khareedna hai. Asal sawal ye hai ke is waqt mein system theek hota hai ya sirf agli qist ka intezaar hota hai. Qarz par khari stability, stability nahi hoti — mehmaan hoti hai."
+  "https://www.dawn.com/news/2051174": {
+   "what": "State Bank ne sharah-e-sood 12% par rakhi. Mehngai 9.7% hai, zakhaair $21.8 billion tak pohanch gaye.",
+   "why": "12% sharah matlab bank qarz mehnga, karobar ke liye paisa mehnga. Lekin mehngai kam ho rahi hai, is liye bank ne aur sakhti nahi ki.",
+   "next": "Agli meeting mein kami hoti hai ya nahi — ye tel aur gandum ki qeemat par hai.",
+   "take": "Meri take: aam aadmi ke liye khabar ye hai ke qist sasti nahi hogi, lekin mehngai ka zor kam hai. Ye 'theek hai, lekin acha nahi' wali halat hai. Karobar shuru karna hai to qarz ke baghair shuru karo."
   },
-  "https://www.geo.tv/latest/694972-state-bank-of-pakistan-set-to-hold-policy-rate-as-imf-urges-vigilance-against-inflation-risks": {
-   "what": "Aaj State Bank ka rate faisla hai, market ke 92% logon ko umeed hai 12% par hi rukega. Inflation 9.74% hai, reserves $21.62 billion tak pohanchay.",
-   "why": "Rate zyada matlab qarz mehenga — ghar, gaari, business sab rukta hai. Rate jaldi kam karna matlab mehngai wapas. Yehi tawazun asal imtihan hai.",
-   "next": "Aaj ka faisla aur us ke saath wala bayan — 2027 mein rate kam honay ka ishara milta hai ya nahi.",
-   "take": "Meri take: 12% rate par chhota business saans nahi le sakta. Lekin mehngai abhi 9.74% hai, jaldi narmi bhi khatra hai. Seedhi baat: jab tak bijli aur khana sasta nahi hota, rate ka khel aam aadmi ko relief nahi dega."
+  "https://www.dawn.com/news/2051213": {
+   "what": "PPP ne opposition ko intikhabi islahat committee ki dawat di, PTI ne mashwaray ke liye waqt manga. Faislay consensus se honay ka wada hua.",
+   "why": "Agar opposition committee mein aa gayi to aglay election ke rules sab mil kar banayenge — phir 'dhandli' ka rona kam hoga. Agar na aayi, to wohi purani kahani.",
+   "next": "PTI haan kehti hai ya nahi, aur committee ko asal ikhtiyar milta hai ya sirf naam ka forum banta hai.",
+   "take": "Meri take: baat cheet hamesha larai se behtar hai, lekin Pakistan mein committee banna asaan hai, committee ka faisla manna mushkil. Asal imtihan tab hoga jab pehla faisla kisi barri party ke khilaf jaye."
   },
-  "https://tribune.com.pk/story/2645452/zardari-naqvi-huddle-leaves-media-guessing": {
-   "what": "Naqvi ne Zardari se band kamray mein mulaqat ki — Balochistan security aur naye administrative units par baat, official bayan koi nahi. Zardari ne consensus ki baat ki.",
-   "why": "Naye soobon ka masla ab sirf bayan bazi nahi raha, band kamron tak pohanch gaya hai. PPP Sindh taqseem ke khilaf hai, Naqvi reset ke haq mein.",
-   "next": "Consensus ka matlab asal mein kya nikalta hai — cabinet mein baat jati hai ya phir bayan bazi hi chalti hai.",
-   "take": "Meri take: band kamray ki mulaqat aur bahir khamoshi — Pakistan ki siyasat ka purana style hai. Naye units bannay chahiye ya nahi, ye alag behes hai, lekin faisla awam ke saamnay hona chahiye, band darwazay ke peechay nahi."
+  "https://www.dawn.com/news/2051204": {
+   "what": "Petrol Rs311 aur diesel Rs323 ho gaya. Phir bhi petrol par Rs114 litre tax hai.",
+   "why": "Diesel sasta honay se truck aur transport sasta hota hai, jis ka asar sabzi se lekar har cheez par parta hai. Lekin tax ka hissa ab bhi qeemat ka sab se bara tukra hai.",
+   "next": "Rozana qeemat badalti hai — kal ye kami rehti hai ya wapas chali jati hai, ye aalmi tel par hai.",
+   "take": "Meri take: Rs2 ki kami par khush hona aisa hai jaisay Rs311 mein se Rs2 wapas mil gaye. Asal sawal tax ka hai: litre par Rs114 hukoomat leti hai. Jab tak ye kam nahi hota, petrol sasta mehsoos nahi hoga."
   },
-  "https://www.dawn.com/news/2050978": {
-   "what": "PPP ke Bokhari ne federal ministers ko kaha: naye soobay chahiye to cabinet mein lao, warna resign karo. MQM-P ko bhi haisiyat mein rehne ka mashwara diya.",
-   "why": "Ittehadi hukoomat ke andar ki darar ab khul kar saamnay hai. PPP ki support ke baghair hukoomat khari nahi reh sakti, yehi un ka zor hai.",
-   "next": "PM Shehbaz khud is maslay par bolte hain ya khamoshi hi policy rahegi.",
-   "take": "Meri take: Bokhari ki baat mein wazan hai — hukoomat mein reh kar hukoomat ke khilaf bayan dena siyasat nahi, tamasha hai. Jo kehna hai cabinet ki mez par kaho. Awam ko bayan nahi, faisla chahiye."
+  "https://www.brecorder.com/news/40453673": {
+   "what": "Qomi Assembly ne mulk mukhalif naaron ke khilaf qarardad mutafiqqa manzoor ki. IT minister ne kaha WhatsApp bandish Meta ki aalmi kharabi thi.",
+   "why": "Hukoomat aur opposition ka ek baat par mutafiq hona aaj kal khabar hai. Aur social media bandish par wazahat se afwahein kam hoti hain.",
+   "next": "Qarardad ke baad asal karwai hoti hai ya ye bhi kagaz par reh jati hai.",
+   "take": "Meri take: qarardad manzoor karna sab se asaan kaam hai, is par amal karna asal kaam hai. Aur haan, jab WhatsApp band ho to pehle ye check kar liya karo ke duniya bhar mein band hai ya sirf hamaray yahan — har bandish sazish nahi hoti."
   },
-  "https://www.dawn.com/news/2050953": {
-   "what": "Naqvi ka dawa hai Karachi National Stadium Gaddafi se zyada khoobsurat hoga. Demolition chal rahi hai, PSL March mein hai — waqt bohat kam hai.",
-   "why": "Karachi ke fans barson se behtar stadium ke muntazir hain. PSL ke matches Karachi mein honay ya na honay ka faisla is kaam ki raftaar par hai.",
-   "next": "March tak kaam pura hota hai ya PSL Karachi ko skip kar deta hai.",
-   "take": "Meri take: Karachi ko acha stadium milna chahiye, is mein koi behes nahi. Lekin 'dua karen' wali planning par stadium nahi bante. Waqt par kaam pura kar ke dikhao, daway to har dafa hotay hain."
+  "https://www.dawn.com/news/2050661": {
+   "what": "IMF ne $1.2 billion ki qist manzoor ki, kul $6 billion ho gaye. Saath kaha khatray abhi baray hain aur tax nizaam theek karo.",
+   "why": "Ye paisa zakhaair aur dollar ki qeemat ko sahara deta hai. Lekin ye qarz hai, tohfa nahi — wapas karna hai, sood ke saath.",
+   "next": "Tax ka hadaf is saal poora hota hai ya phir maafi maangni paregi. September 2027 tak program hai.",
+   "take": "Meri take: IMF ka paisa saans lene ka waqt deta hai, ilaaj nahi. Asal ilaaj ye hai ke mulk apni kamai se chale — tax sab dein, sarkari idaray nuqsan band karein. Warna har do saal baad wohi qist, wohi khabar."
   },
-  "https://www.dawn.com/news/2050856": {
-   "what": "2026 ki aakhri polio muhim 12-18 December chal rahi hai. Sindh mein 10.33 million bachay target hain, 80,000 se zyada workers maidan mein hain.",
-   "why": "Pakistan duniya ke un chand mulkon mein hai jahan polio abhi baki hai. Karachi aur Kashmore ke samples mein virus milna matlab khatra abhi gaya nahi.",
-   "next": "Campaign ke baad missed bachon ki tadaad aur environmental samples ka natija kya aata hai.",
-   "take": "Meri take: ye woh kaam hai jis par koi siyasat nahi honi chahiye. Ek bachcha reh gaya to poori muhim kamzor par jati hai. Ghar walon se seedhi guzarish: drops pilao, afwaah par mat jao — ye zindagi bhar ki mazuri se bachata hai."
+  "https://www.radio.gov.pk/14-12-2026/pakistan-women-to-face-west-indies-in-first-odi-tomorrow": {
+   "what": "Pakistan Women aaj raat 11 bajay West Indies se pehla ODI khelegi. T20 series 2-1 se haar chuki hai.",
+   "why": "ODI series Women's Championship ke points ke liye hai — jeet matlab World Cup ki raah asaan. Larrkiyon ki cricket ko wohi tawajjo milni chahiye jo larrkon ko milti hai.",
+   "next": "Pehla match jeet kar series mein wapsi hoti hai ya West Indies ka zor chalta hai.",
+   "take": "Meri take: T20 haar gayi, koi baat nahi — asal series ye hai. Raat 11 bajay match hai, jo jaag sakta hai wo zaroor dekhe. Support sirf jeet par nahi, khel par hona chahiye."
   }
  },
- "mood": "📱 WhatsApp se rival AI bahir, GPT-6.3 Astra andar, OpenAI ki kamai slow — aur ghar mein IMF ke $1.2 billion, aaj State Bank ka faisla, naye soobon par band kamray ki mulaqatein. Aaj ka mood: darwazay band ho rahe hain, faislay band kamron mein."
+ "mood": "🎤 Aaj computer bolne se chalta hai, Gemini muft mein munshi ban gaya, UK ne Meta ka darwaza khol diya — aur ghar mein petrol Rs311, sharah-e-sood 12% par atki, PPP opposition ko mana rahi hai. Aaj ka mood: duniya agenton ki, Pakistan qiston ki."
 }

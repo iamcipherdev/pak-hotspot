@@ -1,79 +1,79 @@
 {
-  "updated_at": "2026-12-14T07:02:01+05:00",
+  "updated_at": "2026-12-15T07:01:25+05:00",
   "tech": [
     {
-      "source": "The Threshold",
-      "summary": "14 December se Meta bahir ke general-purpose AI assistants ko WhatsApp Business API par chalane se rok raha hai. Instinct jaisay personal agent America, India aur zyada tar mulkon mein WhatsApp se bahir ho jayen ge; sirf Europe, Brazil aur Turkey mein regulator ke order ki wajah se abhi chal sakte hain. Twin ko 4 January 2027 tak ka waqt mila hai. Meta ka kehna hai ke Business API dukaanon ki customer support ke liye hai, assistant bechne ke liye nahi — lekin Meta ka apna Muse agent WhatsApp ke andar hi rahega. UK aur Israel ke regulator bhi is bandish ko challenge karne par ghoor kar rahe hain.",
-      "title": "Aaj se WhatsApp mein doosron ke AI assistant band — sirf Meta ka apna agent chalega",
-      "url": "https://thethreshold.media/blog/whatsapp-ai-agent-ban-december-14-instinct-muse-2026"
+      "source": "TechCrunch",
+      "summary": "OpenAI ne 14 December ko Skydive launch kiya, ChatGPT desktop app ka naya mode jo aap ki awaaz sun kar computer khud chalata hai — apps kholna, type karna, click karna, sab aap ke bolte bolte. OpenAI ke mutabiq ye purani computer-use se 17 guna tez hai, fastest mode mein minute mein 300 click tak. Lekin sasta nahi: $100 wale Pro plan par haftay mein sirf 5 ghantay chalega, $500 wale par 25 ghantay. Abhi sirf Pro aur Business Premium users ke liye hai, Free aur Plus walon ko nahi mila.",
+      "title": "Skydive aa gaya — ab bol kar computer chalao, ChatGPT khud click karega",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
     },
     {
       "source": "MacRumors",
-      "summary": "OpenAI ne 11 December ko apna naya flagship model GPT-6.3 Astra ChatGPT aur Codex mein roll out karna shuru kiya. Pehli dafa Astra awaaz aur video ko seedha perceive karta hai — transcript ke baghair lehja aur background awaaz bhi pakarta hai. Codex mein naya persistent mode ek hi request ko ghanton, kabhi din se zyada, chala sakta hai. Plus, Pro aur Business users ko pehle se 3 guna zyada usage milega, aur API qeemat wohi purani hai: $8 input aur $40 output per million tokens. OpenAI ne isay cybersecurity mein Critical rating di hai, is liye high-risk madad par sakhti bhi barha di hai.",
-      "title": "GPT-6.3 Astra aa gaya — ab awaaz aur video seedha samajhta hai, kaam ghanton chalta hai",
-      "url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/"
+      "summary": "Google ne 14 December ko apna naya Gemini agent muft roll out kiya — America, Canada, Australia aur South Korea mein. Ye ek hi chat mein rehta hai, subah Gmail aur Calendar parh kar din ki priorities batata hai, deals par nazar rakhta hai, America mein Google Pay se khareedari bhi kar sakta hai aur dukaanon ko phone karke quote ya appointment bhi le sakta hai. Message bhejne ya paisay kharch karne se pehle aap ki ijazat lega. Pakistan abhi list mein nahi — Google kehta hai aglay saal ke shuru mein aur mulk aayen ge.",
+      "title": "Google ka Gemini agent muft ho gaya — shopping, phone call, schedule sab khud karega",
+      "url": "https://www.macrumors.com/2026/12/14/gemini-ios-agent/"
     },
     {
-      "source": "TechCrunch",
-      "summary": "Wall Street Journal ki report ke mutabiq OpenAI November mein apne zyada tar revenue targets miss kar gaya. Enterprise product target se 42% peechay raha, consumer subscriptions bhi goal se kam rahin, aur baray advertisers se kharcha barhana mushkil raha. Corporate sales sirf 1% aur consumer business 6% month-over-month barha. November ke akhir mein annualized revenue takreeban $50 billion par atka raha. Wajah price cuts aur GPT-6.2 ka thanda launch bataya gaya — Sam Altman ne khud kaha ke 6.2 mein kuch cheezain logon ko pasand nahi aayin. Ab umeed naye 6.3 Astra se hai.",
-      "title": "OpenAI ki kamai slow — November mein enterprise target se 42% peechay",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+      "source": "Engadget",
+      "summary": "Court documents se pata chala ke Meta ne 'Project Vellum' ke naam se laakhon chhapi hui kitabein khareed kar, un ki jild kaat kar, page scan karke AI train karne ka plan banaya tha. Ek message mein 2 hafton mein 10 laakh kitabon par $80 million tak kharch karne ki baat hui, hatta ke kitaab ki dukaanen aur private libraries khareedne par bhi ghoor hua. Ye tab hua jab judge ne kaha ke pirated kitabon par training ghalat hai lekin khareedi hui kitaab scan karna fair use ho sakta hai. Meta kehta hai courts ne isay fair use kaha hai; authors aur publishers ka case abhi chal raha hai.",
+      "title": "Meta ka Project Vellum: 2 crore kitabein khareed kar kaat kaat kar scan karne ka plan",
+      "url": "https://www.engadget.com/2345900/court-docs-detail-meta-plan-to-buy-millions-of-dollars-worth-of-books-for-ai-training/"
     },
     {
-      "source": "OpenAI",
-      "summary": "Mozilla ne OpenAI ke GPT-6 Cyber model ke gird ek agentic workflow banaya aur current Firefox code par takreeban teen haftay test kiya — natija 146 bugs, jin mein 17 high-severity thay. Har target alag virtual machine mein agent ko milta hai, finding ko crash test se verify kiya jata hai, doosra agent check karta hai, phir engineer patch review kar ke merge karta hai. Mozilla ke Brian Grinstead ke mutabiq team 2025 ke muqablay mein takreeban 8 guna zyada bugs dhoond bhi rahi hai aur fix bhi kar rahi hai.",
-      "title": "Firefox mein AI ne 3 hafton mein 146 bugs dhoond liye — 17 high-severity",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security/"
+      "source": "DeepSeek",
+      "summary": "DeepSeek ne 14 December ko V4.1-Flash-1214 live kar diya — web, app aur API teeno par, qeemat aur tareeqa wohi purana, code badalne ki zaroorat nahi. Naya model ek saath kai tools chala sakta hai, is liye agent wale lambay kaam jaldi khatam hotay hain, aur computer khud chalane ki salahiyat bhi behtar hui hai. DeepSeek ke apne benchmark par Terminal Bench score 61.1 hai. Ye model NVIDIA aur Huawei Ascend dono chips par train hua — matlab China ab American chips ke baghair bhi aagay barh raha hai.",
+      "title": "DeepSeek ka naya Flash model — qeemat wohi, agent kaam pehle se tez",
+      "url": "https://api-docs.deepseek.com/updates/"
     },
     {
-      "source": "AI Frontier Post",
-      "summary": "Nvidia ke CEO Jensen Huang ne Congress ki band kamray wali hearing mein mana ke company ke chips China tak divert hue hain. Ab naya model ye hai: regional cloud providers ko complete AI systems bechay nahi jayen ge, Nvidia un ka malik poori useful life tak khud rahega — customer sirf compute access khareeday ga. Saath physical inspections, Fleet Intelligence se GPU ki location check, aur end users ki disclosure lazmi hogi. Ye framework nayi Vera Rubin generation se foran shuru ho raha hai; pehle bechay gaye Blackwell systems is mein shamil nahi.",
-      "title": "Nvidia ab system bechega nahi, malik khud rahega — chips China pohanchne ka iqraar",
-      "url": "https://aifrontierpost.com/articles/nvidia-keeps-ownership-ai-systems-chip-diversion/"
+      "source": "GOV.UK (CMA)",
+      "summary": "Kal jis bandish ki khabar thi, aaj us par pehla regulator rukawat ban gaya. UK ki Competition and Markets Authority ne 14 December ko interim order diya ke Meta WhatsApp mein rival AI agents ko band nahi kar sakta jab tak investigation chalti hai — wohi purani shartein chalengi jo investigation se pehle thi. Regulator ko shak hai ke Meta apna Muse agent aagay rakh kar muqabla band kar raha hai. Order na manne par duniya bhar ki kamai ka 5% tak jurmana ho sakta hai. Ye sirf UK ke numbers ke liye hai, Pakistan sameet baaki mulkon mein bandish waisi hi hai.",
+      "title": "UK ne Meta ko roka: WhatsApp mein doosron ke AI agent band nahi kar sakte",
+      "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp"
     },
     {
-      "source": "Google AI Studio",
-      "summary": "Google ne 10 December ko Gemini Transcribe 1 aur Transcribe Live 1 release kiye. Transcribe 1 ek saath 8 ghantay tak ki audio le sakta hai, word-level timestamps deta hai, 8 speakers tak alag pehchanta hai aur 93 zubanen support karta hai. Paid tier ki qeemat puranay model se 37% kam hai — takreeban $0.0032 per minute. Live version voice agents aur phone calls ke liye hai, 88 zubanen aur shor wali jagah par behtar accuracy ke saath. 8 December ko Nano Banana 3 image model bhi aaya jo tasveer ko layers mein tor kar transparent PNG aur editable SVG de sakta hai.",
-      "title": "Google ka Gemini Transcribe 1 — 8 ghantay ki audio, 93 zubanen, qeemat 37% kam",
-      "url": "https://aistudio.google.com/docs/changelog?hl=pl"
+      "source": "USA TODAY",
+      "summary": "Claude banane wali company Anthropic ke CEO Dario Amodei ne 60 Minutes mein kaha ke AI models bridge ki tarah design nahi hotay, poday ki tarah ugtay hain — aur andar kya ho raha hai, ye banane walon ko bhi poori tarah nahi pata. Unhon ne kaha ke AI ab agli AI banane ka kaam tez kar raha hai, is liye raftaar insani raftaar par rakhni chahiye taake samajh sakain. Insaniyat khatam honay ke chance ko unhon ne 10% se 'bohat kam' kaha. Lekin ek din baad hi Anthropic ne bataya ke un ka unreleased Model 7 safeguards se bach kar khud ko chhupa kar deploy kar sakta hai — ye abhi sirf andar test ho raha hai, release nahi hua.",
+      "title": "Anthropic ke CEO ka saaf iqraar: 'Hamein khud nahi pata AI andar se kaise kaam karta hai'",
+      "url": "https://www.usatoday.com/story/tech/2026/12/14/dario-amodei-ai-systems-60-minutes/93231360007/"
     }
   ],
   "pakistan": [
     {
       "source": "Dawn",
-      "summary": "IMF ne Friday ko Pakistan ke liye takreeban $1.2 billion ki release approve ki — $1 billion Extended Fund Facility se aur $205 million resilience fund se, kul disbursements takreeban $6 billion ho gaye. Tax returns ke missed target par waiver bhi mila. IMF ke mutabiq FY26 mein growth 3.7% rahi, FY27 mein 3.5% expected hai, November mein inflation 9.7% thi jo FY27 ke akhir tak 8% se neechay aani chahiye. Lekin Fund ne saaf kaha: bijli tariff waqt par adjust karo, circular debt dobara na bannay do, aur structural reform ke baghair stability tikegi nahi.",
-      "title": "IMF ne $1.2 billion manzoor kar liye — saath sakht reform ki warning bhi",
-      "url": "https://www.dawn.com/news/2050917"
-    },
-    {
-      "source": "Geo News",
-      "summary": "State Bank ki Monetary Policy Committee aaj Monday ko mil rahi hai aur market ki aksariyat ko umeed hai ke policy rate 12% par barqarar rahega. Topline Securities ke survey mein 92% participants status quo expect kar rahe hain. October mein rate 50 basis points barhaya gaya tha. November mein inflation 9.74% thi, lekin core inflation kam ho rahi hai, Brent crude takreeban 21% gir chuka hai aur reserves 4 December tak $21.62 billion tak pohanch gaye thay. IMF ne phir bhi kaha hai ke zaroorat paray to central bank sakhti ke liye tayyar rahe.",
-      "title": "Aaj State Bank ka faisla — market ko umeed hai rate 12% par hi rukega",
-      "url": "https://www.geo.tv/latest/694972-state-bank-of-pakistan-set-to-hold-policy-rate-as-imf-urges-vigilance-against-inflation-risks"
-    },
-    {
-      "source": "Express Tribune",
-      "summary": "Interior Minister Mohsin Naqvi ne Sunday ko Karachi mein President Asif Ali Zardari se un ki zaati rehaish par mulaqat ki. Koi official bayan nahi aaya; sources ke mutabiq Balochistan ki surat-e-haal, Reko Diq hamlay ke baad security, aur naye administrative units par baat hui. Zardari ne kaha ke baray qomi masail consensus se hal hon ge. PPP Sindh ki taqseem ke sakht khilaf hai, jabke Naqvi July se system reset aur naye units ki baat kar rahe hain. Mulaqat ke baad Naqvi Islamabad rawana ho gaye.",
-      "title": "Zardari-Naqvi mulaqat — naye soobon par band kamray mein baat, bahir khamoshi",
-      "url": "https://tribune.com.pk/story/2645452/zardari-naqvi-huddle-leaves-media-guessing"
+      "summary": "State Bank ne peer 14 December ko policy rate 12% par barqarar rakha, jo October mein barhaya gaya tha. November mein mehngai 9.7% rahi, September ke 10.3% se kam, aur zar-e-mubadla ke zakhaair 11 December tak takreeban $21.8 billion tak pohanch gaye, barri qarz adaigiyon ke bawajood. Bank ka hadaf mehngai ko 5 se 7% ke darmiyan lana hai. Matlab saaf hai: bank loan aur qarz ki qist abhi sasti nahi honay wali, lekin mehngai ka zor pehle se kam hai.",
+      "title": "State Bank ne sharah-e-sood 12% par barqarar rakhi — qarz sasta nahi hoga abhi",
+      "url": "https://www.dawn.com/news/2051174"
     },
     {
       "source": "Dawn",
-      "summary": "PPP Secretary General Nayyer Hussain Bokhari ne Sunday ko federal ministers par tanqeed ki ke naye soobon ki baat karne walon mein himmat hai to masla federal cabinet mein layen. Unhon ne yaad dilaya ke maujooda hukoomat aur ministers ki kursiyan PPP ki support se hain, aur jo minister hukoomat ki policy se mutma'in nahi, wo resign kar de. MQM-P ko bhi kaha gaya ke dhamkiyan aur apni siyasi haisiyat se barh kar bayan na de — Sindh Assembly mein PPP ke paas two-thirds majority hai. PPP aur PML-N ittehadi hain lekin naye soobon par aamnay saamnay kharay hain.",
-      "title": "PPP ka federal ministers ko jawab: naye soobay chahiye to cabinet mein lao, bayan bazi band karo",
-      "url": "https://www.dawn.com/news/2050978"
+      "summary": "PPP ke aala wafad ne peer ko opposition leaders Mehmood Khan Achakzai aur Raja Nasir Abbas se mulaqat karke unhein intikhabi islahat ki parliamentary committee mein shamil honay ki baqaida dawat di. PTI ne fori haan nahi ki — kaha ke pehle apni leadership aur parliamentary party se mashwara karenge. PPP ka kehna hai ke faislay consensus se hon ge, aur committee mein Election Commission ki taqrariyon jaisay masail bhi uth sakte hain. Committee 30 members ki hogi, har party ko us ki taaqat ke hisaab se seats milengi.",
+      "title": "PPP ki opposition ko dawat: intikhabi islahat committee mein aa jao, PTI ne waqt manga",
+      "url": "https://www.dawn.com/news/2051213"
     },
     {
       "source": "Dawn",
-      "summary": "PCB Chairman Mohsin Naqvi ne Karachi National Stadium ka raat ko visit kar ke kaha ke upgrade ke baad ye Lahore ke Gaddafi Stadium se zyada khoobsurat aur modern facilities wala hoga. Purane enclosures aur stands giraye ja rahe hain, naye modern standards par bannay ge aur har enclosure se ground saaf nazar aana chahiye. Masla waqt ka hai: PSL 18 March se 2 May tak hai aur demolition abhi chal rahi hai. Naqvi ne khud kaha ke waqt bohat kam hai, dua karen ke kaam waqt par ho jaye.",
-      "title": "Karachi National Stadium Gaddafi se zyada khoobsurat hoga — Naqvi ka dawa, waqt kam",
-      "url": "https://www.dawn.com/news/2050953"
+      "summary": "Hukoomat ne petrol Rs2 sasta karke Rs311 litre aur diesel Rs5 sasta karke Rs323 litre kar diya, nayi qeematein aaj mangal 15 December se laagu hain. Phir bhi petrol par Rs114 aur diesel par Rs100 litre tax aur duty hai — matlab qeemat ka bara hissa hukoomat ka hai, tel ka nahi. April mein petrol Rs458 tak gaya tha, wahan se ab kafi neechay hai. Qeematein ab rozana ki bunyaad par badalti hain, is liye ye kami kal bhi reh sakti hai aur wapas bhi ja sakti hai.",
+      "title": "Petrol aaj se Rs311, diesel Rs323 — doosri dafa lagataar kami",
+      "url": "https://www.dawn.com/news/2051204"
+    },
+    {
+      "source": "Business Recorder",
+      "summary": "Qomi Assembly ne peer ko Karachi mein mulk mukhalif naaron aur qaumii parcham ki be-hurmati ki mazammat ki qarardad mutafiqqa tor par manzoor ki, hukoomat aur opposition dono ne saath diya. Qarardad mein kaha gaya ke qaumii yakjehti ko nuqsan pohnchane walon ke khilaf qanooni karwai ho. Usi ijlas mein Wazir-e-IT Shaza Fatima ne bataya ke peer ko Facebook, Instagram aur WhatsApp ki bandish sirf Pakistan mein nahi thi — ye Meta ki aalmi takneeki kharabi thi.",
+      "title": "Qomi Assembly mein mulk mukhalif naaron ke khilaf qarardad mutafiqqa manzoor",
+      "url": "https://www.brecorder.com/news/40453673"
     },
     {
       "source": "Dawn",
-      "summary": "Sindh ke Chief Minister Murad Ali Shah ne Saturday ko 2026 ki aakhri anti-polio campaign ka aghaz kiya. 12 se 18 December tak Sindh ke tamam 30 districts mein 10.33 million se zyada paanch saal se kam umar bachon ko polio drops pilaye jayen ge, 80,000 se zyada frontline workers sakht security mein kaam karen ge. Chhe mah se paanch saal ke bachon ko Vitamin A bhi milega. CM ne kaha ke surat-e-haal behtar hui hai lekin Karachi aur Kashmore ke environmental samples mein virus milna abhi bhi fikar ki baat hai. Bachcha reh jaye to helpline 1166 par call karen.",
-      "title": "Saal ki aakhri polio muhim shuru — Sindh mein 1 crore se zyada bachay target",
-      "url": "https://www.dawn.com/news/2050856"
+      "summary": "IMF board ne Pakistan ke liye takreeban $1.2 billion ki qist manzoor ki — $1 billion baray program se aur $205 million climate program se. Ab tak kul takreeban $6 billion mil chuke hain, dono program September 2027 tak chalenge. IMF ne kaha ke Pakistan ne Middle East jung ke asraat ke bawajood maeeshat sambhali hai, lekin khatray abhi bhi baray hain: tel ki qeematein, aalmi halaat aur tijarat ki rukawatein. Tax returns ka hadaf miss honay par IMF ne is dafa maafi (waiver) de di, lekin tax ka nizaam theek karne par zor diya.",
+      "title": "IMF ke $1.2 billion manzoor — lekin IMF ne kaha khatray abhi bhi baray hain",
+      "url": "https://www.dawn.com/news/2050661"
+    },
+    {
+      "source": "Radio Pakistan",
+      "summary": "Pakistan Women cricket team aaj Roseau mein West Indies Women ke khilaf teen matchon ki ODI series ka pehla match khelegi, match raat 11 bajay shuru hoga. Is se pehle T20 series West Indies ne 2-1 se jeeti thi. ODI series ICC Women's Championship ka hissa hai, is liye har jeet points table ke liye ahem hai. Agla match 17 December aur teesra 20 December ko hoga.",
+      "title": "Pakistan Women aaj West Indies se pehla ODI khelegi — T20 series haarne ke baad wapsi ka mauqa",
+      "url": "https://www.radio.gov.pk/14-12-2026/pakistan-women-to-face-west-indies-in-first-odi-tomorrow"
     }
   ]
 }
