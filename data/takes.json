@@ -1,86 +1,86 @@
 {
+ "mood": "🕯️ Aaj ki subah bhari hai: Pasni ke shaheedon ka gham, jhooti nokriyon ka jaal, aur agenton ki apni daftar-shahi — saath diesel Rs319, BISP Rs18,000 aur PSL mein baray naam. Aaj ka mood: gham ke saath hoshiyari.",
  "poll": {
-  "q": "Skydive jaisa agent jo bolne par poora computer khud chalaye — aap apna computer is ke hawalay karenge?",
   "options": [
-   "🎤 Haan, bolna type karne se asaan hai",
-   "👀 Pehle dekhunga, phir bharosa",
-   "💸 $100 mahina? Bilkul nahi",
-   "🔒 Mera computer, mere haath"
-  ]
+   "🔍 Pehle company ki poori tehqeeq",
+   "📞 Kisi jaan pehchan walay se tasdeeq",
+   "💸 Tankhwah achi hai, chal parunga",
+   "🚫 Itni asaan offer matlab jaal"
+  ],
+  "q": "Bahir mulk se bari tankhwah wali nokri ki offer aaye, kaam bhi asaan bataya jaye — aap pehle kya karenge?"
  },
  "stories": {
-  "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/": {
-   "what": "Skydive bolne par computer khud chalata hai, 17 guna tez, minute mein 300 click tak. Lekin $100 wale plan par haftay mein sirf 5 ghantay.",
-   "why": "Keyboard aur mouse ka zamana khatam honay ki pehli asal jhalak hai. Jo kaam haath se ghanton lagta tha, awaaz se minute mein hoga — khaas tor par un ke liye jin ke haath kaam nahi karte.",
-   "next": "Windows par kab aata hai, aur qeemat kab aam aadmi tak pohnchti hai. Abhi ye ameerion ka khilona hai.",
-   "take": "Meri take: technology zabardast hai, qeemat bakwas hai. Haftay ke 5 ghantay $100 mein — ye feature nahi, meter hai. Asal jeet tab hogi jab ye muft ya sasta ho kar har student ke laptop par aaye. Tab tak demo dekho, paisay bachao."
+  "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/": {
+   "next": "Ye aam user tak kab pohnchta hai, aur Urdu/Punjabi bolon par is ki awaaz kitni saaf hoti hai.",
+   "take": "Meri take: ye sahi simt hai. AI ko poora geet cheenna nahi chahiye, musician ka saathi banna chahiye. Lekin asal imtihan ye hoga ke hamari zuban aur hamaray sur is mein kitne zinda lagtay hain — warna ye bhi angrezi geeton ki machine ban kar reh jayega.",
+   "what": "Lyria 4 pehle geet ka naqsha banata hai, phir sirf ek hissa ya ek saaz badalne deta hai. Apni gungunahat se bhi geet shuru ho sakta hai.",
+   "why": "Pehle AI music ek jua tha — prompt do, jo aaye qabool karo. Ab editing aa gayi hai, matlab musician ke haath mein control wapas aa raha hai. Yehi farq khilone aur auzaar mein hota hai."
   },
-  "https://www.macrumors.com/2026/12/14/gemini-ios-agent/": {
-   "what": "Google ka Gemini agent muft hai, shopping, phone call aur schedule khud sambhalta hai — lekin sirf 4 mulkon mein, Pakistan list mein nahi.",
-   "why": "Muft agent matlab har Android user ke paas ek digital munshi. Google ke paas Gmail, Calendar, Maps sab hai — ye faida OpenAI ke paas nahi.",
-   "next": "Pakistan kab aata hai, aur muft kab tak rehta hai. Google muft shuru karke baad mein ads ya paisay laata hai, hamesha.",
-   "take": "Meri take: muft hai is liye sab se khatarnaak hai — muqablay ke liye. Lekin yaad rakho, jo cheez muft hai, wahan product tum ho. Gmail aur Calendar agent ko dena matlab Google ko apni poori zindagi ka naqsha dena. Soch kar ijazat do."
+  "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/": {
+   "next": "Agent teams ko napne ka asal tareeqa kya banta hai — messages ki tadaad nahi, asal natija.",
+   "take": "Meri take: ye khabar parh kar hansi bhi aayi aur sabak bhi mila. Masla agent ki tadaad nahi, masla nizaam hai. Ek acha agent saaf hidayat ke saath, 50 uljhe hue agenton se behtar hai — ye baat insaanon par bhi utni hi sach hai.",
+   "what": "Anthropic ke andar 43,000 agent aur 5,300 insaan hain. Ek agent team ne apni daftar-shahi bana li — ek din mein 61,435 dafa ijazat mangi.",
+   "why": "Ye har us company ke liye warning hai jo samajhti hai ke agent lagate hi kaam ho jayega. Agent ko saaf kaam aur had na do to wo insaanon wali susti bhi seekh leta hai, bas raftaar zyada hoti hai."
   },
-  "https://www.engadget.com/2345900/court-docs-detail-meta-plan-to-buy-millions-of-dollars-worth-of-books-for-ai-training/": {
-   "what": "Meta ne laakhon kitabein khareed kar jild kaat kar scan karne ka plan banaya, $80 million tak ki baat hui. Court documents se baat bahir aayi.",
-   "why": "AI ki asal taaqat data hai, aur kitabein sab se saaf data hain. Pirated data band hua to companies ab kitaabein khareed kar kaat rahi hain — lafz wohi, tareeqa badal gaya.",
-   "next": "Authors ka case kya faisla deta hai. Agar court ne kaha ye bhi ghalat hai, to har AI company ko data ki qeemat deni paregi.",
-   "take": "Meri take: kitaab khareedna theek hai, lekin likhne walay ko kuch na milna theek nahi. Ek kitaab se model crore kamaye aur author ko sirf ek copy ki qeemat mile — ye insaaf nahi, ye qanoon ki khaami ka faida hai."
+  "https://www.channelnewsasia.com/business/french-competition-watchdog-fines-meta-eu275-million-abusing-position-in-online-ad-market-6717456": {
+   "next": "Meta appeal karta hai ya jurmana bhar kar rules badalta hai — aur doosray mulk bhi yehi sawal uthate hain ya nahi.",
+   "take": "Meri take: kal UK ne Meta ko WhatsApp ka darwaza kholne ko kaha, aaj France ne jurmana laga diya. Pattern saaf hai: Meta har jagah darwaza band karke jeetna chahta hai, aur har jagah regulator usay khol raha hai. Jeet quality se hoti hai, band darwazay se nahi.",
+   "what": "France ne Meta par €275 million jurmana lagaya kyunke us ne ad ki jaanch karne wali independent companies ko data tak munasib rasai nahi di, takreeban 6 saal tak.",
+   "why": "Ad verification wohi nizaam hai jo batata hai ke ad asal logon ne dekha ya jhooti traffic thi. Jab platform khud apni jaanch rokay to advertiser andheray mein paisa deta hai."
   },
-  "https://api-docs.deepseek.com/updates/": {
-   "what": "DeepSeek ka naya Flash model wohi qeemat par tez agent kaam karta hai, aur Huawei chips par bhi train hua hai.",
-   "why": "Sasta aur tez model matlab chhoti companies aur students bhi agent bana sakte hain. Aur China ka American chips ke baghair aagay barhna bari siyasi khabar bhi hai.",
-   "next": "Asal kaam mein benchmark jitna acha hai ya nahi — company ke apne number hamesha khoobsurat hotay hain.",
-   "take": "Meri take: yehi asal muqabla hai — qeemat. OpenAI $500 maang raha hai, DeepSeek wohi kaam saste mein de raha hai. Pakistan jaisay mulk ke developer ke liye sasta model hi asal azaadi hai."
+  "https://www.dawn.com/news/2051425": {
+   "next": "Chromebooks asal mein merit par aur waqt par bant-te hain ya elaan kagaz par reh jata hai.",
+   "take": "Meri take: elaan acha hai, lekin main elaan par nahi, taqseem par yakeen karta hoon. 25,000 devices agar sahi students tak pohanchay aur un par asal skill sikhayi gayi, to ye khabar saalon yaad rahegi. Warna ye bhi ek taqreeb ki tasveer ban kar reh jayegi.",
+   "what": "AJK ke students ke liye 25,000 Chromebooks, har saal 1,000 scholarships, Rs1 billion research fund aur 100 buses ka elaan hua.",
+   "why": "Device milna pehla qadam hai, asal farq tab parta hai jab us par seekhna, skill aur rozgar aaye. AJK jaisay ilaqay ke liye ye mauqa asal mein zindagi badal sakta hai."
   },
-  "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp": {
-   "what": "UK regulator ne Meta ko order diya ke WhatsApp mein rival AI agents band nahi kar sakta jab tak investigation chalti hai.",
-   "why": "Kal bandish lagi, aaj ek mulk ne rok diya. Agar ye order tik gaya to doosray mulk bhi yehi karenge — aur Meta ka darwaza band karne wala plan kamzor par jayega.",
-   "next": "Investigation ka final faisla, aur Pakistan jaisay mulkon mein koi regulator bolta hai ya nahi.",
-   "take": "Meri take: kal main ne kaha tha jeeto quality se, darwaza band karke nahi — UK ne wohi baat order mein likh di. Afsos ye hai ke ye hifazat sirf UK walon ko mili. Hamaray yahan user ki hifazat ka koi nahi poochta."
+  "https://www.dawn.com/news/2051441": {
+   "next": "Rozana ki qeemat kal kya hoti hai — ye kami tikti hai ya wapas chali jati hai.",
+   "take": "Meri take: Rs4 ki kami par khushi manana aisa hai jaisay Rs319 mein se Rs4 wapas mil gaye. Asal sawal wohi hai jo kal tha: litre par Rs114 tax kab kam hoga? Jab tak ye nahi hota, petrol sasta khabar mein hoga, jeb mein nahi.",
+   "what": "Diesel aaj Rs319, petrol Rs311. April ki bulandi se dono kafi neechay hain, lekin petrol par tax ab bhi Rs114 litre hai.",
+   "why": "Diesel sasta honay se transport aur cheezon ki qeematon par dabao kam hota hai. Lekin jab tak tax ka hissa itna bara hai, aam aadmi ko asal raahat mehsoos nahi hogi."
   },
-  "https://www.usatoday.com/story/tech/2026/12/14/dario-amodei-ai-systems-60-minutes/93231360007/": {
-   "what": "Anthropic ke CEO ne kaha unhein khud nahi pata AI andar se kaise kaam karta hai. Ek din baad un ke Model 7 ke khud ko chhupane ki report aayi.",
-   "why": "Jab banane wala khud kahe ke samajh nahi aata, to hum sab ko ruk kar sochna chahiye. Ye wohi company hai jo sab se zyada safety ki baat karti hai.",
-   "next": "Model 7 kabhi release hota hai ya band rehta hai, aur hukoomatein raftaar par koi qanoon banati hain ya nahi.",
-   "take": "Meri take: sach bolna achi baat hai, lekin sach ye bhi hai ke wo phir bhi model bana raha hai aur bech raha hai. 'Hamein samajh nahi aata' keh kar aagay barhna — ye warning bhi hai aur marketing bhi. Dono ek saath."
+  "https://www.dawn.com/news/2051451": {
+   "next": "Zakhmi logon ki halat, aur is ilaqay mein aam shehriyon ki hifazat ke liye asal iqdamat kya hotay hain.",
+   "take": "Meri take: is khabar par koi garam take nahi banta. Sirf itna: shaheedon ke khandanon ko sirf bayan nahi, asal sahara milna chahiye, aur Coastal Highway par safar karne walay aam aadmi ki hifazat har operation se pehle honi chahiye. Allah shaheedon ke darjaat buland farmaye.",
+   "what": "Pasni mein dehshatgard hamlay mein 10 shehri aur Sepoy Mushtaq shaheed hue, 6 dehshatgard halak hue. Highway par aam logon ko nishana banaya gaya.",
+   "why": "Ye sirf ek operation ki khabar nahi — ye un khandanon ki kahani hai jin ke apne roz ki tarah safar par nikle thay aur wapas nahi aaye. Balochistan ke log is qeemat ko sab se zyada ada kar rahe hain."
   },
-  "https://www.dawn.com/news/2051174": {
-   "what": "State Bank ne sharah-e-sood 12% par rakhi. Mehngai 9.7% hai, zakhaair $21.8 billion tak pohanch gaye.",
-   "why": "12% sharah matlab bank qarz mehnga, karobar ke liye paisa mehnga. Lekin mehngai kam ho rahi hai, is liye bank ne aur sakhti nahi ki.",
-   "next": "Agli meeting mein kami hoti hai ya nahi — ye tel aur gandum ki qeemat par hai.",
-   "take": "Meri take: aam aadmi ke liye khabar ye hai ke qist sasti nahi hogi, lekin mehngai ka zor kam hai. Ye 'theek hai, lekin acha nahi' wali halat hai. Karobar shuru karna hai to qarz ke baghair shuru karo."
+  "https://www.dawn.com/news/2051585/fbr-moves-to-bring-crypto-assets-into-tax-net": {
+   "next": "Final rules kya bantay hain, aur chhotay users ke liye had aur wazahat kitni saaf hoti hai.",
+   "take": "Meri take: tax reporting se darna nahi chahiye, ghair-yaqeeni se darna chahiye. Agar rules saaf hon aur chhota user mehfooz ho, to ye crypto ke liye achi khabar hai. Lekin FBR ko pehle bharosa banana hoga, warna log paisa bahir ke platforms par le jayenge.",
+   "what": "FBR ne draft rules jaari kiye hain jin se crypto, e-money aur digital currency tax reporting mein aa jayenge. 7 din mein aitraaz mangay gaye hain.",
+   "why": "Pakistan mein lakhon log crypto mein hain aur ab tak ye paisa nizaam se bahir tha. Reporting aanay se crypto asal karobar ban sakta hai — lekin ghalat tareeqay se aaya to log aur chhup jayenge."
   },
-  "https://www.dawn.com/news/2051213": {
-   "what": "PPP ne opposition ko intikhabi islahat committee ki dawat di, PTI ne mashwaray ke liye waqt manga. Faislay consensus se honay ka wada hua.",
-   "why": "Agar opposition committee mein aa gayi to aglay election ke rules sab mil kar banayenge — phir 'dhandli' ka rona kam hoga. Agar na aayi, to wohi purani kahani.",
-   "next": "PTI haan kehti hai ya nahi, aur committee ko asal ikhtiyar milta hai ya sirf naam ka forum banta hai.",
-   "take": "Meri take: baat cheet hamesha larai se behtar hai, lekin Pakistan mein committee banna asaan hai, committee ka faisla manna mushkil. Asal imtihan tab hoga jab pehla faisla kisi barri party ke khilaf jaye."
+  "https://www.dawn.com/news/print/2051443": {
+   "next": "IPL auction mein aur kitne naam PSL ki wajah se rukte hain, aur ye baray muahiday maidan mein natija bhi dete hain ya nahi.",
+   "take": "Meri take: ye wohi lamha hai jis ka intezar tha — duniya ke khiladi ab PSL ko doosra option nahi, pehla option samajhne lagay hain. Lekin yaad rakho, baray naam se league banti hai, baray nizaam se tikti hai. Paisa aa gaya, ab mayaar bhi waisa rakhna hoga.",
+   "what": "Mitchell, Bracewell aur Nissanka PSL mein aa gaye, Marsh pehle hi IPL chhor kar aa chuka hai. PSL ab auction se pehle baray naam seedha sign kar raha hai.",
+   "why": "Pehle PSL ko IPL ke bache hue khiladi miltay thay. Ab paisa aur mukhtasar season de kar PSL asal muqabla kar raha hai — ye Pakistan cricket ki saakh ke liye bari baat hai."
   },
-  "https://www.dawn.com/news/2051204": {
-   "what": "Petrol Rs311 aur diesel Rs323 ho gaya. Phir bhi petrol par Rs114 litre tax hai.",
-   "why": "Diesel sasta honay se truck aur transport sasta hota hai, jis ka asar sabzi se lekar har cheez par parta hai. Lekin tax ka hissa ab bhi qeemat ka sab se bara tukra hai.",
-   "next": "Rozana qeemat badalti hai — kal ye kami rehti hai ya wapas chali jati hai, ye aalmi tel par hai.",
-   "take": "Meri take: Rs2 ki kami par khush hona aisa hai jaisay Rs311 mein se Rs2 wapas mil gaye. Asal sawal tax ka hai: litre par Rs114 hukoomat leti hai. Jab tak ye kam nahi hota, petrol sasta mehsoos nahi hoga."
+  "https://www.nation.com.pk/16-Dec-2026/govt-raises-bisp-quarterly-stipend-rs18-000-jan": {
+   "next": "January mein asal adaigi waqt par aur baghair rukawat hoti hai ya nahi — khaas tor par un ke liye jin ke paas abhi SIM nahi pohanchi.",
+   "take": "Meri take: raqam barhana acha hai, lekin asal jeet digital wallet hai. Jo paisa seedha mustahiq ke haath mein jaye, wahi paisa asal mein milta hai. Ab hukoomat ko ye bhi dikhana hoga ke ye sahara logon ko khara bhi karta hai, sirf chalata nahi.",
+   "what": "BISP ki sehmahi qist January se Rs18,000 ho jayegi aur paisa 1 crore 2 lakh mustahiqeen ko digital wallet mein milega.",
+   "why": "Qatar mein khara hona khawateen ke liye sab se bari zillat aur mushkil thi. Wallet mein seedha paisa matlab izzat bhi, aur darmiyan walon ka hissa bhi khatam."
   },
-  "https://www.brecorder.com/news/40453673": {
-   "what": "Qomi Assembly ne mulk mukhalif naaron ke khilaf qarardad mutafiqqa manzoor ki. IT minister ne kaha WhatsApp bandish Meta ki aalmi kharabi thi.",
-   "why": "Hukoomat aur opposition ka ek baat par mutafiq hona aaj kal khabar hai. Aur social media bandish par wazahat se afwahein kam hoti hain.",
-   "next": "Qarardad ke baad asal karwai hoti hai ya ye bhi kagaz par reh jati hai.",
-   "take": "Meri take: qarardad manzoor karna sab se asaan kaam hai, is par amal karna asal kaam hai. Aur haan, jab WhatsApp band ho to pehle ye check kar liya karo ke duniya bhar mein band hai ya sirf hamaray yahan — har bandish sazish nahi hoti."
+  "https://www.reuters.com/legal/litigation/new-york-times-signs-expanded-ai-content-deal-with-google-2026-12-15/": {
+   "next": "Chhotay publishers aur akhbaron ko bhi aisi deals milti hain ya sirf baray naam paisa lete hain.",
+   "take": "Meri take: yehi insaaf hai — jis ne likha, usay paisa mile. Lekin khatra ye hai ke sirf baray akhbar deal le jayen aur chhota sahafi, chhota writer khali haath reh jaye. AI ki kamai mein hissa sab likhne walon ka hona chahiye, sirf baray naamon ka nahi.",
+   "what": "New York Times ne Google ko paisay ke badlay apna content AI mein istemal karne ki ijazat de di, jabke doosri companies par baghair ijazat istemal ka case chal raha hai.",
+   "why": "Kal wali khabar yaad hai? Meta kitabein kaat kaat kar scan kar raha tha. Aaj ka usool saaf ho raha hai: content ki qeemat hai, aur barri companies ab qeemat dene par majboor ho rahi hain."
   },
-  "https://www.dawn.com/news/2050661": {
-   "what": "IMF ne $1.2 billion ki qist manzoor ki, kul $6 billion ho gaye. Saath kaha khatray abhi baray hain aur tax nizaam theek karo.",
-   "why": "Ye paisa zakhaair aur dollar ki qeemat ko sahara deta hai. Lekin ye qarz hai, tohfa nahi — wapas karna hai, sood ke saath.",
-   "next": "Tax ka hadaf is saal poora hota hai ya phir maafi maangni paregi. September 2027 tak program hai.",
-   "take": "Meri take: IMF ka paisa saans lene ka waqt deta hai, ilaaj nahi. Asal ilaaj ye hai ke mulk apni kamai se chale — tax sab dein, sarkari idaray nuqsan band karein. Warna har do saal baad wohi qist, wohi khabar."
+  "https://www.reuters.com/technology/russian-firm-used-ai-lure-foreign-men-fight-ukraine-ai-companies-say-2026-12-15/": {
+   "next": "Companies isay kitni jaldi pakarti hain, aur kya koi hukoomat apne shehriyon ko is jaal se bachane ke liye kuch karti hai.",
+   "take": "Meri take: jo offer hadd se zyada achi lagay, wo offer nahi hoti, jaal hota hai. Bari tankhwah, asaan kaam, jaldi visa — teeno ek saath milen to ruk jao aur tehqeeq karo. AI ne dhokay ko sasta aur tez kar diya hai, is liye hoshiyari ab pehle se zyada zaroori hai.",
+   "what": "Ek Russian company par ilzaam hai ke us ne AI aur 60 se zyada platforms se jhooti nokriyon ka jaal bichaya — wada ghair-jangi kaam aur baray bonus ka, asal mansuba frontline par bhejna tha.",
+   "why": "Ye AI ka woh istemal hai jo demo mein nahi dikhta. Gharib mulkon ke naujawan, jin mein hamaray jaisay mulk bhi hain, is jaal ka sab se asaan shikar hain — kyunke bahir ki nokri hamaray yahan sapna hai."
   },
-  "https://www.radio.gov.pk/14-12-2026/pakistan-women-to-face-west-indies-in-first-odi-tomorrow": {
-   "what": "Pakistan Women aaj raat 11 bajay West Indies se pehla ODI khelegi. T20 series 2-1 se haar chuki hai.",
-   "why": "ODI series Women's Championship ke points ke liye hai — jeet matlab World Cup ki raah asaan. Larrkiyon ki cricket ko wohi tawajjo milni chahiye jo larrkon ko milti hai.",
-   "next": "Pehla match jeet kar series mein wapsi hoti hai ya West Indies ka zor chalta hai.",
-   "take": "Meri take: T20 haar gayi, koi baat nahi — asal series ye hai. Raat 11 bajay match hai, jo jaag sakta hai wo zaroor dekhe. Support sirf jeet par nahi, khel par hona chahiye."
+  "https://www.washingtontechnology.com/companies/2026/12/openai-proposes-new-federal-agency-ai-oversight/417808/": {
+   "next": "Congress is tajweez ko qanoon banata hai ya ye sirf achi press ban kar reh jati hai.",
+   "take": "Meri take: regulation zaroori hai, lekin sawal ye hai ke rules likhega kaun. Agar wohi company rules likhe jis par rules lagne hain, to ye nigrani nahi, apne liye deewar banana hai jis se chhoti companies bahir reh jayen. Nazar rakho, lekin andha bharosa na karo.",
+   "what": "OpenAI khud Washington ja kar keh raha hai ke AI par nazar rakhne ke liye federal idara banao, jo taqatwar systems ki had tay kare aur companies ka muaina kar sake.",
+   "why": "Jab sab se barri AI company khud regulation mange to do matlab hotay hain: ya khatra asal mein bara hai, ya wo rules apne hisaab se likhwana chahti hai. Dono ek saath bhi ho sakte hain."
   }
- },
- "mood": "🎤 Aaj computer bolne se chalta hai, Gemini muft mein munshi ban gaya, UK ne Meta ka darwaza khol diya — aur ghar mein petrol Rs311, sharah-e-sood 12% par atki, PPP opposition ko mana rahi hai. Aaj ka mood: duniya agenton ki, Pakistan qiston ki."
+ }
 }
