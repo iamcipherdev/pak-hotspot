@@ -1,79 +1,79 @@
 {
-  "updated_at": "2026-12-17T07:00:40+05:00",
+  "updated_at": "2026-12-18T07:01:30+05:00",
   "tech": [
     {
-      "title": "Paanch Amreeki riyasaton ne AI giants par muqadma kar diya: pehle safety sabit karo, phir model nikalo",
-      "summary": "Kentucky, New Mexico, New Hampshire, Louisiana aur Rhode Island ke attorneys general ne mangal ko Rhode Island ki federal adalat mein OpenAI, Anthropic, Google, Meta, SpaceX aur Chinese rivals Alibaba aur DeepSeek samait barri AI companies par muqadma kar diya. Paisay nahi mangay gaye — mutalba hai ke adalat high-risk AI models ki training aur release us waqt tak rokay jab tak azad nigrani walay ye na keh dein ke system maqool had tak mehfooz hai. Shikayat mein AI ka hacking karna, dhoka dena aur pandemic walay jaraseem banane par mashwara dena misalon ke tor par diya gaya, aur companies ke apne rehnumaon ki warnings bhi quote ki gayin. Sab se sakht jumla ye tha ke companies ko lagta hai AI qayamat se buri sirf ek cheez hai: rival ka pehle usay shuru kar dena. Ye muqadma us waqt aya hai jab President Trump ne G20 mein aalmi AI nigrani ko rad kiya tha.",
-      "url": "https://www.reuters.com/legal/litigation/five-us-states-sue-american-chinese-ai-giants-demand-independent-safety-2026-12-16/",
-      "source": "Reuters"
+      "source": "Nature",
+      "summary": "Nature ke mutabiq Anthropic ne 17 December ko sainkadon biological 'conjectures' jaari kiye — ye woh andazay hain jo hazaron Claude agents ne public genomic aur protein-structure data khangaal kar nikale. Company kehti hai ye sirf khayal nahi, computational saboot ke saath hain, lekin abhi kisi zinda jism mein confirm nahi hue; chand ek ke biochemical test zaroor hue hain. Misalon mein naye CRISPR-jaisay gene editors, insani dimagh ka ek nazar-andaz gene, shark ki soonghne ki taqat ke peeche chhupi receptors, aur protein banane ke woh codes shamil hain jo aam teen ke bajaye aath ya solah DNA letters mein parhe ja sakte hain. Bahir ke researchers ko inhein test karne ke liye kul $100 million tak ke grants diye jayenge, aur nakam natijay bhi public karne ki targheeb di gayi hai. Tanqeed bhi hai: kuch scientists kehte hain asal mushkil khayal nahi, usay ilm mein badalna hai — aur woh mehnat university labs par par rahi hai.",
+      "title": "Anthropic ke Claude ne biology ke sainkadon raaz dhoonday, test karne ke liye $100 million bhi rakhe",
+      "url": "https://www.nature.com/articles/d41586-026-04156-y"
     },
     {
-      "title": "Google $1 billion dega aur schools ko AI Mode band karne ka option bhi — FTC se samjhota",
-      "summary": "Reuters ko ek FTC official ne bataya ke Google ne Amreeki Federal Trade Commission ke ilzamat khatam karne ke liye $1 billion dene aur walidain aur schools ko baghair AI Mode ke search istemal karne dene par ittefaq kar liya hai. Masla ye tha ke Google ne school accounts par AI tools default band karne ka elan to kiya, lekin search ke andar ghusa hua AI chatbot band karne ka koi tareeqa nahi diya tha. Samjhotay ke tehat Google ko web search mode dena hoga jis mein AI features nahi hongay, aur walidain Gemini bhi disable kar sakenge. Matlab saaf hai: AI har jagah thoonsna ab muft nahi raha, band karne ka button bhi dena parega.",
-      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-      "source": "Reuters"
+      "source": "Audiotale",
+      "summary": "French lab Mistral AI ne 17 December ko Mistral 5 Flash aur Nano ke previews jaari kiye, jo Nvidia ke saath mil kar pretrain kiye gaye hain aur Hugging Face se download ho sakte hain. Flash 422 billion parameters ka hai (24 billion active), Nano 95 billion ka (6.7 billion active) aur ek hi H100 ya H200 GPU par chal sakta hai. Dono ka context window 10 lakh tokens hai, text aur image dono lete hain. Artificial Analysis ke index par Flash ko China se bahir ka sab se behtar open-weight model qarar diya gaya, DeepSeek ke taaza model ke bilkul qareeb. API qeemat bhi kam hai: Flash $0.21 input aur $0.60 output fi million tokens, Nano us ka aadha. Lekin licence seedha open source nahi — model-as-a-service karne walon aur $1 billion se zyada revenue wali companies ko alag commercial licence lena hoga. Dono abhi preview hain, final version ki tareekh nahi di gayi.",
+      "title": "Mistral 5 aa gaya: Europe ka open-weight model China ke barabar, Nano ek GPU par chalega",
+      "url": "https://audiotale.net/articles/mistral-5-flash-and-nano-open-weight-422b-and-95b-models-benchmarks-prices-and-l"
     },
     {
-      "title": "Anthropic Nvidia chips ke liye $17 billion udhaar ki baat-cheet mein — AI ki daur ab qarz par chal rahi hai",
-      "summary": "Channel NewsAsia ke mutabiq Anthropic Nvidia se chips khareedne ke liye takreeban $17 billion ki financing ki baat-cheet kar raha hai, Blackstone, Apollo Global Management aur Goldman Sachs ke saath. Ye Nvidia ke us $500 billion financing platform ki pehli deal ho sakti hai jo August mein chhe financial firms ke saath elan hua tha, aur Jensen Huang ke mutabiq Nvidia deals ka 25 feesad tak backstop kar sakta hai. Deal naye saal mein final honay ki umeed hai. Tasveer ka doosra rukh ye hai ke Anthropic pehle hi takreeban $895.4 billion ke mustaqbil ke commitments bata chuka hai, jin mein zyada tar computing aur AI infrastructure hai, aur October mein Broadcom chips ke liye $63 billion ka bandobast bhi ho chuka hai. Isi liye sarmaya-karon ko 'circular financing' ki fikar hai: supplier customer ko paisa de, customer usi se khareeday.",
-      "url": "https://www.channelnewsasia.com/business/anthropic-in-talks-17-billion-financing-buy-nvidia-chips-source-says-6721006",
-      "source": "Channel NewsAsia"
+      "source": "TechCrunch",
+      "summary": "Google ne apna pehla khaas cybersecurity frontier model Titanium jaari kar diya hai, lekin aam public ke liye nahi — sirf Fairwind Beacon ke manzoor-shuda partners, hukoomaton, red teams aur critical infrastructure chalane walon ke liye. Model saat qisam ke security kaam ke liye banaya gaya hai: kamzori dhoondna, exploit karna, penetration testing, patch lagana, malware ko ulta parhna, security operations ki madad aur AI red-teaming. Google ka dawa hai ke paanch bahir ke researchers ko 48 ghantay diye gaye to unhon ne internet ke 'critical systems' mein 100 se zyada zero-day kamzoriyan nikaal lein — woh khamiyan jo banane walon ko khud maloom nahi theen. Benchmarks par Google isay OpenAI ke GPT Astra aur Anthropic ke Claude Fable se aage batata hai, lekin ye number Google ke apne hain. Wajah saaf hai: hamla-awar ab agents se cyberattack automate kar rahe hain, to difa bhi usi raftaar ka chahiye.",
+      "title": "Google ka Titanium: 48 ghanton mein 100 se zyada zero-day kamzoriyan, lekin sirf chune hue muhafizon ke liye",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
     },
     {
-      "title": "Gemini 4 ne science mein asal kaam kar dikhaya: quantum proof, protein, 800 enzymes aur tez software",
-      "summary": "Google DeepMind ne 15 December ki post mein Gemini 4 ko Antigravity agent platform mein istemal karke kiye gaye science kaam ki misalein dein. Stanford ke physicist Patrick Hayden ne 3D passive quantum memory ka aisa model dhoonda jo garmi aur chhoti kharabiyon dono ke bawajood tikay, aur proof Lean 4 mein machine se check bhi karwaya — abhi preprint hai, peer review baaki hai. Protein wale kaam mein Gemini agents ne AlphaFold 3 ki ausat durusti 15 mushkil CASP17 targets par 0.66 se 0.84 tak barha di. 800 se zyada enzymes design karke lab mein test bhi kiye gaye. Aur sab se amli natija: science ke 10 sab se zyada istemal honay walay open-source simulation programs mein se 9 tez kar diye gaye, 63 pull requests maintainers ne merge kar liye, kuch kaam 54 feesad tak kam waqt mein honay laga. Muft research pilot mein 10,000 se zyada researchers shamil ho chukay hain.",
-      "url": "https://www.talkandroid.com/540861-gemini-4-science-antigravity-research/",
-      "source": "TalkAndroid"
+      "source": "TechCrunch",
+      "summary": "Amreeki insurance giant Allstate ne SEC filing mein maana ke us ke systems par woh hamlay hue jinhein company ab AI-driven cyberattacks samajhti hai. Mashkook sargarmi 18 November se shuru hui, company ko apni applications offline karni parein aur kuch systems ka access rokna para, jis se customers aur agents hafton pareshan rahe. Company kehti hai investigation jaari hai aur hamlay ka poora daira, noiyat aur asar abhi maloom nahi — ye bhi nahi bataya ke customers ka personal data gaya ya nahi. Phir bhi Allstate ka kehna hai ke maali asar 'material' nahi hoga, jabke agents ko $500 se $15,000 tak ki madad di ja rahi hai. CEO Tom Wilson ne customers ko khat mein AI ki munasib regulation ki himayat ka wada kiya. Ye akela waqia nahi: Athene, MetLife aur Principal bhi haal hi mein cyberattacks jhel chukay hain.",
+      "title": "Allstate ne maana: hafton ki bandish AI cyberattacks ki wajah se thi, data ka abhi tak pata nahi",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
     },
     {
-      "title": "OpenAI Foundation ke $200 million: TB aur nauzaida bachon ki maut ke khilaf AI research",
-      "summary": "OpenAI ko control karne wali non-profit ne mangal ko $200 million ke grants ka elan kiya — America, Britain aur South Africa ke researchers ke liye, TB aur nauzaida bachon ki amwaat par kaam karne ke liye. Sab se barri grant $77.2 million University of Cape Town ko TB vaccine ke liye mili, jis mein AI-designed candidates bhi shamil hain, aur $37.4 million Northwestern University ko khatray mein paray nauzaida bachon ki pehchan ke early-warning system ke liye. WHO ke mutabiq TB har saal das lakh se zyada jaanein leta hai halanke ye roki aur theek ki ja sakne wali bimari hai, aur takreeban 23 lakh bachay zindagi ke pehle mahinay mein mar jatay hain. Ek hissa Britain ki Simprints ko bhi gaya jo Ghana, Ethiopia, South Sudan aur Bangladesh mein 5 saal se chhotay bachon ke chehray ke scans se health record banayegi — privacy par sawal pehle se uthay hue hain.",
-      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/openai-foundation-commits-200-million-grants-fight-tb-newborn-deaths-2026-12-16/",
-      "source": "Reuters"
+      "source": "USA TODAY",
+      "summary": "Southern California police ne ek chori shuda big rig baramad kiya jis mein takreeban $200 million se zyada qeemat ke Nvidia AI chips thay. Fontana aur Ontario police ki task force ne 9 December ko chori shuda tractor-trailer ko freeway par roka aur 25 saala driver ko giraftar kiya. Taftish mein doosra chori shuda trailer Palmdale se mila aur ek aur shakhs bhi pakra gaya. Dono par grand theft ka ilzaam hai, dono ne jurm se inkaar kiya hai aur zamanat $100,000 rakhi gayi hai; police kehti hai mazeed mulawwis logon ki talaash jaari hai. Ye waqia batata hai ke AI chips ab sirf technology nahi, sona ban chukay hain — ek truck ki qeemat ek chhoti company ke barabar hai, is liye in ki hifazat bhi bank jaisi karni paregi.",
+      "title": "$200 million ke Nvidia chips chori, truck chase ke baad baramad — do giraftar",
+      "url": "https://www.usatoday.com/story/tech/news/2026/12/16/california-police-recover-stolen-nvidia-chips/93260766007/"
     },
     {
-      "title": "Character.AI ka anjaam: $24.7 million mein bik gaya, har mahina $8 million se zyada nuqsan tha",
-      "summary": "Amreeki bankruptcy judge ne mangal ko Character.AI ko apni app aur chatbot business $24.7 million mein bechne ki ijazat de di. Kharidar Smirks and Pangs hai, jo venture fund Octave ki backed nayi company hai. Ek doosra bidder Blackrand $40 million de raha tha lekin judge ne kaha us deal mein qanooni khatra aur takheer thi, kyunke Amreeki qanoon Americans ka personal data Chinese businesses ko bechne se rokta hai. Character.AI October mein bankruptcy mein gaya tha — muqadmay, regulatory nigrani, AI talent aur computing ki barri qeemat, aur mulazmeen ka chor jana, sab ek saath par gaya. Company har mahina $8 million se zyada kho rahi thi. Bachon ke accounts aur chat records sale mein shamil na hon, is par privacy watchdog ka kaam abhi baaki hai. Disney ke saath $20 million technology license ka faisla is haftay baad mein hoga.",
-      "url": "https://www.reuters.com/legal/government/characterai-gets-court-approval-sell-its-business-25-million-2026-12-16/",
-      "source": "Reuters"
+      "source": "Channel NewsAsia",
+      "summary": "New York Times ne elan kiya ke woh Google ko apna content us ke AI products aur services mein istemal karne dega, ek barhay hue licensing muahiday ke tehat. Raqam nahi batayi gayi. Google ke mutabiq October tak 400 se zyada publishers, CNN aur Axios samait, us ke News AI pilot mein shamil ho chukay thay jahan khabron ka content license karke AI features banaye jatay hain. Doosri taraf Times un companies ke khilaf qanooni ladai jaari rakhe hue hai jo baghair ijazat us ki khabrein model training mein istemal karti hain — is mahinay SpaceX ki subsidiary SpaceXSI par Grok ki training ke liye lakhon articles ke ghalat istemal ka muqadma bhi kiya gaya, aur Times apni APIs bhi band kar raha hai taake content mehfooz rahe. Matlab: ijazat se lo to deal, baghair ijazat lo to adalat.",
+      "title": "New York Times ne Google ko AI ke liye apni journalism de di — paisay par samjhota, muqadmay baaki ke khilaf jari",
+      "url": "https://www.channelnewsasia.com/business/new-york-times-signs-expanded-ai-content-deal-google-6718016"
     }
   ],
   "pakistan": [
     {
-      "title": "IMF ke $1.2 billion aa gaye, lekin warning bhi: taraqqi aabadi ki raftaar se peeche hai",
-      "summary": "State Bank ne tasdeeq ki ke IMF se $1.2 billion mil gaye hain, October ke staff-level muahiday ke baad. IMF ki Pakistan mission chief Iva Petrova ne mangal ko kaha ke 2023 se policy par qaim rehne se maashi istehkam wapas aya, Middle East jung ke jhatkay bhi sambhal liye gaye, sarkari qarz GDP ke 78.4 feesad se gir kar 69.7 feesad par aa gaya aur reserves September ke aakhir mein record $21.5 billion thay. Lekin saath sakht warning bhi di: taraqqi ab bhi itni kam hai ke naujawan aur tezi se barhti aabadi ka mayaar-e-zindagi uthaya ja sakay. Sehat aur taleem par kharch barhane, bijli ki distribution companies privatise karne aur power market kholne ki salah di gayi. IMF ke mutabiq khatray ab bhi baray hain — ilaqai kasheedgi, energy ki qeematein aur tijarat mein rukawat.",
-      "url": "https://www.dawn.com/news/2051682",
-      "source": "Dawn"
+      "source": "Dawn",
+      "summary": "Wazir-e-Aala Punjab Maryam Nawaz ne Lahore mein AI Vision 2029 taqreeb mein soobay bhar mein AI transformation emergency ka elan kiya jo December 2027 tak rahegi, aur 2027 ko Punjab mein AI ka saal qarar diya. Har wazeer, secretary aur department ko 30 din ke andar apne paanch sab se baray maslay pehchanne hain aur 90 din mein kam az kam ek pilot project chala kar report deni hai. Nigrani ke liye Office of AI ki sarbarahi mein 'AI war room' banega, aur January se sooba 'all-e-government mode' mein jayega — hukoomat shehri tak jayegi, shehri daftar nahi ayega. Unhon ne kaha Safe City cameras AI se jur rahe hain, facial recognition chal raha hai, drones Lahore mein police se pehle emergency par pohanchte hain, sarkari schools mein chhoti classes se AI parhai ja rahi hai aur zaraat mein beej, khaad aur bimari ki pehle pehchan ke liye AI data istemal ho raha hai. Saath ye dawa bhi kiya ke Bharat ne Pakistan ke behtar infrastructure ko tasleem kiya hai.",
+      "title": "Punjab mein 'AI emergency' December 2027 tak: har department ko 30 din mein 5 baray maslay, 90 din mein pilot",
+      "url": "https://www.dawn.com/news/2052045"
     },
     {
-      "title": "Petrol Rs5 sasta, diesel Rs4 — aaj petrol Rs306, diesel Rs315",
-      "summary": "Wafaqi hukumat ne mangal ko petrol ki qeemat Rs5 fi litre kam karke Rs306 kar di, pehle Rs311 tha, aur high-speed diesel Rs4 kam karke Rs315 kar diya. Ye qeematein 17 December tak ke liye hain. July se haftawar ki jagah rozana qeemat badalne ka nizaam chal raha hai, kyunke Iran ke saath America-Israel tanaza se aalmi tel market mein shadeed utar charhao hai. Hukumat ne refineries ko mahana Rs15 billion ka bojh uthane ko bhi kaha hai taake petrol aalmi qeemat se Rs15 neeche rahe, aur motorcycle, rickshaw aur 800cc tak ki car walon ke liye Rs100 fi litre subsidy bhi chal rahi hai jis se takreeban 1.18 crore log faida utha rahe hain. Saath bazaar raat 9 bajay band karne wali pabandiyan bhi jari hain.",
-      "url": "https://www.nation.com.pk/17-Dec-2026/govt-slashes-petrol-price-rs5-diesel-rs4-per-litre",
-      "source": "The Nation"
+      "source": "Dawn",
+      "summary": "Hukoomat ne jumeraat ko petrol Rs5 fi litre kam karke Rs301 aur diesel Re1 kam karke Rs314 kar diya; nayi qeematein aaj, 18 December, se laagu hain. Dawn ke mutabiq petrol par ab bhi Rs114 fi litre aur diesel par Rs100 fi litre tax aur duties hain. Refineries ke Rs15 billion bojh uthane wale bandobast se petrol ki qeemat mein Rs14.71 ki kami mumkin hui. Wazir-e-Azam ke fuel relief scheme ke baray mein 15 December ki meeting ko bataya gaya ke 2 crore se zyada logon ko Rs72 billion se zyada subsidy mil chuki hai; ye scheme motorcycle, rickshaw aur 800cc tak ki gaari walon ke liye hai. July se qeematein taqreeban roz badli ja rahi hain kyunke Middle East ki surat-e-haal se aalmi tel market hil rahi hai. Bazaar raat 9 bajay band karne jaisi pabandiyan bhi jari hain.",
+      "title": "Petrol phir Rs5 sasta: aaj Rs301, diesel Rs314 — lekin litre mein Rs114 tax ab bhi hai",
+      "url": "https://www.dawn.com/news/2051900"
     },
     {
-      "title": "Shehbaz-Bilawal mulaqat: naye soobon par garmi, lekin baat 'ittefaq-e-raaye' par ruki",
-      "summary": "PPP chairman Bilawal Bhutto-Zardari ne mangal ko Islamabad mein Wazir-e-Azam Shehbaz Sharif se mulaqat aur dinner kiya. PMO ke mutabiq faisla ye hua ke baray qomi mamlaat par mashawarat jari rahegi aur baat ittefaq-e-raaye se aage barhegi. Pas-e-manzar naye soobon ki behes hai jo July mein Wazir-e-Dakhla Mohsin Naqvi ne shuru ki thi aur phir referendum ki tajweez bhi di thi. PPP is ke khilaf hai, Bilawal Sindh ki taqseem ki zabardasti koshish par khoon-kharabay ki warning de chukay hain, aur un ki shikayat thi ke unhein concept ke marhalay par aitmaad mein liya hi nahi gaya. Rana Sanaullah ne kaha ke ye masla abhi cabinet mein bhi discuss nahi hua aur PML-N ne bhi koi faisla nahi kiya. Matlab: darwaza band nahi, lekin manzil abhi door hai.",
-      "url": "https://www.dawn.com/news/2051670",
-      "source": "Dawn"
+      "source": "Dawn",
+      "summary": "Pakistan Stock Exchange mein jumeraat ko bhi bechne ka dabao raha aur KSE-100 index 911.75 points (0.54 feesad) gir kar 168,899.44 par band hua — ye musalsal chautha din hai jab market neeche gayi. Din mein index ek waqt 167,656 tak bhi gaya tha. Lucky Cement, MCB Bank, Mari Energies, United Bank aur Pakistan Petroleum sab se baray girane walay rahe, kul takreeban 307 points ka bojh inhi ka tha. Wajahen: Strait of Hormuz mein shipping par hamlay, Middle East ki kasheedgi aur tel ki qeematon ka khadsha. Maashi pehlu bhi kamzor hai — November mein tijarati khasara $4.2 billion raha, pichhle saal se 44.5 feesad zyada, aur paanch mahinon ka kul khasara $18.7 billion ho gaya. Trading volume 31.84 feesad gir kar 417.86 million shares reh gaya. Matlab sarmaya-kar abhi 'risk-off' mood mein hain.",
+      "title": "PSX phir gira: KSE-100 912 points neeche, 168,899 par band — chautha din musalsal kami",
+      "url": "https://www.dawn.com/news/2052015"
     },
     {
-      "title": "IPL chor kar PSL aanay walon ke liye BCCI ka darwaza 'hamesha ke liye band'",
-      "summary": "BCCI secretary Devajit Saikia ne Goa mein IPL auction se pehle kaha ke jo khiladi aakhri waqt par IPL contract tor kar gaye, un ke liye IPL aur BCCI ki har assignment ka darwaza hamesha ke liye band hai — coaching aur commentary samait. Naam nahi liye gaye lekin ishara Mitchell Marsh, Marco Jansen aur Liam Livingstone ki taraf tha, teeno retained honay ke bawajood auction se kuch din pehle peeche hatay. Marsh Hyderabad Kingsmen se $8.4 million ke deal par PSL ke sab se mehngay khiladi banay, aur mangal ko Karachi Kingsmen ne Livingstone ki signing ki tasdeeq bhi kar di. Saikia ne kaha IPL se 'retire' honay jaisi koi cheez nahi, franchises ko qanooni karwai ka mashwara diya gaya hai, aur ye ke IPL par koi asar nahi para — sirf 'minor hiccup' hai.",
-      "url": "https://www.aljazeera.com/sports/2026/12/16/door-closed-forever-for-players-who-left-ipl-and-joined-rival-psl",
-      "source": "Al Jazeera"
+      "source": "Dawn",
+      "summary": "United Business Group ke patron-in-chief S.M. Tanveer ne Federation of Pakistan Chambers of Commerce and Industry (FPCCI) ki sadarat 2027-28 ke liye jeet li. Ghair-rasmi nataij ke mutabiq unhein 318 vote mile, muqabil Zubair Motiwala ko 112, aur voting turnout 90 feesad se zyada raha. Wazir-e-Dakhla Mohsin Naqvi ne Karachi mein FPCCI head office ke doray par kaha ke waqt aa gaya hai karobari baradari Pakistan ki taraqqi ke liye muttahid ho — 'mil kar Pakistan ko Asian Tiger banayenge.' FPCCI mulk ki sab se barri karobari tanzeem hai, is liye is ki qayadat ka rukh tax, bijli ki qeemat aur export policy par hukoomat se baat-cheet mein wazan rakhega.",
+      "title": "FPCCI ke naye sadar S.M. Tanveer: 318 vote banam 112, turnout 90 feesad se zyada",
+      "url": "https://www.dawn.com/news/2052024"
     },
     {
-      "title": "Fatima Sana ka kamaal: 3 wickets, 77 not out — Pakistan women ne West Indies ko pehle ODI mein hara diya",
-      "summary": "Captain Fatima Sana ne Dominica ke Windsor Park mein West Indies ke khilaf pehle ODI mein pehle 3 wickets lein, phir 74 balls par 77 not out bana kar Pakistan ko 5 wickets se jeet dila di. West Indies ne 241/9 banaye thay, Shemaine Campbelle 71 ke saath top scorer rahin. Chase mein Pakistan ek waqt 114/5 par phansa hua tha, phir Fatima aur Najiha Alvi (62 not out, career best) ne chhatay wicket ke liye na-tootne wali 130 runs ki partnership bana kar 45.1 overs mein hadaf pura kar liya — 29 balls baaki thein. Ye Pakistan women ki doosri sab se barri kamyab chase hai, aur Fatima ka chautha Player of the Match award. Teen match ki series mein Pakistan 1-0 aage hai.",
-      "url": "https://www.dawn.com/news/2051609",
-      "source": "Dawn"
+      "source": "Dawn",
+      "summary": "New Zealand ke all-rounders Daryl Mitchell aur Michael Bracewell PSL aa gaye — Mitchell do saal ke $1 million muahiday par Lahore Qalandars wapas, Bracewell direct signing par Peshawar Zalmi mein. Dono IPL mini-auction ke liye Rs20 million (takreeban $217,414) base price par registered thay. Sri Lanka ke Pathum Nissanka ne Karachi Kings se teen saal ka $1.2 million muahida kiya, Wanindu Hasaranga $360,000 par Quetta Gladiators gaye aur Jake Fraser-McGurk ne IPL auction chor kar Multan Sultans join kar liye. Is se ek din pehle Mitchell Marsh $8.4 million ke record muahiday par Hyderabad Kingsmen aa chukay thay. PCB ne franchises ko auction ke bahir direct signing ki zyada azadi di hai, aur 23 January ke PSL auction ke liye ghair-mulki khiladiyon ki registration khul gayi hai. IPL 10 March aur PSL 18 March se shuru honay ki tawaqqu hai — takrao ab seedha paisay ka hai.",
+      "title": "PSL ki khareedari jaari: Mitchell Qalandars, Bracewell Zalmi, Nissanka Kings — IPL se muqabla sakht",
+      "url": "https://www.dawn.com/news/2051443"
     },
     {
-      "title": "PM Shehbaz: bahir ke qarz par inhesaar khatam karo, export wali economy banao",
-      "summary": "Wazir-e-Azam Shehbaz Sharif ne mangal ko Pakistan Business Council ke wafd se kaha ke bahir se udhaar lene par inhesaar kam karke export par khari economy banani hogi, aur private sector ko is mein markazi kirdar ada karna hoga. Unhon ne bataya ke is saal karobari baradari ko Rs400 billion se zyada tax relief di gayi, SMEs aur 80 feesad se zyada exports karne walay karobaron ke liye super tax khatam kiya gaya, aur industries ko Rs350 billion ki long-term export financing di ja rahi hai jis mein SMEs ke liye Rs50 billion alag hain. FBR mein bunyadi tabdeeli, customs mein faceless assessment aur AI ka istemal bhi zikar mein aya. Wada ye bhi tha ke tax dene walon par mazeed bojh nahi dala jayega, lekin tax chori par koi narmi nahi hogi.",
-      "url": "https://www.brecorder.com/news/40454014",
-      "source": "Business Recorder"
+      "source": "Dawn",
+      "summary": "Pakistan ne Bharati jahazon par apni fazai hudood ki pabandi 24 January tak barha di hai, Pakistan Airports Authority ke Notice to Airmen (Notam) ke mutabiq. Pichhli muddat 24 December ko khatam honay wali thi. Notam ke mutabiq Pakistan ki faza Bharati registered jahazon aur Bharati airlines ke chalaye, malkiat ya lease par liye gaye jahazon — fouji flights samait — ke liye dastiyab nahi, aur ye Karachi aur Lahore dono flight information regions par laagu hai. Dono mulkon ne April 2025 ke aakhir mein, Pahalgam hamlay ke baad kasheedgi barhne par, ek doosray ki airlines ke liye faza band ki thi; May 2025 mein shadeed fazai jang bhi hui. Tab se pabandi baar baar barhai gayi hai, jis se Bharati carriers ko lambay aur mehngay rastay lene parte hain.",
+      "title": "Bharati jahazon ke liye Pakistani faza 24 January tak band — pabandi phir barha di gayi",
+      "url": "https://www.dawn.com/news/2052048"
     }
   ]
 }
