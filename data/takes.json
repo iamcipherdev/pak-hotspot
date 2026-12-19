@@ -1,86 +1,86 @@
 {
- "mood": "🤖 Aaj ki subah AI ki hai har taraf: Punjab mein AI emergency, Claude ki biology khoj, Google ka cyber model — saath petrol Rs301, PSX phir neeche aur PSL ki khareedari garam. Aaj ka mood: emergency wala josh, hisaab ke saath.",
+ "mood": "💸 Aaj ka din baray numbers ka hai: Anthropic $2 trillion club mein, Databricks $236 billion, Ramp $78 billion — udhar Pakistan ADB se $750 million le raha hai aur Islamabad apni assembly mang raha hai. Aaj ka mood: paisa bol raha hai, hisaab peeche peeche.",
  "poll": {
   "options": [
-   "✅ Haan, 90 din mein pilot dikhao",
-   "📄 Sirf elan hai, amal nahi hoga",
-   "🏫 Pehle schools aur hospitals theek karo",
-   "🤔 Acha qadam, lekin data ki hifazat pehle"
+   "🚀 Asal qeemat hai, Claude kama raha hai",
+   "🎈 Bubble hai, phatne wala hai",
+   "📈 Index ki khareedari ne uchhala hai",
+   "🤔 Pehle munafa dikhao, phir yakeen"
   ],
-  "q": "Punjab ki 'AI emergency' — har department 90 din mein pilot chalayega. Ye asal tabdeeli layegi ya sirf elan reh jayega?"
+  "q": "Anthropic ek mah mein IPO se $2 trillion club tak pohanch gaya. Ye asal qeemat hai ya AI bubble ki sab se barri alamat?"
  },
  "stories": {
-  "https://audiotale.net/articles/mistral-5-flash-and-nano-open-weight-422b-and-95b-models-benchmarks-prices-and-l": {
-   "next": "Final version kab ata hai, red-teaming ke nataij kya kehte hain, aur licence ki pabandi par cloud providers kya karte hain.",
-   "take": "Meri take: Nano wali baat dil ko lagi — ek GPU, frontier ke qareeb kaam. Pakistan jaisi jagah jahan dollar mehnga hai, apna model chalana hi asal azadi hai. Bas 'open' ke saath licence ki chhoti lakeerein parhna na bhoolo.",
-   "what": "Mistral 5 Flash aur Nano previews aaye: Nvidia ke saath banay open-weight models, Nano ek GPU par chalta hai, Flash China se bahir ka behtareen open model qarar paya; licence mein barri companies aur hosters par pabandi hai.",
-   "why": "Open-weight ka matlab hai model apne server par, apna data apne paas. Chhoti teams ke liye Nano jaisa model asal mauqa hai — band API ki qeemat aur marzi se azadi."
+  "https://images.dawn.com/news/1196304/mahira-khan-says-audiences-are-consistently-crossing-borders-and-restrictions-for-art": {
+   "next": "Netflix Bharat mein show rokta hai ya nahi, aur Pakistani content ki aalmi rasai kis simt jati hai.",
+   "take": "Meri take: Mahira ki baat seedhi hai — pabandi kagaz par lagti hai, screen par nahi. Log jo dekhna chahte hain, dekh lete hain. Asal jeet achi kahani ki hai, aur ye show wohi sabit kar raha hai.",
+   "what": "Mahira Khan ne kaha nazreen sarhadon aur pabandiyon ko paar kar ke art dekh lete hain; un ka Netflix show 'Jo Bachay Hain Sang Samait Lo' Bharat mein rokne ki koshish hui thi.",
+   "why": "Ye sirf ek show ki baat nahi — Pakistani kahaniyon ki aalmi market aur streaming ke daur mein pabandiyon ki asal taqat ka sawal hai."
   },
-  "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/": {
-   "next": "Investigation data ke baray mein kya kehti hai, aur regulators dair se batane par kya karte hain.",
-   "take": "Meri take: hamla bura, chhupana us se bura. Log maaf kar dete hain, dhoka nahi. Har company — chhoti ho ya barri — ko pehle din se ye sochna hoga: hamla hoga to customer ko kya aur kab batayenge.",
-   "what": "Allstate ne maana ke hafton ki bandish AI-driven cyberattacks ki wajah se thi; 18 November se hamlay jaari thay, data gaya ya nahi abhi maloom nahi.",
-   "why": "Ye pehli barri misaal hai jahan ek barri company khud keh rahi hai hamla AI se hua. Aur chhupane ki qeemat bhi saamne ayi — customers ka bharosa gaya."
+  "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/": {
+   "next": "π1 asal factories aur gharon mein kitna kaam karta hai, aur pehla barri customer kab ata hai.",
+   "take": "Meri take: robot ka jism banana asaan hota ja raha hai, dimagh hi asal race hai. Ek dimagh har robot mein — ye wohi khayal hai jo jeeta to poori industry badal dega. Abhi ye research hai, product nahi, ye yaad rakho.",
+   "what": "Physical Intelligence ne $1.5 billion uthaye, valuation $20.6 billion, aur scratch se banaya gaya 8-billion-parameter robot model π1 launch kiya jo groceries, khana aur wiring jaisay kaam kar sakta hai.",
+   "why": "Agar ek hi AI dimagh har qisam ke robot ko chala sakay to robotics ka kharcha aur raftaar dono badal jayenge — investors isi par shart laga rahe hain."
   },
-  "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/": {
-   "next": "Access kitna phailta hai, aur kya Pakistan jaisay mulkon ke idaron ko bhi aisi hifazat milti hai ya ye sirf baron ka khail rehta hai.",
-   "take": "Meri take: band darwaza sahi hai, ye khilona nahi. Lekin sawal ye hai ke hamaray bank, hospital aur sarkari system kis ke bharosay hain? Cyber difa ab luxury nahi, bijli-paani jaisi bunyadi zaroorat hai.",
-   "what": "Google ne Titanium, apna pehla khaas cybersecurity model, sirf manzoor-shuda muhafizon ko diya; paanch researchers ne 48 ghanton mein 100 se zyada zero-day kamzoriyan nikaalein.",
-   "why": "Hamla-awar agents istemal kar rahe hain, to difa bhi agent ki raftaar ka hona chahiye. Lekin yehi taqat ghalat haathon mein sab se khatarnak hathyar bhi hai — is liye band darwaza."
+  "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/": {
+   "next": "Google sab users ko AI band karne ka option deta hai ya regulators majboor karte hain.",
+   "take": "Meri take: AI jawab sahulat hai, lekin zabardasti thopna ghalat hai. Jab schoolon ke liye band ho sakta hai to sab ke liye bhi ho sakta hai — 'nahi ho sakta' asal mein 'nahi karna' tha.",
+   "what": "EFF ne Google se mutalba kiya ke har user Search mein AI band kar sakay, aur 'Just the Links' extension jaari ki jo Google/Bing se AI summaries hata deti hai.",
+   "why": "AI jawab websites ka traffic kha raha hai aur user ke paas choice nahi thi. Ye ladai tay karegi ke internet par jawab kis ka chalega — platform ka ya asal websites ka."
   },
-  "https://www.channelnewsasia.com/business/new-york-times-signs-expanded-ai-content-deal-google-6718016": {
-   "next": "Chhote publishers aur Pakistani media ko bhi aisi deals milti hain ya sirf baray naam paisa lete hain.",
-   "take": "Meri take: bilkul durust. Jo likhta hai, us ka haq hai. Lekin fikar ye hai ke baray akhbaar deal le jayenge aur chhota reporter khali haath rahega. Usool sab ke liye ek hona chahiye.",
-   "what": "New York Times ne Google ko licensing muahiday par apni journalism AI products mein istemal karne di; baghair ijazat istemal karne walon ke khilaf muqadmay jaari hain.",
-   "why": "Khabar banana mehnat aur paisa mangta hai. Agar AI usi mehnat par chalega to hissa dena parega — ye usool ab tay ho raha hai."
+  "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/": {
+   "next": "Video samajh asal zindagi mein kitni durust hai, aur Gemini Live ka jawab kya ata hai.",
+   "take": "Meri take: ye woh feature hai jo AI ko chat box se nikaal kar asal duniya mein le ata hai. Menu parhna, part pehchanna — chhoti cheezain, lekin roz ki zindagi yahin badalti hai. Camera ki privacy ka sawal saath saath chalega.",
+   "what": "OpenAI ne GPT-Live-1.2 launch kiya: ChatGPT ab phone camera se live video aur screen dekh kar jawab de sakta hai, 15 nayi awazain bhi aayi hain.",
+   "why": "Type karne se dekhne tak ka safar AI ko har us kaam mein le jata hai jahan aankh chahiye — marammat, tarjuma, seekhna. Gemini Live se seedha muqabla hai."
   },
-  "https://www.dawn.com/news/2051443": {
-   "next": "23 January ke auction mein aur kaun ata hai, aur March mein dono leagues ke takrao par khiladi kisay chunte hain.",
-   "take": "Meri take: paisa bol raha hai aur PSL sunai de raha hai — ye khushi ki baat hai. Bas ek khayal: ghair-mulki sitaron ke saath apne naujawanon ko bhi mauka mile, warna league chamkegi, team nahi.",
-   "what": "Mitchell Qalandars ($1 million, do saal), Bracewell Zalmi, Nissanka Kings ($1.2 million, teen saal) — PSL ki direct signings jaari, IPL se muqabla sakht.",
-   "why": "PSL ab IPL ke bache hue khiladiyon par nahi, seedha baray naamon par haath daal raha hai. Ye league ki taqat aur paisay dono ka elan hai."
+  "https://www.channelnewsasia.com/business/databricks-valuation-soars-236-billion-investors-chase-ai-growth-6720701": {
+   "next": "IPO kab ata hai, aur Genie agent asal mein kitni kamai lata hai.",
+   "take": "Meri take: $236 billion sun kar hansi bhi ati hai aur soch bhi — lekin $8 billion revenue run-rate asal number hai, sirf kahani nahi. Data hi woh khazana hai jis par agent chalega, Databricks usi darwazay par khara hai.",
+   "what": "Databricks ne $4 billion uthaye, valuation 24 feesad barh kar $236 billion, revenue run-rate $8 billion se oopar aur 70 feesad se zyada growth.",
+   "why": "Companies apna data agents ke liye tayyar kar rahi hain taake AI ghalat jawab na de. Jo data ki parat control karega, enterprise AI ka paisa wahi le ga."
   },
-  "https://www.dawn.com/news/2051900": {
-   "next": "Aalmi tel girta raha to ye kami jari rehti hai ya kisi jhatkay mein wapas upar jati hai.",
-   "take": "Meri take: Rs301 par khushi manana hamari majboori hai. Jab tak litre mein Rs114 tax hai, sasta petrol sirf khabar hai, haqeeqat nahi. Phir bhi, rukh sahi hai — bas rukna nahi chahiye.",
-   "what": "Petrol Rs5 kam hokar Rs301, diesel Re1 kam hokar Rs314 ho gaya; petrol ke litre mein ab bhi Rs114 tax hai.",
-   "why": "Roz ki qeemat ka matlab roz ki tension, lekin rukh neeche hai. Asal sawal tax ka hissa hai — woh kam ho to relief asal hoga."
+  "https://www.channelnewsasia.com/business/ramps-valuation-soars-78-billion-investors-bet-big-ai-fintech-6721306": {
+   "next": "Ramp IPO ki taraf jata hai ya ek aur round, aur AI finance products asal bachat kitni karte hain.",
+   "take": "Meri take: fintech funding gir rahi hai lekin Ramp do mah mein 30 feesad uchhal gaya — paisa khatam nahi hua, chand jeetne walon par jam gaya hai. 'Software nahi, kaam khareedo' wali baat hi asal tabdeeli hai.",
+   "what": "Ramp ne $3 billion uthaye, valuation $78 billion — October ke $60 billion se do mah mein 30 feesad zyada; kul funding takreeban $8 billion.",
+   "why": "AI finance ka matlab hai kharcha manage karne wala software nahi, khud kaam karne wala agent. Investors isi mustaqbil ki qeemat pehle de rahe hain."
   },
-  "https://www.dawn.com/news/2052015": {
-   "next": "Exports uthte hain ya khasara aur barhta hai; Middle East ki surat market ko aur girati hai ya sambhalti hai.",
-   "take": "Meri take: index girna khabar hai, wajah asal khabar hai — hum khareed zyada rahe hain, bech kam. Jab tak export nahi barhti, har achi khabar ke peeche yehi kamzori khari milegi.",
-   "what": "KSE-100 912 points gir kar 168,899 par band hua, musalsal chautha din kami; November ka tijarati khasara $4.2 billion, pichhle saal se 44.5 feesad zyada.",
-   "why": "Market ka mood mulk ke mood ka aaina hai. Hormuz ki kasheedgi aur barhta tijarati khasara sarmaya-kar ko dara raha hai."
+  "https://www.dawn.com/news/2052106/r4-bloc-european-powers-call-for-end-to-attacks-on-commercial-shipping-in-berlin-talks": {
+   "next": "Hormuz aur Bab al-Mandab mein jahazon par hamlay rukte hain ya nahi, aur 2027 ki Misr mulaqat kya lati hai.",
+   "take": "Meri take: Pakistan ka naam ab un mezon par hai jahan baray faislay hote hain — ye sifarat kari ki kamyabi hai. Lekin bayan se jahaz nahi rukte; asal imtehan samandar mein hai, kagaz par nahi.",
+   "what": "Berlin mein R4 (Pakistan, Turkiye, Misr, Saudi Arabia) aur E4 (France, Italy, Germany, Bartania) ne samandari raston, Hormuz aur Bab al-Mandab ki hifazat aur Gaza aman par mushtarika bayan diya.",
+   "why": "Pakistan ke liye ye sirf kharija policy nahi — tel aur tijarat ke rastay band hon to mehngai seedha ghar ati hai. R4 mein jagah Pakistan ki aalmi haisiyat bhi barhati hai."
   },
-  "https://www.dawn.com/news/2052024": {
-   "next": "Nayi qayadat pehle kis maslay par hukoomat se takrati ya milti hai — bijli ki qeemat ya tax.",
-   "take": "Meri take: 'Asian Tiger' jumla acha hai, lekin tiger jumlon se nahi banta. Chhotay karobari ko sasti bijli aur ek khirki wala nizaam de do, phir dekho daur kaisi lagti hai.",
-   "what": "S.M. Tanveer FPCCI ke sadar muntakhib hue, 318 vote banam 112; Mohsin Naqvi ne karobari baradari ko muttahid honay aur 'Asian Tiger' banne ki baat ki.",
-   "why": "FPCCI karobar ki sab se barri awaz hai. Tax, bijli aur export par hukoomat se jo baat hogi, us mein is qayadat ka wazan hoga."
+  "https://www.dawn.com/news/2052130/cricket-south-africa-denies-blocking-marco-jansens-psl-move-says-no-noc-request-received": {
+   "next": "Jansen NOC ki darkhwast deta hai ya nahi, aur Kingsmen se muahida pakka hota hai ya qayaas hi rehta hai.",
+   "take": "Meri take: khabar garam, saboot thanda — darkhwast mili hi nahi. Lekin Marsh aur Livingstone ka IPL chor kar PSL ana asal signal hai: paisa aur waqt dono ab idhar bhi hain.",
+   "what": "Cricket South Africa ne kaha Marco Jansen ke PSL NOC ki koi darkhwast mili hi nahi, rokne ki khabrein ghalat hain; Jansen IPL chor chuka hai aur naam Hyderabad Kingsmen se jur raha hai.",
+   "why": "PSL ka IPL se khiladi kheenchna league ki taqat aur calendar ki ladai ka ishara hai — har barri signing broadcast aur sponsor ki qeemat badalti hai."
   },
-  "https://www.dawn.com/news/2052045": {
-   "next": "90 din baad kaun se pilot waqai chale, aur aam aadmi ko us ka faida nazar aya ya nahi.",
-   "take": "Meri take: elan acha hai, lekin mein number dekhoon ga, taqreeb nahi. Ek kaam kar do: har pilot ka result public dashboard par lagao — chala to wah, na chala to wajah. AI se pehle shaffafiyat lao, baaki khud ayega.",
-   "what": "Maryam Nawaz ne Punjab mein December 2027 tak AI emergency elan ki: har department 30 din mein 5 baray maslay, 90 din mein pilot; January se all-e-government mode.",
-   "why": "Agar ye asal mein hua to daftar ke chakkar, file ki susti aur sifarish ka nizaam kamzor par sakta hai. Agar sirf elan raha to ek aur poster ban jayega."
+  "https://www.dawn.com/news/2052154/minister-says-islamabad-will-become-an-independent-administrative-unit-very-soon": {
+   "next": "Qanoon kab ata hai, assembly ka dhacha kya hoga, aur soobay is model ko apnate hain ya mukhalifat karte hain.",
+   "take": "Meri take: Islamabad ko apni assembly aur NFC hissa milna samajh ata hai — tax do, haq na mile, ye na-insafi hai. Lekin 'verbal consensus' aur asal qanoon mein bohat faasla hota hai; tareekh do, phir yakeen karunga.",
+   "what": "Wazir Tariq Fazal Chaudhry ne kaha Islamabad bohat jald independent administrative unit banega — apni legislative assembly aur NFC mein hissa milega, tamam jamaaton mein verbal consensus hai.",
+   "why": "Ye sirf darul-hukumat ki baat nahi, naye soobon aur administrative units ki poori behas ka pehla asal qadam ho sakta hai — har soobay ki siyasat is se hilegi."
   },
-  "https://www.dawn.com/news/2052048": {
-   "next": "24 January ke baad pabandi phir barhti hai ya koi narmi ati hai.",
-   "take": "Meri take: pabandi apni jagah, lekin hamesha ki bandish kisi ke faiday mein nahi. Taqat dikhana ek baat hai, darwaza hamesha band rakhna doosri. Kabhi na kabhi baat-cheet hi rasta hai.",
-   "what": "Pakistan ne Bharati jahazon ke liye fazai pabandi 24 January tak barha di; ye April 2025 se jaari hai aur Bharati carriers ko lambay, mehngay rastay lene parte hain.",
-   "why": "Faza band rehna batata hai ke taluqaat ab bhi barf par hain. Is ka asar safar, tijarat aur ilaqai aman teeno par parta hai."
+  "https://www.dawn.com/news/2052159/pakistan-adb-sign-two-programme-loan-agreements-worth-750-million": {
+   "next": "Pension reform par amal kitni tezi se hota hai aur Defined Contribution scheme mulazmeen ko kitna qabool hoti hai.",
+   "take": "Meri take: qarz lena khabar nahi, wajah khabar hai — pension saalana Rs1 trillion se oopar ja chuka hai. Reform na hui to ye qarz bhi kha jayega aur masla waisa ka waisa rahega. Paisa ilaaj par lage, marz par nahi.",
+   "what": "Pakistan aur ADB ne $750 million ke do programme loans sign kiye: $500 million pension reform, $250 million public-private partnership ke liye.",
+   "why": "Wafaqi pension kharcha 2016 se paanch guna barh kar Rs1 trillion saalana se oopar hai. Ye bojh kam na hua to taraqqi aur samaji kharchay ke liye paisa bachta hi nahi."
   },
-  "https://www.nature.com/articles/d41586-026-04156-y": {
-   "next": "Kaun se andazay lab mein tikte hain aur kaun se girtay hain; nakam natijay waqai public hotay hain ya nahi.",
-   "take": "Meri take: ye wohi AI hai jo mujhe pasand hai — shor kam, kaam zyada. Lekin khayal sasta hai, saboot mehnga. Asal imtehan ye hai ke kitne andazay test mein zinda rehte hain. Hamari universities ko bhi is qisam ke grants tak pohanchna chahiye, sirf dekhna nahi.",
-   "what": "Anthropic ne Claude agents ke dhoonday sainkadon biology andazay jaari kiye aur bahir ke scientists ko inhein test karne ke liye $100 million tak ke grants rakhe; abhi koi zinda jism mein confirm nahi hua.",
-   "why": "AI ab sirf sawal ka jawab nahi de raha, sawal khud dhoond raha hai. Agar in mein se chand bhi sach niklay — naye gene editors jaisay — to dawa aur ilaaj ki duniya badal sakti hai."
+  "https://www.dawn.com/news/2052167/fo-calls-on-world-to-move-from-concern-to-concrete-action-against-afghan-terror-threat": {
+   "next": "Dossiers safarat khanon ko milne ke baad aalmi dabao barhta hai ya bayan bazi hi rehti hai, aur Kabul amal karta hai ya nahi.",
+   "take": "Meri take: UN report ke baad Pakistan ki baat sirf ilzam nahi rahi, record ban gayi hai. Lekin asal sawal wohi hai — dabao amal mein badlega ya nahi. Reko Diq jaisay hamlay sarmaya kari ka bharosa khate hain.",
+   "what": "Foreign Office ne duniya se kaha Afghan sarzameen se dehshatgardi par tashweesh se aage barh kar concrete action lo; UN report ne TTP ko Taliban support ki nishandahi ki hai.",
+   "why": "Ye aman ka bhi sawal hai aur maeeshat ka bhi — Reko Diq jaisay mansubon par hamlay ghair-mulki sarmaya kar ko darate hain, aur sarhad par aman baghair taraqqi mushkil hai."
   },
-  "https://www.usatoday.com/story/tech/news/2026/12/16/california-police-recover-stolen-nvidia-chips/93260766007/": {
-   "next": "Taftish mein aur kaun nikalta hai, aur chips ki naqal-o-harkat ki hifazat par companies kya sakhti karti hain.",
-   "take": "Meri take: ye khabar AI ki asal qeemat bata rahi hai. Model ki baatein sab karte hain, lekin asal taqat in chips mein hai — is liye in par jang bhi hai, pabandi bhi, aur ab chori bhi.",
-   "what": "California police ne $200 million se zyada ke chori shuda Nvidia AI chips truck chase ke baad baramad kiye; do afraad giraftar, dono ne jurm se inkaar kiya.",
-   "why": "AI chips ab sonay jaisi daulat hain — ek truck, ek chhoti company ke barabar. Jahan itna paisa ghumta hai wahan chor bhi pohanchta hai."
+  "https://www.morningstar.com/news/marketwatch/20261218392/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion": {
+   "next": "Nasdaq-100 mein shamil honay ke baad qeemat tikti hai ya nahi, aur aamdani is valuation ko sahara deti hai ya nahi.",
+   "take": "Meri take: ek mah mein $1.1 trillion se $2.1 trillion — ye company ki qeemat kam, market ke mood ka graph zyada hai. Claude asal product hai, paisa bhi kama raha hai, lekin itni tezi hamesha sawal chhorti hai: munafa kab?",
+   "what": "Anthropic ke shares ek din mein takreeban 13 feesad barhe, market value $2.1 trillion — tareekh ki sirf aathvi American company jo is hadd se oopar band hui; IPO se 87 feesad oopar.",
+   "why": "AI ki sab se barri qeematain ab asal market mein parakhi ja rahi hain. Anthropic ka tikna ya girna poori AI industry ke paisay ka mood tay karega."
   }
  }
 }
