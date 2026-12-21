@@ -1,86 +1,86 @@
 {
- "mood": "🛑 Aaj ka din 'ruk jao' wala hai: Anthropic Claude ko model banane se rok raha hai, Google ka researcher isteefa de kar 'AI Chernobyl' keh raha hai, aur ghar par petrol subsidy band ho gayi. Doosri taraf Kohli ko $50 million ki offer aur Meta ka muft model — aaj ka mood: brake aur accelerator ek saath.",
  "poll": {
+  "q": "OpenAI ka AI $1 million walay Millennium math maslay ka proof likh gaya aur machine-check bhi pass ho gaya — lekin insaanon ki tasdeeq abhi baaki hai. Tum kya kehtay ho?",
   "options": [
-   "🛡️ Asal safety hai, khatra sach hai",
-   "♟️ Muqabla band karne ki chaal hai",
-   "🤷 Dono, safety bhi faida bhi",
-   "🚀 Rukna nahi chahiye, race jari rakho"
-  ],
-  "q": "Anthropic aglay Claude ko AI model banane mein madad karne se rok raha hai — lekin apne andar walay models par ye pabandi nahi. Ye asal safety hai ya muqabla band karne ki chaal?"
+   "🧮 Machine-check pass matlab proof pakka hai",
+   "👀 Jab tak mathematician na parhein, daawa hi hai",
+   "🤖 AI research ka daur shuru ho gaya hai",
+   "🏆 Inaam mile to manoonga"
+  ]
  },
  "stories": {
-  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/": {
-   "next": "Azaad tests mein Helium ke numbers kitne sach nikaltay hain, aur free users ko ye kab aur kitna milta hai.",
-   "take": "Meri take: ye wohi simt hai jahan faida hum jese builders ko hai — sasta aur tez model matlab chhoti app bhi chal sakti hai. Lekin yaad rakho, ye Google ke apne tests hain; apne kaam par khud test kar ke hi bharosa karo.",
-   "what": "Google ne Gemini Helium launch kiya: $1.50/$7.50 per million tokens, 10 lakh context, Hydrogen se 40 feesad kam output tokens aur coding mein dugni raftaar ka daawa.",
-   "why": "Asal race ab sab se baray model ki nahi, sab se sastay kaam-kerne-walay model ki hai. Jo model roz ke hazaron chhotay kaam saste mein karega, wohi production mein jeetega."
+  "https://explainx.ai/blog/openai-birch-swinnerton-dyer-rank-conjecture-preprints-claimed-vs-verified-december-2026": {
+   "what": "OpenAI ke andarooni model ne Millennium Prize walay BSD maslay ke rank hissay ka 896 safhon ka proof likha, aur MIT ke mathematician ne us ka Lean version dobara chala kar 40/40 checks pass paye.",
+   "why": "Ye pehli dafa hai ke AI ka likha proof is satah ke maslay par machine-check se guzra hai. Agar ye tik gaya to research ki raftaar hi badal jayegi — masla ab proof likhna nahi, proof parhna aur tasdeeq karna hai.",
+   "next": "Clay Institute aur journal referees ka faisla, aur ye ke Lean wali statement asal maslay se bilkul milti hai ya nahi. Leading coefficient wala hissa abhi bhi khula hai.",
+   "take": "Meri take: headline 'AI ne $1 million wala masla hal kar diya' abhi zyada tez hai, lekin 40/40 machine checks ko halka bhi mat lo. Asal seekh hum builders ke liye ye hai — jo kaam verify ho sakta hai, wahan AI sab se pehle jeetay ga. Apne kaam mein bhi wahi usool rakho: daawa nahi, test."
   },
-  "https://english.news.cn/20261219/8c2cd948f2f4474781e727424aa20aea/c.html": {
-   "next": "WAICO ka budget, staff aur pehle asal projects samne ate hain ya ye sirf elanon ki tanzeem rehti hai. Pakistan ka is mein kirdar bhi dekhna hoga.",
-   "take": "Meri take: Pakistan jese mulkon ke liye ye mauqa bhi hai aur imtihan bhi. Muft training aur models achay lagte hain, lekin jo infrastructure doosra de, us ki shartein bhi doosra tay karta hai. Aankhein khuli rakho, darwaza band mat karo.",
-   "what": "China ki WAICO ne Shanghai mein qawaid manzoor kiye, pehla secretary-general muqarrar kiya aur 2027 ki tarjeehain tay keen; China ne members ko sovereign models, datasets, financing aur training ki peshkash ki.",
-   "why": "AI ki duniya do khaimon mein bant rahi hai. Jo mulk America ke models par munhasir nahi rehna chahte, un ke liye ye ek doosra darwaza hai — sawal ye hai ke andar asal mein milta kya hai."
+  "https://investinglive.com/stocks/anthropic-joins-nasdaq-100-after-doubling-in-4-weeks-now-above-the-median-target/": {
+   "what": "Anthropic $83 ke IPO ke ek mahinay baad $155 par band ho kar $2 trillion se oopar gayi aur aaj Nasdaq-100 mein shamil ho rahi hai; index funds ko takreeban $19 billion ki khareed karni pari.",
+   "why": "Ab aam aadmi ki pension aur index fund bhi chahay ya na chahay Anthropic ka hissa-daar hai. AI companies sirf tech kahani nahi rahein, poori market ki kahani ban gayi hain.",
+   "next": "Majboori wali khareed khatam honay ke baad share tikta hai ya girta hai, aur analysts apne $150 walay darmiyani target barhatay hain ya nahi.",
+   "take": "Meri take: $2 trillion qeemat aur kamai ka faasla abhi bohat bara hai — ye qeemat mustaqbil ki umeed par hai, aaj ki kamai par nahi. Lekin ek baat pakki hai: jo company ek saal pehle sirf 'Claude wali' thi, aaj duniya ki barri companies mein hai. Waqt bohat tez hai, seekhna bhi utna hi tez rakhna hoga."
   },
-  "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-NVFP4": {
-   "next": "Azaad benchmarks Meta ke daawon ki tasdeeq karte hain ya nahi, aur aam 24-32GB machines par asal raftaar kesi rehti hai.",
-   "take": "Meri take: kagaz par ye zabardast hai, khaas tor par un ke liye jin ke paas API ka budget nahi. Lekin 30B model phir bhi achi machine mangta hai — 'apne PC par' ka matlab har PC nahi. Pehle apni hardware dekho, phir khwab.",
-   "what": "Meta ne Muse Glimmer 1.5 open-weight release kiya: takreeban 30B parameters, Apache 2.0 license, 10 lakh se zyada context, tasveer/video input, aur 4-bit versions aam hardware ke liye.",
-   "why": "Open-weight ka matlab hai model tumhari machine par, tumhare qaboo mein, baghair per-token bill ke. Apache 2.0 honay se commercial istemal bhi saaf jaiz hai."
+  "https://www.usatoday.com/story/tech/2026/12/16/attorneys-general-sue-ai-companies/93259977007/": {
+   "what": "America ki chaar riyasaton ne 9 barri AI companies par muqadma kiya hai ke high-risk frontier models us waqt tak roke jayein jab tak azaad nigrani mein safety sabit na ho; paisa nahi manga gaya.",
+   "why": "America mein AI ka koi federal qanoon nahi, to riyasatein adalat ke zariye wohi karne nikli hain jo hukumati idaray nahi kar rahay. Agar injunction mil gaya to model release ki raftaar hi badal jayegi.",
+   "next": "Adalat preliminary injunction par kya kehti hai, aur January mein nayi Congress AI qanoon laati hai ya nahi.",
+   "take": "Meri take: muqadma jeetay ya haaray, signal wazeh hai — 'pehle release karo, baad mein socho' wala daur khatam ho raha hai. Chhoti teams ke liye ye achi khabar bhi hai: jab baray rukay ge to saans lene aur behtar product banane ka waqt milega."
   },
-  "https://tribune.com.pk/story/2646448/pakistan-issues-stern-warning-to-india-after-kasur-death": {
-   "next": "Bharat tehqeeqat karta hai ya inkaar, aur sarhadi protocol par koi asal baat-cheet hoti hai ya sirf bayanat ate hain.",
-   "take": "Meri take: is par siyasat se pehle insaan hai — ek kisan apne khet mein mara gaya. Bayanat har dafa ate hain, lekin sarhad walon ki hifazat ka koi nizaam nazar nahi ata. Yehi asal nakami hai.",
-   "what": "Kasur sarhad par BSF firing mein kisan Aslam shaheed hue; Pakistan ne isay ghair-musallah shehri ki halakat qarar de kar Bharat se tehqeeqat aur zimmedaron ko saza ka mutalba kiya.",
-   "why": "October mein isi ilaqay mein do shehri maray thay — ye teesra waqia hai. Sarhad par rehne walay kisanon ke liye ye khabar nahi, roz ka khatra hai, aur dono mulkon ke taluqat pehle hi kharab hain."
+  "https://www.thedailystar.net/news/technology/news/google-launches-titanium-its-first-dedicated-cyber-model-only-vetted-defenders-4363376": {
+   "what": "Google ka cyber-only model Titanium 48 ghantay ke trial mein 100 se zyada zero-day kamzoriyan dhoond gaya, lekin sirf vetted hukumaton aur critical infrastructure walon ko milega, aam user ko nahi.",
+   "why": "Jo model defender ke liye kamzori dhoondta hai, wohi attacker ke liye bhi dhoond sakta hai — is liye access hi asal product ban gaya hai. Security ab sab se mehngi AI salahiyat hai.",
+   "next": "Ye gated model kabhi aam security teams tak pohonchta hai ya nahi, aur Google ke benchmark numbers bahir walay kab check kartay hain.",
+   "take": "Meri take: ye wohi simt hai jahan hum jese chhotay builders ko hoshiyar rehna hai — apni app ki security ab 'baad mein dekh lein ge' wali cheez nahi rahi, kyunke hamla karne wala AI sasta aur tez ho gaya hai. Basic hifazat pehle din se lagao."
   },
-  "https://www.businesstimes.com.sg/companies-markets/nvidia-proposes-new-revenue-sharing-terms-cloud-providers": {
-   "next": "Cloud providers ye shartein mante hain ya nahi, aur ye model America ke andar bhi ata hai ya sirf bahar rehta hai.",
-   "take": "Meri take: smuggling rokna ek wajah hai, lekin asal kahani taqat hai. Jo banda nalka apne haath mein rakhe, wo pani ki qeemat bhi tay karta hai. Chhotay cloud walon ke liye ye deal sakht hogi.",
-   "what": "Nvidia America se bahar servers ki malkiat apne paas rakh kar cloud providers se revenue bantne ki tajweez de raha hai: pehle takreeban $5 per ghanta Nvidia ka, $5-8 provider ka, oopar bantwara.",
-   "why": "Ye sirf qeemat ka model nahi, qaboo ka model hai. Chips bechne ke bajaye kiraye par dene se Nvidia tay karega ke duniya mein AI compute kahan aur kis ke paas jayega."
+  "https://gpujournal.ai/story/prime-intellect-intellect-4-open-weights-dec-19": {
+   "what": "Prime Intellect ne 284B parameters wala INTELLECT-4 MIT license par khula chor diya: 13B active, 10 lakh context, aur training ka poora stack bhi open-source.",
+   "why": "Ab baray agent model ke liye kisi barri company ki ijazat nahi chahiye — weights, harness, sab khula hai. Muqabla ab model ka nahi, usay kaam mein lagane ka hai.",
+   "next": "Azaad benchmarks mein is ke scores tikte hain ya nahi, aur chhoti quantizations kab aati hain taake aam machine par chal sakay.",
+   "take": "Meri take: khulay model hum jese logon ke liye sab se barri nemat hain — $0.10 per million tokens par agent chalana matlab chhoti app bhi asal kaam kar sakti hai. Lekin free tier traces leta hai, private kaam wahan mat bhejo. Sasta hai, andha bharosa nahi."
   },
-  "https://www.channelnewsasia.com/business/anthropic-expands-claude-safeguards-ai-research-6726601": {
-   "next": "Agla Opus kab ata hai, pabandi asal mein kitni sakht lagti hai, aur baaki labs is raastay par chalti hain ya nahi.",
-   "take": "Meri take: aadhi safety, aadhi chaal. Khatra asal hai, lekin ye bhi sach hai ke jo lab sab se aage hai, usi ko race rukne se sab se zyada faida hota hai. Aur apne andar walay models par pabandi na lagana — ye wohi baat hai jo is elan ko kamzor karti hai.",
-   "what": "Anthropic ne kaha agla Opus model LLM pretraining par har madad band kar dega — data, tokenizer, architecture, optimizer, scaling, sab par — aur public models ko is kaam mein jaan boojh kar ahista behtar karega.",
-   "why": "Ye pehli dafa hai ke koi barri lab apne hi product ko kamzor karne ka elan kar rahi hai. Wajah compute multipliers hain: sasti training ki chaalain jo ek dafa phail jayein to wapas nahi ateen."
+  "https://www.moneycontrol.com/news/business/microsoft-ceo-satya-nadella-warns-ai-advances-could-impose-a-permanent-tax-on-the-world-14108036.html": {
+   "what": "Nadella ne kaha har naya frontier model har business ka security kharcha barha deta hai — ye duniya par 'permanent tax' hai; defence compute ki laagat par aur defenders ko pehle access milna chahiye.",
+   "why": "Jab Microsoft ka CEO khud ye keh raha hai to masla asal hai: hamla sasta, defence mehnga. Ye kharcha aakhir mein har app aur har dukaan tak pohonchay ga.",
+   "next": "Labs defence ki qeemat asal mein kam karti hain ya sirf essay likh kar reh jati hain, aur industry standards bantay hain ya nahi.",
+   "take": "Meri take: baat sach hai lekin ye bhi yaad rakho, Microsoft khud defence bechta hai — har mashwaray ke peechay dukaan bhi hoti hai. Phir bhi usool theek hai: security ko kharcha nahi, product ka hissa samjho, warna baad mein dugna dena parta hai."
   },
-  "https://www.dawn.com/news/2052391": {
-   "next": "Kohli ki taraf se koi jawab ata hai ya nahi, aur BCCI/IPL is kheench-taan par kya sakhti karte hain.",
-   "take": "Meri take: Kohli nahi ayega, ye sab ko maloom hai — lekin offer ka maqsad bhi shayad yahi tha ke duniya PSL ka naam baray number ke saath sune. Us hisaab se chaal kaam kar gayi. Ab asal imtihan ye hai ke league ka mayaar bhi number jitna barra ho.",
-   "what": "Hyderabad Kingsmen ke malik Fawad Sarwar ne TV par Virat Kohli ko teen saal ke liye $50 million offer kiye aur poori raqam advance dene ki baat ki; BCCI ki pabandi ki wajah se ana taqreeban namumkin hai.",
-   "why": "Offer se zyada ahem is ka asar hai: PSL ab IPL ke khiladiyon ko barri raqam se kheench raha hai, Marsh jese naam aa chukay hain, aur ye muqabla ab khula ho gaya hai."
+  "https://www.dawn.com/news/2052660/imf-benchmarks": {
+   "what": "IMF ki paanch nayi shartein manzoor: tax kam para to naya tax, January mein bijli aur February mein gas full cost par, cross-subsidy ki jagah registry se targeted madad.",
+   "why": "Ye shartein seedha ghar ke bill aur dukaan ke kharchay par asar dalti hain. Rs 230 arab ka tax khasaara kahin na kahin se poora hoga — sawal sirf ye hai ke bojh kis par parta hai.",
+   "next": "January ke bijli bill mein asal izafa kitna ata hai, aur registry se bahir reh janay walay khandaanon ka kya banta hai.",
+   "take": "Meri take: IMF ka paisa milna khabar hai, lekin asal khabar bill hai jo January mein ayega. Apna kharcha abhi se is hisaab se rakho ke bijli-gas mehngay hon ge — jo pehle tayyar hota hai, wohi kam pareshan hota hai."
   },
-  "https://www.dawn.com/news/2052501": {
-   "next": "Gandum ki agli fasal aur qeematain, aur exports ki ye raftaar barqarar rehti hai ya ek season ki baat thi.",
-   "take": "Meri take: exports barhna achi khabar hai, lekin jo mulk gandum import kare aur cheeni export, us ki planning par sawal banta hai. Numbers jeet rahe hain, nizaam abhi peeche hai.",
-   "what": "Food exports paanch mah mein 23.96 feesad barh kar $2.42 billion ho gayin, lekin gandum import November mein chhe guna barh gayi; food trade deficit phir bhi 13 feesad kam hua.",
-   "why": "Dono simtain ek saath sach hain: hum khoraak bech kar kama bhi rahe hain aur gandum khareed kar kharch bhi. Asal sawal ye hai ke andar ki paidawar kab itni hogi ke import ki majboori khatam ho."
+  "https://www.geo.tv/latest/695876-rupee-gains-14-against-dollar-in-2026-as-currency-extends-winning-streak": {
+   "what": "Rupiya saal mein 1.4 feesad mazboot, 305 sessions ki mazbooti, reserves $26.94 billion aur open market premium 1-2 feesad tak gir gaya.",
+   "why": "Mazboot rupiya mehngai aur import par dabao kam karta hai, lekin exporters ke liye Pakistani cheez bahir mehngi ho jati hai — REER 111 is ki nishani hai.",
+   "next": "Export orders par asar kitna parta hai aur reserves IMF ki qist ke baghair bhi barhtay hain ya nahi.",
+   "take": "Meri take: rupiyay ka tikna achi khabar hai, lekin ye mazbooti zyada tar qarz aur IMF ke paisay se hai, export ki kamai se nahi. Asal jeet tab hogi jab dollar hum khud kama kar layein, udhaar le kar nahi."
   },
-  "https://www.dawn.com/news/2052506/bilawal-vows-to-foil-plot-to-split-sindh-as-ji-backs-new-units": {
-   "next": "Ye behas ayeeni tabdeeli ki taraf jati hai ya sirf bayanon tak rehti hai, aur PPP is dabao ka jawab kese deti hai.",
-   "take": "Meri take: asal sawal sooba chhota ya barra nahi, ikhtiyar kis ke paas hai. Agar nayi unit mein bhi paisa aur police oopar se control hon, to naam badlega, zindagi nahi. Local bodies ko asal taqat do, phir naqsha jo marzi banao.",
-   "what": "Bilawal ne Sindh taqseem ki koshishain nakaam banane ka elan kiya; JI ke Hafiz Naeem ne chhotay soobon, Karachi mega-city government aur mazboot local bodies ki himayat ki.",
-   "why": "Naye soobon ki behas ab sirf talk shows tak nahi rahi — hukoomati ittehad ke andar aur bahar dono taraf se dabao barh raha hai, aur Karachi ka sawal is ke markaz mein hai."
+  "https://www.icc-cricket.com/tournaments/icc-womens-championship/news/historic-triumph-for-pakistan-with-west-indies-series-victory": {
+   "what": "Pakistan women ne West Indies mein pehli dafa ODI series 2-1 jeeti; aakhri match 46 runs se, Umm-e-Hani ki 4 wickets aur Player of the Series.",
+   "why": "Team ab ICC Women's Championship mein doosray number par hai, sirf Australia aage. Ye wohi team hai jisay aksar nazar-andaz kiya jata hai — natija khud bol raha hai.",
+   "next": "Agli series mein ye raftaar qaim rehti hai ya nahi, aur board in khilariyon ko sahulatain bhi utni hi deta hai jitni tareef.",
+   "take": "Meri take: 209 defend karna asaan nahi hota, ye jeet bowling aur sabr ki hai. Aur seedhi baat — jo team tareekh bana rahi hai, usay wohi izzat aur paisa milna chahiye jo mardon ki team ko milta hai. Kaam bolay to pehchan bhi milni chahiye."
   },
-  "https://www.dawn.com/news/2052509/fuel-subsidy-ends-today-funds-held-for-future-shocks": {
-   "next": "Aalmi tail qeematain mustahkam rehti hain ya naya jhatka ata hai, aur bachaya gaya paisa waqai usi waqt kaam ata hai ya kahin aur lag jata hai.",
-   "take": "Meri take: subsidy hamesha nahi chal sakti, ye sach hai. Lekin 'paisa bacha liya' tab hi qabil-e-bharosa hoga jab aglay jhatkay mein wo waqai awaam par lage. Abhi ke liye ye sirf ek waada hai, aur waaday yahan saste milte hain.",
-   "what": "PM fuel relief scheme aaj khatam ho gayi: Rs 80 arab relief, ministry ke mutabiq 2 crore khandaan mustafeed hue, aur sarkar kehti hai paisa aglay aalmi jhatkay ke liye bachaya gaya hai.",
-   "why": "Subsidy khatam honay ka matlab hai bike aur rickshaw walon ka haftawar Rs 500 band. Petrol ab bhi jang se pehle se 18.5 feesad mehnga hai, to bojh asal mein kam nahi hua, sirf sahara hata hai."
+  "https://www.geo.tv/latest/695846-pm-shehbaz-to-visit-oman-on-dec-21-22-inaugurate-business-forum": {
+   "what": "PM Shehbaz 21-22 December ko Oman ke daure par hain, Sultan se mulaqat aur Pakistan-Oman Business Forum ka iftitah karein ge; taluqaat ke 55 saal mukammal hue.",
+   "why": "Oman mein bari Pakistani community hai aur Gulf se tijarat aur remittance dono jurtay hain. Business forum asal deals mein badlay to faida aam aadmi tak pohonch sakta hai.",
+   "next": "Forum se koi asal muahida ya sarmaya-kari nikalti hai ya sirf tasveerein aur bayan reh jatay hain.",
+   "take": "Meri take: dauray aur forum tab kaam ke hain jab wapas aa kar koi factory, koi naukri, koi export order niklay. Warna ye sirf khabar hai. Nazar natijay par rakho, taqreeb par nahi."
   },
-  "https://www.dawn.com/news/2052510": {
-   "next": "Project waqt par mukammal hota hai ya qarz ki qistein pehle aur faida baad mein ata hai; load-shedding mein asal kami kab nazar ati hai.",
-   "take": "Meri take: qarz par qarz dekh kar khushi nahi hoti, lekin ye paisa kam az kam asal hardware par lag raha hai, elanon par nahi. Faisla is par hoga ke aam aadmi ke ghar voltage aur load-shedding mein farq kab parta hai.",
-   "what": "IsDB ne grid stability project ke liye $92.7 million manzoor kiye; kul $694.8 million ke project mein World Bank aur AIIB bhi shamil hain, paisa substations par STATCOM equipment par lagega.",
-   "why": "Grid mustahkam honay se outages kam aur renewable energy zyada shamil ho sakti hai — ye wo bunyadi kaam hai jis ke baghair sasti bijli ke saaray waaday khokhlay hain."
+  "https://www.brecorder.com/news/40454572": {
+   "what": "KSE-100 do hafton mein 4,704 points gir kar 169,086 par band hua, halanke IMF ki qist ayi, petrol sasta hua aur policy rate barqarar raha.",
+   "why": "Market ka thanda rehna batata hai ke sarmaya-kar abhi bhi ehtiyaat mein hain — tel ki qeemat aur saal ke aakhir ki portfolio tabdeeli dabao bana rahi hai.",
+   "next": "Aane walay haftay mein khareed wapas aati hai ya girawat jari rehti hai, aur tel ki qeemat kidhar jati hai.",
+   "take": "Meri take: achi khabron par bhi market girna sikhaata hai ke qeemat khabar se nahi, bharosay se banti hai. Chhota sarmaya-kar ho to girawat mein ghabra kar bechna sab se mehngi ghalti hoti hai — pehle seekho, phir paisa lagao."
   },
-  "https://www.timesofisrael.com/leading-google-ai-researcher-resigns-warns-tech-industry-risks-an-ai-chernobyl": {
-   "next": "METR mein us ki jaanch kya dikhati hai, aur baaki labs safety par raftaar kam karti hain ya race wese hi chalti hai.",
-   "take": "Meri take: 'Chernobyl' lafz darane ke liye hai, lekin baat wazan rakhti hai. Masla ye nahi ke AI kal duniya khatam karega; masla ye hai ke ek barri ghalti ke baad qanoon itna sakht ayega ke achay kaam bhi ruk jayengay.",
-   "what": "Google DeepMind ki interpretability team ke sarbarah Neel Nanda ne isteefa diya aur 'AI Chernobyl' ki warning di: models apni soch chhupana seekh rahe hain aur nigrani ka tareeqa 6-12 mah mein kamzor par sakta hai.",
-   "why": "Ye bahar ka tabsara nahi, andar ke sab se qareebi bande ki baat hai — wo shakhs jis ka kaam hi model ke andar jhankna tha, keh raha hai ke ab andar nazar nahi ata."
+  "https://www.brecorder.com/news/40453951": {
+   "what": "PTCL Flash Fiber 10 lakh subscribers paar kar gaya; company ka fiber doosray operators ko backhaul bhi deta hai aur 5G towers ko jorne mein kaam ayega.",
+   "why": "Fiber ghar tak pohonchna matlab taleem, remote work aur online karobar ke liye asal buniyad. Jitna tez internet, utnay zyada mauqay chhotay shehron ke logon ke liye bhi.",
+   "next": "PTCL naye shehron aur qeematon ka elan kab karta hai, aur quality asal mein behtar hoti hai ya sirf number barhta hai.",
+   "take": "Meri take: 10 lakh number acha hai lekin asal sawal ye hai ke Daska jese shehar mein aam ghar ko sasta aur tez fiber kab milega. Internet ab bijli jesi zaroorat hai — jahan pohonch gaya, wahan zindagi badal jati hai."
   }
- }
+ },
+ "mood": "🧮 Aaj ka mood 'proof aur bill' wala hai: ek taraf AI 60 saal purana math masla hal karne ka daawa kar raha hai aur Anthropic $2 trillion ki ho gayi, doosri taraf ghar par IMF ki shartein January ke bijli bill ki taraf ishara kar rahi hain — aur darmiyan mein Pakistan women ki tareekhi jeet dil khush kar gayi."
 }
