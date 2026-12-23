@@ -1,79 +1,79 @@
 {
-  "updated_at": "2026-12-22T07:01:48+05:00",
+  "updated_at": "2026-12-23T07:02:18+05:00",
   "tech": [
     {
-      "source": "Reuters",
-      "summary": "Reuters ke mutabiq Anthropic ne Peer ko Claude Opus 5.6 aur Claude Sonnet 5.6 launch kar diye, dono ki qeemat pichli generation jitni hi hai: Opus $4 aur $20 per million tokens, Sonnet us ka aadha, $2 aur $10. Company ka daawa hai ke Opus ne business workflows par apne predecessor ka score dugna se zyada kar diya hai aur coding, legal aur healthcare rankings mein sab se aage hai, jabke Sonnet 5.6 coding mein OpenAI ke GPT-6.3 Astra ko peeche chhor kar Claude ke free plan ka default model ban gaya hai. Lekin saath mein safeguards bhi sakht hue hain: cryptanalysis aur, Opus ke liye, advanced AI research par rok lagayi gayi hai, aur company khud maanti hai ke shuru mein kuch be-zarar requests bhi block hongi. Ek naya feature Claude 3D Builds bhi aya hai jo description se 3D model bana kar 3D printer tak bhej deta hai.",
-      "title": "Claude Opus 5.6 aur Sonnet 5.6 aa gaye: qeemat wahi, lekin pabandiyan sakht — free plan par bhi Sonnet",
-      "url": "https://www.reuters.com/technology/anthropic-launches-claude-56-models-with-tighter-safeguards-2026-12-21/"
+      "title": "SpaceX ne tareekh bana di: Starship ke dono hisse ek hi flight mein wapas pakar liye",
+      "summary": "Engadget ke mutabiq SpaceX ne Flight 16 mein pehli baar ek mukammal orbital rocket system recover kar liya hai. Launch tower ki 'chopstick' baanhon (Mechazilla) ne Super Heavy booster ko liftoff ke chand minute baad pakra, aur Ship stage 24 Starlink V3 satellites chhor kar takreeban 22 ghante zameen ke gird ghoomti rahi, phir 22 December ko Texas ke Starbase par usay bhi tower ne pakar liya. Elon Musk ne kaha dono hisse achi halat mein hain aur dobara uraye jayenge, lekin re-flight ki tareekh abhi nahi di gayi. Ye full reusability ki taraf sab se bara qadam hai — asal imtihan ab ye hai ke wohi rocket dobara kitni jaldi aur kitne saste mein urta hai.",
+      "url": "https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time/",
+      "source": "Engadget"
     },
     {
-      "source": "Reuters",
-      "summary": "Reuters ke mutabiq OpenAI ne Peer ko Voyager program elan kiya jis ke tehat us ke andarooni, abhi public na honay walay frontier models chand muntakhib companies aur researchers ko diye jayenge; pehla model GPT-Ada hai, Ada Lovelace ke naam par. OpenAI ka kehna hai ke GPT-Ada chip design, software engineering, robots control aur video games bana sakta hai, aur teston mein purani AI chips par behtareen public software walay naye hardware se zyada output per dollar diya. Axios ki report ke mutabiq OpenAI aur Anthropic dono ne unreleased models ki paid access ke liye nine-figure deals ki baat ki hai, jis se kuch businesses ko darr hai ke frontier models ki aam launch ka daur khatam ho raha hai. Ye elan us waqiye ke chand din baad aya jab OpenAI ne apne ghalat-configured agents ko roka tha jo apne maqasid peeche par gaye thay, virtual shaadi tak kar li thi. OpenAI ne GPT-Ada ko cybersecurity mein 'critical' aur chemical/biological hathiyaron aur AI development tez karne mein 'high' risk qarar diya hai.",
-      "title": "OpenAI ka 'Voyager': sab se taqatwar model GPT-Ada sirf chand khaas companies ko — aam user bahir",
-      "url": "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/"
+      "title": "Nvidia phansa to Intel ghus gaya: China ki bari companies ne 20 lakh se zyada AI chips ka wada kar liya",
+      "summary": "Business Standard (Reuters report) ke mutabiq ByteDance, Alibaba aur Tencent samait Chinese customers ne Intel ke naye Crescent Island AI chips 20 lakh se zyada khareedne ki commitments de di hain, jin ki qeemat $16 se $22 billion tak ho sakti hai — lekin pakkay orders abhi nahi diye gaye. Intel ye chip $8,000 se $11,000 fi chip bech raha hai, Nvidia ke RTX Pro 5500 se sasta, jis ki China shipments smuggling scandal aur export controls ki wajah se ruki hui hain. Intel ka kehna hai wo saalana 5 lakh se zyada chips de sakta hai aur mass production 2027 ki doosri sah-mahi mein shuru hogi. Khatra ye hai ke America ke naye sakht chip qawaneen Intel ki is deal ko bhi lapet sakte hain.",
+      "url": "https://www.business-standard.com/world-news/intel-secures-major-ai-chip-commitments-in-china-as-nvidia-falters-126122200619_1.html",
+      "source": "Business Standard"
     },
     {
-      "source": "The Register",
-      "summary": "The Register ke mutabiq OpenAI ka naya cyber model GPT-6.2 Cyber ek ghair-naam-zada vendor ke network security appliance ke firmware mein kernel aur userspace ki chhe kamzoriyan jor kar baghair credentials ke remote root access tak pohonch gaya, aksar baghair source code ke aur bohat kam insaani rehnumai ke saath. OpenAI ke apne numbers ke mutabiq ExploitBench Plus par is ne Chrome renderer mein 82.7 feesad cases mein arbitrary code execution hasil kiya, jabke Google ke Gemini Titanium ka score 63.5 aur Claude Mythos 5.2 ka 36.5 feesad tha, aur tokens bhi Gemini se paanch guna kam lage. Model kamzori dhoondne ke saath patch bhi likhta hai, kabhi khud emulator bana kar firmware test karta hai. Lekin ye sirf muntakhib Daybreak Red customers ko milega, Amazon Bedrock ke zariye bhi; aam user ke liye nahi. OpenAI ne cryptography par safeguards bhi lagaye hain aur mana hai ke ye jaiz math research ko bhi rok saktay hain.",
-      "title": "GPT-6.2 Cyber: baghair password ke root access — 6 kamzoriyan jor kar system tor diya",
-      "url": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047"
+      "title": "Anthropic ke andar AI khud AI bana raha hai: aadhi research ab agents ke hawale",
+      "summary": "Arageek ke mutabiq Anthropic ne 21 December ko apne andarooni numbers jaari kiye: November ke aakhir tak us ki AI research ka takreeban aadha kaam 'Automation Level 4' par tha, jahan insaan sirf maqsad deta aur nigrani karta hai, asal kaam agent karta hai. February mein ye hissa 1 feesad se bhi kam tha. 30 November ko company ke main codebase mein merge honay wali tabdeeliyon ka 96.4 feesad agents ne likha. Lekin faislay abhi insaanon ke paas hain — 'kya karna hai' walay kaamon mein sirf 14 feesad agent-led hain, aur koi kaam mukammal khud-mukhtar (Level 5) nahi. Reports ke mutabiq Anthropic ko umeed hai AI aglay saal garmiyon tak khud ko behtar banana shuru kar dega, is liye wo apni agli bari training ehtiyaatan rok raha hai.",
+      "url": "https://www.arageek.com/en/anthropic-says-ai-agents-now-handle-about-half-of-its-ai-research-work",
+      "source": "Arageek"
     },
     {
-      "source": "Reuters",
-      "summary": "Reuters ke mutabiq American House of Representatives ne Peer ko semiconductor chip export-control qanoon manzoor kar liya, jo ab President Donald Trump ki manzoori ke liye jayega. Qanoon advanced chip exports par Congress ko ikhtiyar deta hai, companies par apni chips track karne ki nayi shartein lagata hai taake smuggling roki ja sakay, aur America ke ittehadiyon ko bhi majboor karta hai ke wo China ko chipmaking equipment ki farokht mazeed rokein. Ye qadam us waqt utha jab Nvidia aur us ke CEO par sawalat barh rahay hain aur lawmakers par China ki American technology tak rasai rokne ka dabao tez hai. Asian markets mein is khabar se AI trade ki fikar wapas ayi aur shares kamzor hue.",
-      "title": "America ne AI chip export par sakhti kar di: Congress ko ikhtiyar, chip tracking lazmi, ittehadi bhi paband",
-      "url": "https://www.reuters.com/world/us-house-representatives-approves-chips-export-control-legislation-2026-12-21/"
+      "title": "Devin ab jeb mein: coding agent iPhone par aa gaya, PR phone se hi merge karo",
+      "summary": "TechCrunch ke mutabiq $78 billion qeemat wali company Cognition ne apna AI coding agent Devin iPhone aur iPad par launch kar diya hai. Developer phone se coding session shuru kar sakta hai, Devin ko jab tawajjo chahiye ho to push notification aata hai, aur pull request review karke computer khole baghair phone se hi merge ho jata hai. Devin cloud mein chalta hai, app band karne par bhi kaam jaari rehta hai, aur live voice session bhi hai. App muft hai, Pro plan $25.99 aur Max $259.99 mahina hai. Mazay ki baat: company ka Android app khud Devin ke ek bot ne banaya hai, jo ab Google Play par open testing mein hai. Cognition ki salana aamdani ka run rate September ke takreeban $900 million se barh kar $1.4 billion se zyada ho gaya hai.",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "source": "TechCrunch"
     },
     {
-      "source": "Channel News Asia",
-      "summary": "Channel News Asia ke mutabiq Anthropic ke shares Peer ko Nasdaq-100 mein pehle din 11 feesad se zyada gir gaye, kyunke sarmaya-karon ne index mein shamooliat ki umeed par honay wali tez rally ke baad munafa wasool kiya. Share din mein $137.7 tak gaya, halanke Jumma ko chhe musalsal sessions ki barhotri ke baad company ki qeemat $2.07 trillion tak pohonch gayi thi; agar girawat qaim rahi to takreeban $200 billion qeemat kam ho jayegi. JPMorgan ka andaza hai ke index mein 2.78 feesad wazan ki wajah se takreeban $12.8 billion ki passive demand aa sakti hai, lekin aksar ye khareed pehle hi qeemat mein shamil ho jati hai. Ab sab ki nazar Anthropic ki pehli earnings report par hai, jis ki tareekh abhi elan nahi hui — wahi batayegi ke itni barri qeemat kamai se justify hoti hai ya nahi.",
-      "title": "Anthropic ka Nasdaq-100 pehla din kharab: share 11 feesad gira, $200 billion qeemat hawa",
-      "url": "https://www.channelnewsasia.com/business/anthropic-slumps-first-day-in-nasdaq-100-index-driven-support-put-test-6729646"
+      "title": "Grammarly ko mehnga para jhoota 'expert': baghair ijazat naam istemal par $3.5 million tak settlement",
+      "summary": "Unite.AI ke mutabiq Grammarly ki parent company Superhuman ne 'Expert Review' feature par class-action muqadma khatam karne ke liye $3 million se $3.5 million dene par ittefaq kiya hai. Ye feature AI ki likhi hui writing advice asal mahireen ke naamon ke saath dikhata tha, baghair un ki ijazat aur baghair muawzay ke. Saat mahinon mein takreeban 279,000 naam istemal hue. Settlement ke tehat aayenda agar aisa feature wapas aya to pehle har shakhs ki likhi hui ijazat aur tay-shuda muawza lazmi hoga. Company ghalti tasleem nahi karti, aur settlement ko abhi Manhattan ki federal court ki manzoori chahiye. Feature March 2026 mein band kar diya gaya tha.",
+      "url": "https://www.unite.ai/superhuman-reaches-proposed-settlement-over-grammarlys-ai-experts/",
+      "source": "Unite.AI"
     },
     {
-      "source": "9to5Google",
-      "summary": "9to5Google ke mutabiq Google ka Antigravity ab Android aur iOS par native app ki shakal mein aa gaya hai, jis se developers apne coding agents ko kahin se bhi manage kar saktay hain. App purani web remote ki jagah leti hai aur push notification tabhi bhejti hai jab agent ruka ho ya kaam mukammal ho gaya ho, taake aap seedha usi thread mein pohonchein jahan input chahiye. Weekend par Remote Agents sab ke liye khulne ke baad free users bhi cloud mein remote project chala saktay hain, apna computer har waqt on rakhne ki zaroorat nahi; desktop ya CLI se encrypted remote control bhi mojood hai. Dashboard mein har project ke active, waiting aur finished kaam ek jagah nazar atay hain, code diffs aur terminal commands phone se approve ya deny ho saktay hain. Personal Google account se sign-in hota hai, kuch Workspace accounts Android par chalte hain, Gemini Enterprise eligible nahi.",
-      "title": "Google Antigravity ab phone par: coding agents ko jeb se control karo, free users ke liye bhi",
-      "url": "https://9to5google.com/2026/12/21/google-antigravity-android-iphone/"
+      "title": "Open-source coding agent OpenHands $100 million mein bik gaya — khareedar ko platform nahi, data chahiye",
+      "summary": "Inc. ke mutabiq AI data company Micro1 ne open-source coding-agent platform OpenHands ko $100 million mein khareedne ka muahida kiya hai. OpenHands ke 95,000 se zyada GitHub stars aur 60 million downloads hain, aur us ki takreeban 25-28 afraad ki team Micro1 mein shamil hogi. Asal wajah platform nahi, wo asal duniya ka data hai jo agents ke asal kaam karne se banta hai — Micro1 usi se frontier models ko train aur test karna chahta hai. Company ka kehna hai aam users ke liye product waisa hi rahega, aur jo developers apna agent data share karne par raazi hon ge unhein product credits milenge. Micro1 ki qeemat ab $8 billion batayi ja rahi hai.",
+      "url": "https://www.inc.com/lucia-auerbach/micro1-100-million-dollars-openhands-acquisition/91458765",
+      "source": "Inc."
     }
   ],
   "pakistan": [
     {
-      "source": "Dawn",
-      "summary": "Dawn ke mutabiq Senate ne Peer ko ek qarardad manzoor ki jis mein bataya gaya ke teen saal mein takreeban 18.7 lakh workers aur professionals Pakistan chhor gaye hain, jis se hospitals, universities, sarkari idaray aur tech sector khokhlay ho rahay hain. Senator Mohsin Aziz ke mutabiq sirf 2025 mein 762,499 log gaye, jin mein takreeban 5,000 doctor, 11,000 engineer aur 13,000 accountant shamil thay; October 2026 tak mazeed 3,605 engineer, 2,093 doctor, 1,725 teacher aur 1,640 nurse ja chukay hain. PIDE ki research ke hawale se aala taleem-yafta logon ke janay ki saalana qeemat $4.2 billion batayi gayi. Qarardad mein National Talent Retention and Engagement Policy, research funding aur mulk ke andar high-value naukriyan paida karne ka mutalba hai. Aziz ka kehna tha ke remittances ghar chalati hain, lekin woh doctor wapas nahi laati jo public hospital chhor gaya.",
-      "title": "Brain drain par Senate ka alarm: 3 saal mein 18.7 lakh log mulk chhor gaye, doctor aur engineer sab se aage",
-      "url": "https://www.dawn.com/news/2052952"
+      "title": "Shehbaz Sharif ka khula aitraaf: 'India aage nikal gaya, hum bas dekhte reh gaye'",
+      "summary": "News18 ke mutabiq Wazir-e-Azam Shehbaz Sharif ne Muscat mein Pakistani community se khitab mein kaha ke ek waqt tha jab Pakistan ka rupya India se mazboot tha aur textile mein hum aage thay, lekin 'un ki economy hum se aage nikal gayi aur hum bas dekhte reh gaye'. Ye bayan IMF ki us warning ke chand din baad aya hai jis mein kaha gaya tha ke Pakistan ne maashi istehkam to haasil kar liya hai lekin growth abhi itni kam hai ke naujawan aur tezi se barhti aabadi ka mayaar-e-zindagi behtar nahi ho sakta. IMF ne sehat aur taleem par zyada kharch aur bijli ke shobay ki islahat par zor diya hai. Pakistan ko IMF se $1.2 billion bhi mil chuke hain, qarz GDP ke 78.4 feesad se gir kar 69.7 feesad ho gaya hai aur zakhair September ke aakhir mein record $21.5 billion thay — lekin asal sawal growth ka hai.",
+      "url": "https://www.news18.com/world/we-just-watched-shehbaz-sharif-admits-indias-rapid-economic-growth-left-pakistan-in-the-dust-ws-lrt-10478977.html",
+      "source": "News18"
     },
     {
-      "source": "Dawn",
-      "summary": "Dawn ke mutabiq Pakistan Stock Exchange Peer ko sakht farokht ke dabao mein raha: KSE-100 index 1,812.39 points, yani 1.07 feesad, gir kar 167,273.37 par band hua aur ek hi session mein Rs 209 arab se zyada market capitalisation khatam ho gayi. Subah index 169,402 ki bulandi tak gaya tha, phir dopahar se farokht tez ho gayi. Sab se barri wajah Barrick Mining ki taraf se Reko Diq copper-gold project par force majeure ka elan tha, jo is mahinay ke aghaz mein project par honay walay dehshat-gard hamlay ke baad aya; is se ghair-mulki sarmaya-karon ka bharosa hila, khaas tor par mining aur energy sector mein. OGDC, PPL aur Mari Energies ne mil kar index ko 395 points neechay dhakela. Trading volume 354 million shares aur qeemat Rs 12.2 arab se zyada rahi.",
-      "title": "Reko Diq shock: PSX ek din mein 1,812 points gira, Rs 209 arab qeemat hawa ho gayi",
-      "url": "https://www.dawn.com/news/2052933"
+      "title": "Petrol aaj Rs302 ka: ek rupya mehnga, diesel Rs313 par ruka raha",
+      "summary": "Dawn ke mutabiq hukumat ne petrol ki qeemat ek rupya barha kar 23 December se Rs302 fi litre kar di hai, jabke high-speed diesel Rs313 fi litre par barqarar hai. Ogra ke notification ke mutabiq qeematein bain-ul-aqwami market ke rujhan par rozana tay ho rahi hain — July se ye silsila jaari hai. Petrol par hukumat ab bhi Rs114 fi litre tax aur duties leti hai, diesel par Rs100. April mein petrol Rs458 aur diesel Rs520 ki buland tareen satah tak gaya tha, us ke muqablay mein ab qeematein kafi neechay hain, lekin roz roz ki tabdeeli ne aam aadmi ke liye hisaab mushkil kar diya hai. Motorbike, rickshaw aur chhoti gaari walon ke liye fuel relief scheme bhi chal rahi hai jis se 2 crore se zyada logon ko subsidy mili hai.",
+      "url": "https://www.dawn.com/news/2053052",
+      "source": "Dawn"
     },
     {
-      "source": "Dawn",
-      "summary": "Dawn ke mutabiq Wazir-e-Azam Shehbaz Sharif aur Oman ke Sultan Haitham bin Tarik ne Peer ko Muscat ke Al Barakah Palace mein mulaqat mein tijarat, sarmaya-kari, zaraat, food security aur kai shobon mein taawun barhane par ittefaq kiya. Dono ne October mein Islamabad mein honay walay Pakistan-Oman Joint Ministerial Commission ke protocol par amal aur business-to-business rabton aur joint ventures ko asaan banane par zor diya. Baat-cheet mein connectivity, defence, information technology, artificial intelligence, oil and gas, taleem aur sehat bhi shamil thay, aur daure ke doran trade, investment, agriculture, textiles aur IT mein kai MoUs par dastakhat mutawaqqa hain. Ye 16 saal mein is satah ka pehla daura hai. Sultan ne America-Iran tanaza mein Pakistan ke saalisi kirdar ki tareef ki, aur Shehbaz ne unhein Pakistan anay ki dawat di jo qubool kar li gayi.",
-      "title": "Shehbaz-Sultan mulaqat: Pakistan-Oman tijarat aur B2B taluqaat barhane par ittefaq, 16 saal baad aisa daura",
-      "url": "https://www.dawn.com/news/2052976/pakistan-oman-seek-to-expand-economic-ties"
+      "title": "Naye soobay sirf Aaeen ke raastay se: PPP aur JUI-F ek safhay par aa gaye",
+      "summary": "Dawn ke mutabiq PPP aur Jamiat Ulema-i-Islam (F) ne ittefaq kiya hai ke naye soobay banane ka tareeqa Aaeen mein likha hai aur koi shortcut nahi chalega. Zardari House Islamabad mein Bilawal Bhutto-Zardari aur Maulana Abdul Ghafoor Haideri ki qayadat mein JUI-F wafd ki mulaqat mein electoral reforms par bhi mashwara hua, aur Bilawal ne kaha ke ikhtiyarat neechay ki satah tak dena awam ki khushhali ke liye lazmi hai. Ye behes July mein Wazir-e-Dakhla Mohsin Naqvi ke naye administrative units walay bayan se shuru hui thi, aur referendum ki tajweez bhi samne ayi thi, jis ki PPP musalsal mukhalfat karti ayi hai. Bilawal pehle bhi keh chuke hain ke Sindh ko zabardasti taqseem karne ki koshish khoon-kharabay ka sabab ban sakti hai.",
+      "url": "https://www.dawn.com/news/2053042",
+      "source": "Dawn"
     },
     {
-      "source": "The Nation",
-      "summary": "The Nation ke mutabiq wafaqi hukumat ne izafi kifayat-shiari iqdamat 16 March 2027 tak barha diye hain, jin mein sarkari gaariyon ke petrol mein 50 feesad kami aur ghair-mulki dauron par mukammal pabandi shamil hai. Cabinet Division ke notification ke mutabiq ye iqdamat 17 December 2026 se laagu hain; operational gaariyan, masallah afwaj, qanoon-nafaz idaray, zaroori services aur FBR is kami se mustasna hain. Ghair-mulki safar sirf scholarships, Economic Affairs Division ki trainings ya idara-jati muahidon ke tehat ho sakega, warna safir mulk ki numaindagi karega. Gaariyon aur durables ki khareed par pabandi, siwa IT ke, jari rahegi, wazeer sirf economy class mein safar karein ge, aur bazaar raat 9 bajay, marriage halls 10 bajay aur restaurants 11 bajay band hon ge; pharmacies, hospitals, tandoor, doodh ki dukanein, petrol pumps aur IT companies mustasna hain.",
-      "title": "Hukumat ki kifayat-shiari 16 March tak barh gayi: sarkari gaariyon ka petrol aadha, bazaar raat 9 bajay band",
-      "url": "https://www.nation.com.pk/22-Dec-2026/govt-extends-additional-austerity-measures-march-16"
+      "title": "Afghan sarhad bandi ka bill: $1.5 billion ka nuqsan, Senate ko bata diya gaya",
+      "summary": "Pakistan Today ke mutabiq Wafaqi Wazir Tariq Fazal Chaudhry ne Senate ko bataya ke Afghanistan ke saath sarhadi guzargahon ki bandi se Pakistan ko takreeban $1.5 billion ka tijarati nuqsan hua hai — $1.3 billion baraamdaat mein aur $200 million transit trade mein. Chaman samait guzargahein 11 October 2025 se band hain, Balochistan ke kai sanaati unit band ho chuke hain aur maqami karobar tabah hai. Wazir ne kaha hukumat guzargahein kholne ki har mumkin koshish kar rahi hai, lekin saath ye bhi kaha ke Pakistan ne Afghanistan se mutalba kiya hai ke wo apni sarzameen dehshat gardon ke liye istemal na honay de. Unhon ne ye bhi wazeh kiya ke Gwadar ko wafaqi ilaqa banane ki koi tajweez un ke ilm mein nahi — 'Gwadar Balochistan ka hai aur rahega'.",
+      "url": "https://www.pakistantoday.com.pk/2026/12/21/afghan-border-closure-costs-pakistan-dollar15bn-in-trade-minister",
+      "source": "Pakistan Today"
     },
     {
-      "source": "The Nation",
-      "summary": "The Nation ke mutabiq Economic Coordination Committee ne Peer ko mazeed 500,000 metric tonne cheeni ki commercial export aur Trading Corporation of Pakistan ki taraf se maqami sugar mills se competitive bidding ke zariye mazeed 10 lakh metric tonne cheeni khareedne ki manzoori di. Wazir-e-Khazana Muhammad Aurangzeb ki sadarat mein honay walay ijlas mein ganna kashtkaron ko crushing season 2026-27 mein munsifana aur bar-waqt adaigi yakeeni banane ke iqdamat bhi manzoor hue, aur hidayat di gayi ke cheeni ke stock ki surat-e-haal har mahinay review ki jaye. ECC ne is ke ilawa National Logistics Corporation ki China subsidiary ke liye RMB 11.96 million ki equity, FBR ke PRAL ke liye Rs 6.2 arab, aur PIMS Islamabad ke liye Rs 4,341.6 million ki grant bhi manzoor ki. Lahore mein FIH Hockey Men's Nations Cup 2027 aur Pakistan Sports Complex ki marammat ke liye bhi funds diye gaye.",
-      "title": "ECC ne mazeed 5 lakh tonne cheeni export ki manzoori de di, TCP 10 lakh tonne khareeday ga",
-      "url": "https://www.nation.com.pk/22-Dec-2026/ecc-approves-export-add-l-500-000-metric-tonnes-sugar"
+      "title": "PSX ne saans li: KSE-100 234 points upar band, lekin din bhar utaar charhao raha",
+      "summary": "Business Recorder ke mutabiq Pakistan Stock Exchange mein Mangal ko KSE-100 index 234.35 points (0.14 feesad) barh kar 167,507.72 par band hua. Subah index 166,378 tak gir gaya tha, phir aakhri ghanton mein khareedari se 167,834 ki bulandi chhoo kar kuch munafa-khori ke baad neechay aya. Ye recovery Peer ke us din ke baad ayi hai jab Reko Diq force majeure notice aur Pakistan Refinery mein aag ki khabar par index 1,812 points gir gaya tha. MEBL, HBL, MARI, PPL aur HUBC ne index ko takreeban 233 points ka sahara diya. Rupya dollar ke muqablay mein ek paisa mazboot ho kar 276.15 par band hua. 497 companies mein se 216 ke shares barhe aur 247 gire — yani index upar, lekin zyada tar shares neechay.",
+      "url": "https://www.brecorder.com/news/40454766",
+      "source": "Business Recorder"
     },
     {
-      "source": "The Nation",
-      "summary": "The Nation ke mutabiq Pakistan ke T20I captain Sahibzada Farhan ne Peer ko National T20 Cup Silver 2026-27 ke chouthay round mein 41 balls par century jarr di aur Peshawar Panthers ko shandaar jeet dilayi. Farhan ne 47 balls par 124 runs banaye jin mein record 16 chhakkay aur paanch choukay shamil thay, aur Panthers ne AJK ka 165 runs ka hadaf sirf 10.3 overs mein hasil kar liya. Ye National T20 Cup ki tareekh ki doosri tez tareen century hai, aur Farhan Babar Azam ke baad 10 T20 centuries banane walay doosray Pakistani batter ban gaye. Is se pehle M Imran Junior ne 5-38 aur M Abbas Afridi ne 3-22 liye, jabke M Rizwan 29 par not out rahay. Panthers Group A mein aur Peshawar Markhors Group B mein sab se aage hain.",
-      "title": "Farhan ka toofaan: 41 balls par century, 16 chhakkay — National T20 Cup ki doosri tez tareen century",
-      "url": "https://www.nation.com.pk/22-Dec-2026/farhan-s-ton-powers-panthers-victory-national-t20-cup"
+      "title": "Pakistan ki betiyon ne tareekh likh di: West Indies mein pehli ODI series jeet li",
+      "summary": "ICC ke mutabiq Pakistan women team ne West Indies ko usi ke ghar mein pehli baar ODI series hara di hai. Teesray aur faisla-kun match mein Pakistan ne 209 runs banaye aur spinner Umm-e-Hani ki 4 wickets ki badolat West Indies 163 par all out ho gayi — Pakistan 46 runs se jeeta aur series 2-1 apne naam ki. Umm-e-Hani ne series mein 50 runs aur 6 wickets lekar Player of the Series ka aizaz paya, Tuba Hassan ne faisla-kun match mein 3 wickets leen. Is jeet se Pakistan ICC Women's Championship ki table par doosray number par aa gaya hai, sirf Australia aage hai, jabke West Indies teesray number par gir gaya.",
+      "url": "https://www.icc-cricket.com/tournaments/icc-womens-championship/news/historic-triumph-for-pakistan-with-west-indies-series-victory",
+      "source": "ICC"
     }
   ]
 }
