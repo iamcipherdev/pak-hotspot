@@ -1,79 +1,79 @@
 {
-  "updated_at": "2026-12-23T07:02:18+05:00",
+  "updated_at": "2026-12-24T07:00:57+05:00",
   "tech": [
     {
-      "title": "SpaceX ne tareekh bana di: Starship ke dono hisse ek hi flight mein wapas pakar liye",
-      "summary": "Engadget ke mutabiq SpaceX ne Flight 16 mein pehli baar ek mukammal orbital rocket system recover kar liya hai. Launch tower ki 'chopstick' baanhon (Mechazilla) ne Super Heavy booster ko liftoff ke chand minute baad pakra, aur Ship stage 24 Starlink V3 satellites chhor kar takreeban 22 ghante zameen ke gird ghoomti rahi, phir 22 December ko Texas ke Starbase par usay bhi tower ne pakar liya. Elon Musk ne kaha dono hisse achi halat mein hain aur dobara uraye jayenge, lekin re-flight ki tareekh abhi nahi di gayi. Ye full reusability ki taraf sab se bara qadam hai — asal imtihan ab ye hai ke wohi rocket dobara kitni jaldi aur kitne saste mein urta hai.",
-      "url": "https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time/",
-      "source": "Engadget"
-    },
-    {
-      "title": "Nvidia phansa to Intel ghus gaya: China ki bari companies ne 20 lakh se zyada AI chips ka wada kar liya",
-      "summary": "Business Standard (Reuters report) ke mutabiq ByteDance, Alibaba aur Tencent samait Chinese customers ne Intel ke naye Crescent Island AI chips 20 lakh se zyada khareedne ki commitments de di hain, jin ki qeemat $16 se $22 billion tak ho sakti hai — lekin pakkay orders abhi nahi diye gaye. Intel ye chip $8,000 se $11,000 fi chip bech raha hai, Nvidia ke RTX Pro 5500 se sasta, jis ki China shipments smuggling scandal aur export controls ki wajah se ruki hui hain. Intel ka kehna hai wo saalana 5 lakh se zyada chips de sakta hai aur mass production 2027 ki doosri sah-mahi mein shuru hogi. Khatra ye hai ke America ke naye sakht chip qawaneen Intel ki is deal ko bhi lapet sakte hain.",
-      "url": "https://www.business-standard.com/world-news/intel-secures-major-ai-chip-commitments-in-china-as-nvidia-falters-126122200619_1.html",
-      "source": "Business Standard"
-    },
-    {
-      "title": "Anthropic ke andar AI khud AI bana raha hai: aadhi research ab agents ke hawale",
-      "summary": "Arageek ke mutabiq Anthropic ne 21 December ko apne andarooni numbers jaari kiye: November ke aakhir tak us ki AI research ka takreeban aadha kaam 'Automation Level 4' par tha, jahan insaan sirf maqsad deta aur nigrani karta hai, asal kaam agent karta hai. February mein ye hissa 1 feesad se bhi kam tha. 30 November ko company ke main codebase mein merge honay wali tabdeeliyon ka 96.4 feesad agents ne likha. Lekin faislay abhi insaanon ke paas hain — 'kya karna hai' walay kaamon mein sirf 14 feesad agent-led hain, aur koi kaam mukammal khud-mukhtar (Level 5) nahi. Reports ke mutabiq Anthropic ko umeed hai AI aglay saal garmiyon tak khud ko behtar banana shuru kar dega, is liye wo apni agli bari training ehtiyaatan rok raha hai.",
-      "url": "https://www.arageek.com/en/anthropic-says-ai-agents-now-handle-about-half-of-its-ai-research-work",
-      "source": "Arageek"
-    },
-    {
-      "title": "Devin ab jeb mein: coding agent iPhone par aa gaya, PR phone se hi merge karo",
-      "summary": "TechCrunch ke mutabiq $78 billion qeemat wali company Cognition ne apna AI coding agent Devin iPhone aur iPad par launch kar diya hai. Developer phone se coding session shuru kar sakta hai, Devin ko jab tawajjo chahiye ho to push notification aata hai, aur pull request review karke computer khole baghair phone se hi merge ho jata hai. Devin cloud mein chalta hai, app band karne par bhi kaam jaari rehta hai, aur live voice session bhi hai. App muft hai, Pro plan $25.99 aur Max $259.99 mahina hai. Mazay ki baat: company ka Android app khud Devin ke ek bot ne banaya hai, jo ab Google Play par open testing mein hai. Cognition ki salana aamdani ka run rate September ke takreeban $900 million se barh kar $1.4 billion se zyada ho gaya hai.",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "title": "Altman khud bol para: 'AI kuch cheezon mein insaan se zyada smart ho gayi' — ab government agency banao",
+      "summary": "TechCrunch ke mutabiq OpenAI ke CEO Sam Altman ne America ki government se ek nayi federal agency banane ka mutalba kiya hai jo logon ko AI ke nuqsan se bachaye. Altman ne X par likha ke models ab kuch ahem cheezon mein insaanon se zyada smart hain aur ye ek bunyadi tabdeeli hai jis par government ko tawajjo deni hogi. Un ki tajweez hai ke agency sirf sab se taqatwar AI labs aur un systems par nazar rakhe jo baray nuqsan ki salahiyat rakhte hain, un par 'common capability limits' aur safety case ki shartein lagaye. Altman ka kehna hai ke aakhir mein agency ko ye bhi tay karna hoga ke AI insaan ke muqablay mein kitni smart ho sakti hai taake control insaan ke paas rahe. Anthropic ke Dario Amodei aur Elon Musk bhi pehle AI ki raftaar kam karne par ittefaq kar chuke hain, lekin doosray AI leaders ne abhi Altman ki tajweez par jawab nahi diya.",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
       "source": "TechCrunch"
     },
     {
-      "title": "Grammarly ko mehnga para jhoota 'expert': baghair ijazat naam istemal par $3.5 million tak settlement",
-      "summary": "Unite.AI ke mutabiq Grammarly ki parent company Superhuman ne 'Expert Review' feature par class-action muqadma khatam karne ke liye $3 million se $3.5 million dene par ittefaq kiya hai. Ye feature AI ki likhi hui writing advice asal mahireen ke naamon ke saath dikhata tha, baghair un ki ijazat aur baghair muawzay ke. Saat mahinon mein takreeban 279,000 naam istemal hue. Settlement ke tehat aayenda agar aisa feature wapas aya to pehle har shakhs ki likhi hui ijazat aur tay-shuda muawza lazmi hoga. Company ghalti tasleem nahi karti, aur settlement ko abhi Manhattan ki federal court ki manzoori chahiye. Feature March 2026 mein band kar diya gaya tha.",
-      "url": "https://www.unite.ai/superhuman-reaches-proposed-settlement-over-grammarlys-ai-experts/",
-      "source": "Unite.AI"
+      "title": "Trump ke paas 1 January tak ka waqt: AI chips China ko rokne wala bill sign kare, veto kare ya chup rahe?",
+      "summary": "Reuters ke mutabiq Nvidia scandal ke baad American Congress ne AI chip exports par sakht pabandiyon wala bill pass kar diya hai, jo 21 December ko President Trump ko mil gaya aur faislay ki deadline 1 January hai. Bill qanoon bana to chip exports par Congress ki nigrani barhegi, companies ko chips track karna hoga taake smuggling ruke, aur ittehadi mulkon par bhi dabao parega ke wo China ko chip banane wali machinery na dein. Trump ne abhi haan ya na nahi kahi; Wall Street Journal ke mutabiq unhon ne bill ko American chip industry aur China se taluqaat ke liye nuqsandeh kaha aur kaha ke sirf sab se advanced chips roki jayein, baaki bech do. Reuters ke mutabiq China jawab mein rare earths ki exports par sakht pabandi, hatta ke mukammal ban, par ghaur kar raha hai — ye wohi khaam maal hai jis ke baghair phone se F-35 tak sab ruk sakta hai. Agar Trump 1 January tak kuch na karein to bill baghair un ke dastakhat ke qanoon ban jayega; veto hua to Congress ko do-tihaai aksariyat chahiye hogi, aur dono aiwanon ne bill mutafiqa tor par pass kiya tha.",
+      "url": "https://www.reuters.com/legal/government/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-2026-12-23/",
+      "source": "Reuters"
     },
     {
-      "title": "Open-source coding agent OpenHands $100 million mein bik gaya — khareedar ko platform nahi, data chahiye",
-      "summary": "Inc. ke mutabiq AI data company Micro1 ne open-source coding-agent platform OpenHands ko $100 million mein khareedne ka muahida kiya hai. OpenHands ke 95,000 se zyada GitHub stars aur 60 million downloads hain, aur us ki takreeban 25-28 afraad ki team Micro1 mein shamil hogi. Asal wajah platform nahi, wo asal duniya ka data hai jo agents ke asal kaam karne se banta hai — Micro1 usi se frontier models ko train aur test karna chahta hai. Company ka kehna hai aam users ke liye product waisa hi rahega, aur jo developers apna agent data share karne par raazi hon ge unhein product credits milenge. Micro1 ki qeemat ab $8 billion batayi ja rahi hai.",
-      "url": "https://www.inc.com/lucia-auerbach/micro1-100-million-dollars-openhands-acquisition/91458765",
-      "source": "Inc."
+      "title": "Meta ke smart glasses par aaj Holland mein faisla: chhup kar filming ka ilzaam, Punjab mein pehle hi pabandi",
+      "summary": "Reuters ke mutabiq aaj 24 December ko Amsterdam ki adalat faisla karegi ke Meta Netherlands mein apne smart glasses bech sakta hai ya nahi. Digital rights groups ka kehna hai ke ye glasses auraton aur bachon ki chhup kar filming aur aas paas ke logon ka data ikattha karna boht aasan bana dete hain. Meta ka jawab hai ke glasses par recording ke waqt wazeh warning light jalti hai aur light dhakne par recording khud ruk jati hai, lekin consumer group Consumentenbond ka kehna hai ke unhon ne light par sticker laga kar bhi filming kar li. Omdia ke mutabiq Meta ne pichle saal 74 lakh AI glasses bheje, jo duniya bhar ka 89% hai. Ye masla sirf Europe ka nahi: France mein tehqeeqat, Texas aur California mein jaanch, South Korea mein nayi guidelines, Norway mein pabandi ki tajweez — aur Pakistan ke Punjab mein in glasses par aarzi pabandi pehle se lagi hui hai. Ek German survey mein 76% logon ne kaha ke wo smart glasses se record hona pasand nahi karte.",
+      "url": "https://www.reuters.com/world/asia-pacific/meta-smart-glasses-could-face-dutch-ban-over-privacy-backlash-2026-12-23/",
+      "source": "Reuters"
+    },
+    {
+      "title": "Bina steering, bina pedal: Tesla ne pehli Cybercab aam customer ko de di, tehqeeqat saath saath chal rahi hai",
+      "summary": "Reuters ke mutabiq Tesla ne apni pehli Cybercab kisi bahir ke customer ko deliver kar di hai — ye wohi do-seater robotaxi hai jis mein na steering wheel hai, na pedal. CEO Elon Musk ne X par delivery ki tasdeeq ki. Cybercab 2024 mein pesh hui thi aur is saal September mein Austin, Texas mein is ki commercial service shuru hui; ab ye Tesla ke apne ride-hailing fleet se nikal kar private khareedaron tak ja rahi hai. Lekin saath hi American safety regulator NHTSA September se tehqeeqat kar raha hai ke Tesla ne steering, brake pedal aur sheeshon ke baghair gaari ko federal safety standards ke mutabiq kaisay certify kiya; ye jaanch takreeban 1,000 gaariyon ko cover karti hai, lekin abhi ye koi sabit shuda khilaf-warzi nahi hai. Qeemat chune hue khareedaron ke liye $29,990 hai, upar se self-driving ke liye $299 mahina subscription, aur gaari sirf un ilaqon mein chal sakti hai jahan Tesla ki robotaxi service manzoor hai.",
+      "url": "https://www.reuters.com/business/autos-transportation/tesla-delivers-first-cybercab-private-customer-amid-us-scrutiny-2026-12-23/",
+      "source": "Reuters"
+    },
+    {
+      "title": "AI hamla karega to AI hi bachayega: Palo Alto Networks Terra Security khareed raha hai, qeemat $550 million ki khabar",
+      "summary": "TechCrunch ke mutabiq cybersecurity giant Palo Alto Networks ne Israeli startup Terra Security khareedne ka elaan kiya hai; qeemat resmi tor par nahi batayi gayi, lekin Israeli outlet Calcalist ke mutabiq deal $550 million ki hai. Terra ka kaam hai companies ke networks aur web apps ko AI agents aur insaani testers dono se stress-test karna — yani khud nakli hamlay karke kamzoriyan dhoondna, taake asal hamla-awar se pehle wo band ho jayein. Palo Alto ka kehna hai ke open-source hacking tools phailne ke baad AI-driven hamlay barh gaye hain, is liye Terra ki technology un ke products mein shamil ki jayegi. CEO Nikesh Arora ke alfaaz mein maqsad hai ke idaray kamzoriyan 'AI attackers ke weaponize karne se pehle' dhoond kar theek kar lein.",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "AI dost ki qeemat $999 mahina: Friend pendant ab kaam bhi karega, lekin jeb khaali kar ke",
+      "summary": "TechCrunch ke mutabiq AI pendant banane wali startup Friend ne apna rukh badal liya hai: necklace jaisi device aam logon mein maqbool nahi hui, to ab ye sirf AI dost nahi, AI agent bhi banega jo web browse karega aur tumhari taraf se khareedari bhi kar sakega. Asal hairani qeemat hai — pendant ke saath service $999 mahina, yani saal ke takreeban $12,000. Sirf web wali service $199 mahina hai aur muft mein mahinay ke sirf 50 messages milenge. Founder Avi Schiffmann ka kehna hai ke ek active user par inference ka kharcha hi $500 se $900 mahina aata hai, is liye qeemat majboori hai; un ke alfaaz mein 'friendship ek premium experience hai'. Company ke paas is waqt 5,000 users hain jin mein se chand sau ke paas pendant hai. Naya pendant 40 ghantay battery ke saath Christmas tak farokht ke liye aane aur aglay haftay shipping shuru honay ki baat hai.",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "source": "TechCrunch"
     }
   ],
   "pakistan": [
     {
-      "title": "Shehbaz Sharif ka khula aitraaf: 'India aage nikal gaya, hum bas dekhte reh gaye'",
-      "summary": "News18 ke mutabiq Wazir-e-Azam Shehbaz Sharif ne Muscat mein Pakistani community se khitab mein kaha ke ek waqt tha jab Pakistan ka rupya India se mazboot tha aur textile mein hum aage thay, lekin 'un ki economy hum se aage nikal gayi aur hum bas dekhte reh gaye'. Ye bayan IMF ki us warning ke chand din baad aya hai jis mein kaha gaya tha ke Pakistan ne maashi istehkam to haasil kar liya hai lekin growth abhi itni kam hai ke naujawan aur tezi se barhti aabadi ka mayaar-e-zindagi behtar nahi ho sakta. IMF ne sehat aur taleem par zyada kharch aur bijli ke shobay ki islahat par zor diya hai. Pakistan ko IMF se $1.2 billion bhi mil chuke hain, qarz GDP ke 78.4 feesad se gir kar 69.7 feesad ho gaya hai aur zakhair September ke aakhir mein record $21.5 billion thay — lekin asal sawal growth ka hai.",
-      "url": "https://www.news18.com/world/we-just-watched-shehbaz-sharif-admits-indias-rapid-economic-growth-left-pakistan-in-the-dust-ws-lrt-10478977.html",
-      "source": "News18"
+      "title": "Pakistan khala ki taraf: PakSat-2 aur Pakistan Space Centre ke liye Rs73.8 billion manzoor",
+      "summary": "Express Tribune ke mutabiq ECNEC ne Deputy Prime Minister Ishaq Dar ki sadarat mein PakSat-2 satellite takreeban Rs37 billion aur Pakistan Space Centre Rs36.8 billion mein manzoor kar liya hai; kul mila kar ek darjan development projects Rs375 billion ke approve hue. PakSat-2 puranay PakSat-1R ki jagah lega aur PakSat-MM1 ka backup hoga taake mulk ki satellite communication kabhi band na ho. Space Centre mein Pakistan ke andar hi 5-ton class tak ke satellites banana, jorna aur test karna mumkin hoga. Dilchasp baat ye hai ke ye centre Chinese concessional loan ke baghair banega — wo loan agreement paanch saal se zyada koshishon ke bawajood sign nahi ho saka aur framework expire ho gaya, jis se project pehle hi late ho chuka hai. ECNEC ne Gwadar Eastbay Expressway Phase-II (Rs30.1 billion), Sindh Secondary Education Project (Rs35 billion, 2027-2031) aur Balochistan ke Basol Dam (Rs25.5 billion) samait doosray projects bhi manzoor kiye.",
+      "url": "https://tribune.com.pk/story/2647145/ecnec-approves-rs738b-for-paksat-2-space-centre",
+      "source": "Express Tribune"
     },
     {
-      "title": "Petrol aaj Rs302 ka: ek rupya mehnga, diesel Rs313 par ruka raha",
-      "summary": "Dawn ke mutabiq hukumat ne petrol ki qeemat ek rupya barha kar 23 December se Rs302 fi litre kar di hai, jabke high-speed diesel Rs313 fi litre par barqarar hai. Ogra ke notification ke mutabiq qeematein bain-ul-aqwami market ke rujhan par rozana tay ho rahi hain — July se ye silsila jaari hai. Petrol par hukumat ab bhi Rs114 fi litre tax aur duties leti hai, diesel par Rs100. April mein petrol Rs458 aur diesel Rs520 ki buland tareen satah tak gaya tha, us ke muqablay mein ab qeematein kafi neechay hain, lekin roz roz ki tabdeeli ne aam aadmi ke liye hisaab mushkil kar diya hai. Motorbike, rickshaw aur chhoti gaari walon ke liye fuel relief scheme bhi chal rahi hai jis se 2 crore se zyada logon ko subsidy mili hai.",
-      "url": "https://www.dawn.com/news/2053052",
+      "title": "Paktika par Pakistani airstrikes: Islamabad kehta hai militants maray, Kabul aur UN kehtay hain shehri bhi",
+      "summary": "Qatar Tribune (DPA report) ke mutabiq Pakistan ne Afghanistan ke Paktika province mein raat ko airstrikes ki tasdeeq ki hai, lekin halakaton par dono taraf ke bayanat mukhtalif hain. Wazir-e-Ittilaat Attaullah Tarar ne X par kaha ke kai militants, jin mein commanders bhi shamil hain, maray gaye; Pakistani intelligence sources ne DPA ko bataya ke nishana Taliban se juray Hafiz Gul Bahadur group ka compound tha. Doosri taraf Taliban ke deputy spokesman Hamdullah Fitrat ka kehna hai ke private gharon ko nishana banaya gaya aur 12 shehri, zyada tar auratein aur bachay, halak aur takreeban 20 zakhmi hue. Afghanistan mein UN mission (UNAMA) ke mutabiq kam az kam 8 shehri halak aur 19 zakhmi hue. Dono mulkon ke taluqaat security khadshaat par pehle se kashida hain, aur in mutazaad daawon ki azaad tasdeeq abhi saamne nahi aayi.",
+      "url": "https://www.qatar-tribune.com/article/271151/world/deaths-reported-as-pakistan-strikes-afghanistan",
+      "source": "Qatar Tribune (DPA)"
+    },
+    {
+      "title": "Petrol aaj Rs303, diesel Rs314: doosray din bhi ek ek rupya mehnga",
+      "summary": "Dawn ke mutabiq government ne OGRA ke notification ke zariye petrol aur diesel dono ek ek rupya mehnga kar diye hain — aaj 24 December ko petrol Rs303 fi litre aur diesel Rs314 fi litre milega. Qeematon mein government ka hissa ab bhi bara hai: petrol ke har litre par Rs114 aur diesel par Rs100 taxes aur duties ki mad mein liye ja rahe hain. Ye qeematein November ki kamiyon ke baad July wali satah (petrol Rs316.15, diesel Rs354.35) se neechay hain, lekin rozana ki bunyad par tabdeeli ka silsila July se chal raha hai kyunke cabinet ne OGRA ko international market dekh kar roz qeemat tay karne ka ikhtiyar de diya hai. PM Fuel Relief Scheme ke tehat September se ab tak 2 crore se zyada logon ko Rs72 billion se zyada subsidy mil chuki hai, jo motorcycle, rickshaw aur 800cc tak ki gaariyon walon ke liye hai. Petrol mehnga honay ka seedha asar middle aur lower-middle class par parta hai, jabke diesel mehnga ho to transport aur bijli ke zariye har cheez mehngi hoti hai.",
+      "url": "https://www.dawn.com/news/2053268",
       "source": "Dawn"
     },
     {
-      "title": "Naye soobay sirf Aaeen ke raastay se: PPP aur JUI-F ek safhay par aa gaye",
-      "summary": "Dawn ke mutabiq PPP aur Jamiat Ulema-i-Islam (F) ne ittefaq kiya hai ke naye soobay banane ka tareeqa Aaeen mein likha hai aur koi shortcut nahi chalega. Zardari House Islamabad mein Bilawal Bhutto-Zardari aur Maulana Abdul Ghafoor Haideri ki qayadat mein JUI-F wafd ki mulaqat mein electoral reforms par bhi mashwara hua, aur Bilawal ne kaha ke ikhtiyarat neechay ki satah tak dena awam ki khushhali ke liye lazmi hai. Ye behes July mein Wazir-e-Dakhla Mohsin Naqvi ke naye administrative units walay bayan se shuru hui thi, aur referendum ki tajweez bhi samne ayi thi, jis ki PPP musalsal mukhalfat karti ayi hai. Bilawal pehle bhi keh chuke hain ke Sindh ko zabardasti taqseem karne ki koshish khoon-kharabay ka sabab ban sakti hai.",
-      "url": "https://www.dawn.com/news/2053042",
-      "source": "Dawn"
-    },
-    {
-      "title": "Afghan sarhad bandi ka bill: $1.5 billion ka nuqsan, Senate ko bata diya gaya",
-      "summary": "Pakistan Today ke mutabiq Wafaqi Wazir Tariq Fazal Chaudhry ne Senate ko bataya ke Afghanistan ke saath sarhadi guzargahon ki bandi se Pakistan ko takreeban $1.5 billion ka tijarati nuqsan hua hai — $1.3 billion baraamdaat mein aur $200 million transit trade mein. Chaman samait guzargahein 11 October 2025 se band hain, Balochistan ke kai sanaati unit band ho chuke hain aur maqami karobar tabah hai. Wazir ne kaha hukumat guzargahein kholne ki har mumkin koshish kar rahi hai, lekin saath ye bhi kaha ke Pakistan ne Afghanistan se mutalba kiya hai ke wo apni sarzameen dehshat gardon ke liye istemal na honay de. Unhon ne ye bhi wazeh kiya ke Gwadar ko wafaqi ilaqa banane ki koi tajweez un ke ilm mein nahi — 'Gwadar Balochistan ka hai aur rahega'.",
-      "url": "https://www.pakistantoday.com.pk/2026/12/21/afghan-border-closure-costs-pakistan-dollar15bn-in-trade-minister",
-      "source": "Pakistan Today"
-    },
-    {
-      "title": "PSX ne saans li: KSE-100 234 points upar band, lekin din bhar utaar charhao raha",
-      "summary": "Business Recorder ke mutabiq Pakistan Stock Exchange mein Mangal ko KSE-100 index 234.35 points (0.14 feesad) barh kar 167,507.72 par band hua. Subah index 166,378 tak gir gaya tha, phir aakhri ghanton mein khareedari se 167,834 ki bulandi chhoo kar kuch munafa-khori ke baad neechay aya. Ye recovery Peer ke us din ke baad ayi hai jab Reko Diq force majeure notice aur Pakistan Refinery mein aag ki khabar par index 1,812 points gir gaya tha. MEBL, HBL, MARI, PPL aur HUBC ne index ko takreeban 233 points ka sahara diya. Rupya dollar ke muqablay mein ek paisa mazboot ho kar 276.15 par band hua. 497 companies mein se 216 ke shares barhe aur 247 gire — yani index upar, lekin zyada tar shares neechay.",
-      "url": "https://www.brecorder.com/news/40454766",
+      "title": "PSX ne 622 points ki uran bhari, phir saans phool gayi: KSE-100 36.55 points neechay band",
+      "summary": "Business Recorder ke mutabiq Pakistan Stock Exchange mein budh ko ajeeb din raha: KSE-100 index din mein 622 points tak upar gaya, 168,129.84 ki bulandi chhui, lekin profit-taking ne saari barhtari kha li aur index 36.55 points (0.02%) gir kar 167,471.18 par band hua. Oil aur gas shares mein khareedari ne dabao kuch kam kiya; Topline Securities ke mutabiq POL, BAHL, PPL aur MEBL ne mil kar 209 points joray, jabke UBL, ENGROH, FFC aur AICL ne 195 points ghata diye. Trading bhi thandi rahi: shares ka turnover 26% gir kar 247.1 million reh gaya aur traded value Rs9.984 billion rahi, lekin market capitalisation barh kar Rs18.260 trillion ho gayi aur 495 mein se 255 companies ke shares upar band hue. Mahireen ke mutabiq December ke aakhri sessions mein saal ke ikhtitam ki portfolio adjustments ki wajah se market selective rahegi, aur nazar international oil qeematon aur geopolitical halaat par hogi.",
+      "url": "https://www.brecorder.com/news/40455118",
       "source": "Business Recorder"
     },
     {
-      "title": "Pakistan ki betiyon ne tareekh likh di: West Indies mein pehli ODI series jeet li",
-      "summary": "ICC ke mutabiq Pakistan women team ne West Indies ko usi ke ghar mein pehli baar ODI series hara di hai. Teesray aur faisla-kun match mein Pakistan ne 209 runs banaye aur spinner Umm-e-Hani ki 4 wickets ki badolat West Indies 163 par all out ho gayi — Pakistan 46 runs se jeeta aur series 2-1 apne naam ki. Umm-e-Hani ne series mein 50 runs aur 6 wickets lekar Player of the Series ka aizaz paya, Tuba Hassan ne faisla-kun match mein 3 wickets leen. Is jeet se Pakistan ICC Women's Championship ki table par doosray number par aa gaya hai, sirf Australia aage hai, jabke West Indies teesray number par gir gaya.",
-      "url": "https://www.icc-cricket.com/tournaments/icc-womens-championship/news/historic-triumph-for-pakistan-with-west-indies-series-victory",
-      "source": "ICC"
+      "title": "Ahsan Iqbal: aglay saal CPEC ke mega projects, remittances $18.5 billion — lekin mehngai 9.7% par",
+      "summary": "The Nation ke mutabiq Wazir-e-Mansooba Bandi Ahsan Iqbal ne kaha hai ke aglay saal CPEC ke tehat mega projects launch honge aur Thar samait mining projects bhi China ke saath shuru kiye jayenge; un ke mutabiq China ke saath Joint Cooperation Committee ki meeting boht kamyab rahi. Numbers mein mili-juli tasveer hai: July se November tak exports 10.9% barheen, remittances 14.3% barh kar $18.50 billion ho gayein (sab se zyada Saudi Arabia se $4.61 billion, phir UAE $3.79 billion aur UK $2.80 billion), FDI 19.2% barh kar $1.13 billion hui lekin wazir ne khud kaha ke ye ab bhi salahiyat se kam hai aur government mutmain nahi. Tax collection Rs4,700 billion rahi, pichle saal se 6.4% zyada, aur PSDP ke Rs198.5 billion pehle paanch mahinon mein istemal hue. Doosri taraf November mein mehngai 9.7% rahi jo pichle saal isi arsay mein 7.6% thi — wazir ke mutabiq wajah tel ki qeematein, transport kiraye aur Gulf crisis hai. Ramazan ki tayyari aur munafa-khori rokne ke liye National Price Committee ka emergency ijlas bhi bulaya gaya hai.",
+      "url": "https://www.nation.com.pk/24-Dec-2026/mega-cpec-projects-launched-next-year-ahsan",
+      "source": "The Nation"
+    },
+    {
+      "title": "Bajaur mein 18 mah ki bachi polio ka shikar: 2026 ka 13wan case, 11 sirf KP se",
+      "summary": "Dawn ke mutabiq Khyber Pakhtunkhwa ke Bajaur district mein 2026 ka pehla paralytic polio case saamne aaya hai, jis se mulk bhar ki tadaad 13 ho gayi hai. Mutasira bachi Tali Union Council ki 18 mah ki hai, aur NIH ki Regional Reference Laboratory ke mutabiq virus ka genetic link Afghanistan mein is saal milne walay virus se hai, jahan 50 cases report ho chuke hain. 13 cases mein se 11 KP se hain — Bannu aur Khyber se chaar chaar, Karak, North Waziristan aur Bajaur se ek ek — aur 2 Sindh se. Polio programme ke official ke mutabiq Bajaur mein security masail ki wajah se vaccination drives mutasir hoti hain aur bachay drops se reh jate hain; pichle haftay hi Bajaur ke Lara Banda ilaqay mein do polio vaccinators ko goli maar kar halak kiya gaya tha, aur campaign ke pehle din ek police constable bhi shaheed hua tha. Official ki appeal hai ke paanch saal se kam umar ke har bachay ko vaccine lazmi pilayi jaye, kyunke polio ka koi ilaaj nahi, sirf bachao hai.",
+      "url": "https://www.dawn.com/news/2053264",
+      "source": "Dawn"
     }
   ]
 }
