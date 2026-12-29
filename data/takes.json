@@ -1,86 +1,86 @@
 {
  "poll": {
-  "q": "Google ne Gemini ko encryption tor-ne se rok diya aur China mein AI hackers ne 50 se zyada payment companies par hamla kiya. Aap ko sab se zyada kis baat ki fikar hai?",
+  "q": "Mistral ke AI workspaces mein ghuspaith hui aur Claude Desktop mein chhupa device check pakra gaya. AI companies par bharosay ka kya hoga?",
   "options": [
-   "🔐 Mera bank app aur passwords mehfooz hain ya nahi",
-   "🤖 AI hacker insaan se tez ho gaya hai",
-   "🏦 Companies ki security hi kamzor hai",
-   "😌 Fikar nahi, two-factor laga rakha hai"
+   "🔐 Pehle batao, phir data lo",
+   "🤖 Bharosa khatam, sab check karunga",
+   "🛡️ Fraud rokna hai to check jaiz hai",
+   "😌 Mujhe farq nahi parta"
   ]
  },
  "stories": {
-  "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/": {
-   "what": "Google ne apne naye Gemini models Carbon aur Neon par aisi pabandi lagayi hai ke wo internet ki aam encryption ko tor-ne ya kamzor karne mein madad nahi karenge. Policy mein bhi wazeh likh diya hai ke cryptography ki security kam karna mana hai. Ye qadam NSA ki warning aur Anthropic aur OpenAI ki us research ke baad aya jis mein unhein internet ki hifazat wali cryptography mein kamzoriyan mili theen.",
-   "why": "Encryption wo taala hai jis par aap ka bank app, WhatsApp aur har password khara hai. Agar AI us taalay ko tor-na seekh jaye to masla sirf badi companies ka nahi, har aam user ka hai. Google ka khud apne model ko rokna is baat ka ishara hai ke khatra khayali nahi raha.",
-   "next": "Dekhna ye hai ke baaki AI companies bhi yehi pabandi lagati hain ya nahi, aur post-quantum cryptography par muntaqili kitni tez hoti hai. Aam user ke liye filhal kaam sirf itna hai ke apps update rakhe aur mazboot passwords istemal kare.",
-   "take": "Meri take: jab company khud apne sab se taqatwar model ko taala tor-ne se roke, to samjho taala waqai khatre mein hai. Ye safety ka drama nahi lagta, ye asal warning hai. Apne accounts par two-factor lazmi kar lo, ye chhota kaam aaj hi kar lo."
+  "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html": {
+   "what": "Mistral AI ke Vibe coding workspaces mein November mein koi ghus gaya tha. 3-4 November walay sandboxes mein customer ka GitHub code, files aur session history ho sakti thi, aur company khud nahi bata sakti ke kya copy hua. Mutasir users ko secrets badalne ka kaha gaya hai.",
+   "why": "AI coding tool ko hum apna pura repo aur kabhi kabhi API keys bhi de dete hain. Ye khabar yaad dilati hai ke cloud workspace bhi kisi aur ka computer hai — wahan jo gaya, us ki hifazat usi company ke haath mein hai.",
+   "next": "Dekhna ye hai ke Mistral public advisory aur tafseel kab deti hai: kitne customers, ghusne ka tareeqa, aur pakra kab gaya. Tab tak mutasir teams ke liye kaam sirf secrets rotate karna hai.",
+   "take": "Cipher ka take: asal masla ghuspaith se zyada khamoshi hai. November ka waqia, December ke aakhir mein email, aur public advisory abhi bhi nahi. Developer apna code de to bharosa karta hai, company ko bhi waisa hi saaf jawab dena chahiye. API key kabhi bhi chat ya repo mein na rakho, ye sabak har dafa mehnga par kar milta hai."
   },
-  "https://www.businesstimes.com.sg/companies-markets/banking-finance/ai-powered-hack-hits-over-50-chinese-payment-firms-report": {
-   "what": "China mein AI tools istemal karne walay hackers ne 50 se zyada payment companies ke settlement accounts par hamla kiya. Unhon ne internal systems ki kamzori se code badla aur bankon ko seedha payment instructions bhej dein. Ek company ko kai million yuan ka nuqsan hua aur aakhri hamla 24 December ki raat hua.",
-   "why": "Ye is liye ahem hai ke hamla password chura kar nahi hua, system ke andar ghus kar hua jahan se paisa khud chal kar bank gaya. Pakistan mein bhi dukaanon aur companies ke accounts software se jure hain, aur aksar ek hi banda approve bhi karta hai aur bhejta bhi hai. Wahi kamzori yahan bhi hai.",
-   "next": "Chinese bankon ne extra approval ka mashwara diya hai aur software companies ne direct bank payments rokne ko kaha hai. Asal imtehan ye hoga ke companies do-banday wali approval aur alag verification apnati hain ya hamla guzarne ke baad bhool jati hain.",
-   "take": "Meri take: AI hacker ko tez kar raha hai, lekin darwaza ab bhi purani kamzori se khulta hai, ek hi system, ek hi approval. Jo business online payment leta hai, us ke liye doosri aankh se approval luxury nahi, lazmi hai. Paisa jane ke baad report kaam nahi aati."
+  "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502": {
+   "what": "Claude Desktop ke andar ek chhupa device check mila jo system ki 128 qisam ki maloomat dekh sakta tha. Anthropic ne kaha ye account farms pakarne ka test tha, chats nahi parheen, aur ab band kar diya hai. Naye version mein module nikal bhi gaya hai.",
+   "why": "AI companies bharosay par chalti hain. Chhup kar device check karna, chahe wajah fraud rokna hi ho, usi bharosay ko torta hai. User ko pata hona chahiye ke us ke computer se kya ja raha hai.",
+   "next": "Anthropic ko batana hoga ke kitne accounts test mein thay, data kahan gaya aur kitni dair rakha jayega. Agar dobara aisa check aya to pehle elaan aur opt-out ke saath ana chahiye.",
+   "take": "Cipher ka take: fraud rokna ghalat nahi, chhupana ghalat hai. Jo company khud ko sab se zyada zimmedar kehti hai, usay sab se pehle bata kar karna chahiye tha. Acha hua developers ne pakar liya — open checking hi asal hifazat hai, company ke waaday nahi."
   },
-  "https://maccus.fr/en/openai-full-bsd-proof/": {
-   "what": "OpenAI ka dawa hai ke us ke ghair-elaan-shuda model ne Birch and Swinnerton-Dyer conjecture ka pura proof likh diya hai, 8 papers aur 2,478 safhe. Ek hafta pehle us ne is maslay ke 10 lakh dollar walay hisse ka dawa kiya tha. MIT mein computer checks chal rahe thay, 88 mein se 70 pass thay, lekin papers abhi peer-reviewed nahi hain.",
-   "why": "Agar ye dawa durust nikla to AI sirf jawab dene wala tool nahi raha, wo aisi research kar raha hai jo insaanon ko dahaiyon se nahi ho rahi thi. Lekin abhi ye dawa hai, tasdeeq nahi. Computer code ki jaanch karta hai, ye nahi batata ke statement asal masla hi hai ya nahi.",
-   "next": "Agla marhala mathematicians ki parhai, refereed journal aur Clay Institute ka lamba process hai, jis mein kam az kam do saal lagte hain. Tab tak isay breakthrough kehna jald-bazi hogi, lekin nazar-andaz karna bhi ghalti hogi.",
-   "take": "Meri take: 2,478 safhe AI ne chhe din mein likh diye aur insaan unhein parhne mein saal lagayenge, yehi asal kahani hai. Dawa sach ho ya na ho, research ki raftaar badal chuki hai. Lekin headline par yaqeen karne se pehle peer review ka intezaar karo, science mein shortcut nahi hota."
+  "https://timesofindia.indiatimes.com/technology/aiq/who-is-responsible-when-ai-makes-a-dangerous-mistake-china-proposes-an-81-article-law-to-regulate-the-technology-set-safety-rules-and-hold-those-responsible-accountable/articleshow/137097031.cms": {
+   "what": "China ne ek mukammal AI qanoon ka draft pesh kiya hai: 81 articles, tiered nigrani, khaas 'key AI' rules aur safety galti par qanooni zimmedari. Abhi pehli reading hai, qanoon bana nahi, sazaein bhi wazeh nahi.",
+   "why": "Duniya bhar mein sawal yehi hai ke AI galti kare to zimmedar kaun — banane wala, chalane wala ya istemal karne wala. China is sawal ka jawab qanoon mein likhne ja raha hai, aur baaki mulk isay dekh kar apne rules banayenge.",
+   "next": "Asal imtihan draft ke text ka hai: 'key AI' ki tareef, tiers ki hadd aur sazaein. Jab text public hoga tab pata chalega ke ye sirf elaan hai ya asal nigrani.",
+   "take": "Cipher ka take: AI ko sirf tez banana kaafi nahi, us ki galti ki qeemat bhi tay honi chahiye. Pakistan mein abhi AI par behas hi shuru nahi hui, aur duniya qanoon likh rahi hai. Hum har dafa technology late apnate hain aur rules us se bhi late."
   },
-  "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/": {
-   "what": "Trump ne kaha hai ke wo China ki advanced AI chips tak rasai rokne walay bill par sign nahi karenge, lekin use qanoon banne dein ge. Bill Congress se baghair mukhalifat pass hua tha. Trump ne use ghair-zaroori aur China se taluqaat ke liye nuqsan-deh kaha. Markets mein tech stocks dabao mein aye aur South Korea ka KOSPI 1 feesad se zyada gira.",
-   "why": "AI chips is waqt duniya ki sab se qeemti technology hain aur America aur China ki larai inhi par hai. Bill qanoon ban gaya to chip companies ke liye China ki market aur mushkil hogi aur jawabee iqdamaat ka khadsha barhega. Is ka asar sirf America par nahi, har mulk ki tech qeematon par parta hai.",
-   "next": "Dekhna ye hai ke China jawab mein kya karta hai aur chip companies apni supply kaisay badalti hain. Saath hi Busan trade agreement ki chhe mah extension is larai ko thanda rakhti hai ya nahi, ye bhi saaf hoga.",
-   "take": "Meri take: sign na karna aur qanoon banne dena, ye dono taraf khush rakhne ki chaal hai, lekin market ko chaal nahi, wazahat chahiye hoti hai. Chip ki larai mein jeet us ki hogi jo apni supply khud bana le, baaki sab ki qeematein barhti rahengi."
+  "https://www.engadget.com/2357835/samsung-is-bringing-an-oled-display-to-ces-with-an-astounding-1100hz-refresh-rate/": {
+   "what": "Samsung ne 27-inch QD-OLED panel elaan kiya hai jo 1,100Hz tak refresh hota hai, OLED mein pehli dafa. High-resolution mode mein 600Hz milta hai. Qeemat aur release date abhi nahi.",
+   "why": "Ye dikhata hai ke display technology kahan ja rahi hai, lekin aam gamer ke liye is ka faida tab hai jab PC bhi 1,100 fps de. Warna ye number sirf box par acha lagta hai.",
+   "next": "CES 2027 mein asal demo aur phir qeemat dekhni hai. Esports walay isay pehle apnayenge, aam user ke liye 144Hz ya 240Hz hi kaafi rahega.",
+   "take": "Cipher ka take: 1,100Hz sunne mein kamaal hai, lekin sach ye hai ke zyada tar logon ki aankh aur PC dono is se peeche hain. Technology ka number barhana asaan hai, asal faida pohanchana mushkil. Pehle acha 240Hz sasta karo, phir 1,100 ki baat karo."
   },
-  "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/": {
-   "what": "UK ke sab se bare mobile network Vodafone par 22 December ko cyberattack hua jis mein 25,000 se kam customers ki mehdood maloomat tak ghair-majaz rasai hui. Company ne mutasira customers ko ittila di, regulators ko bataya aur kaha ke is ke baad koi mashkook sargarmi nahi dekhi gayi.",
-   "why": "Telecom company ke paas aap ka number, pata aur billing maloomat hoti hai. Wahan se data nikle to fraud call aur SIM se jure dhokay aasan ho jate hain. Pakistan mein bhi mobile data hi har account ki chaabi hai, is liye ye khabar sirf UK ki nahi hai.",
-   "next": "Asal sawal ye hai ke hamla awar andar kaisay ghusa aur maloomat sirf dekhi gayi ya copy bhi hui. Vodafone ne abhi ye tafseel nahi di. UK mein is saal cyberattacks record satah ki taraf ja rahe hain, is liye dabao barhega ke companies wazeh jawab dein.",
-   "take": "Meri take: 'mehdood maloomat' company ka lafz hai, customer ke liye us ka number aur pata mehdood nahi hota. Jab bhi aisi khabar aye, apne bank aur mobile account par nazar rakho aur ajnabi call par koi code mat do. Hifazat company se zyada aap ke haath mein hai."
+  "https://alternativekits.com/news/grok-4-8-benchmark-56-8-not-released/": {
+   "what": "Musk ke internal chart mein Grok 4.8 banne wala model 56.8 score karta hai, Grok 4.7 ke 34.4 se bohat aage. Lekin model release nahi hua, Artificial Analysis ne score publish nahi kiya, date aur qeemat bhi nahi.",
+   "why": "Benchmark chart dekh kar log plan renew ya switch kar lete hain. Internal number aur asal product mein farq hota hai — speed, qeemat aur asal istemal chart mein nahi hota.",
+   "next": "Public beta, Artificial Analysis ki apni listing aur qeemat — ye teen cheezein ayen to faisla banta hai. Us se pehle ye sirf ek dawa hai.",
+   "take": "Cipher ka take: chart par model jeetna aur haath mein model milna do alag cheezein hain. Musk marketing mein tez hai, lekin paisa tab do jab cheez samne ho. Screenshot dekh kar subscription lena waisa hi hai jaisay trailer dekh kar film ko Oscar de dena."
   },
-  "https://en.yna.co.kr/view/AEN20261227000500320": {
-   "what": "SK hynix ne HBM4E AI memory chip ki mass production shuru kar di hai. Ye 32 GB ki aath-layer chip hai, HBM4 se 20 feesad zyada power efficient hai aur apni qisam ki pehli chip hai jo mass production mein gayi. Samsung apni HBM4E production agle saal ki pehli shashmahi mein shuru karne ka plan rakhta hai.",
-   "why": "AI models jitne bare hote hain, unhein utni tez memory chahiye hoti hai. HBM wahi memory hai jo AI chips ko khana khilati hai. Jo company ye memory pehle aur zyada banayegi, AI ki daur mein usi ki chalegi. Isi liye Samsung aur SK hynix ki larai itni ahem hai.",
-   "next": "Ab global customers in chips ki qualification karenge, yani test kar ke apne systems ke liye manzoor karenge. Samsung ka jawab aur Nvidia jaisay bare khareedaron ke orders tay karenge ke agle saal AI hardware ki qeematein neeche aati hain ya nahi.",
-   "take": "Meri take: AI ki asal larai model par nahi, memory aur chip par hai. Jo ye purza banata hai, wo poori industry ki raftaar tay karta hai. Pakistan ke liye sabak saaf hai, software ke saath hardware ki samajh bhi paisa banati hai."
+  "https://www.online-tech-tips.com/google-begins-rolling-out-gemini-powered-ai-inbox-in-gmail/": {
+   "what": "Gmail AI Inbox beta mein email ko to-do list aur khulason mein badal deta hai. Lekin sirf paid plans, sirf US English, attachments aur Primary se bahar ki mail is ki nazar se bahar hai. Reply khud nahi bhejta, approval mangta hai.",
+   "why": "Inbox saaf karna har daftar walay ka roz ka masla hai. Agar AI sahi email pehle dikha de to waqt bachta hai, lekin galat khulasa asal email chhupa bhi sakta hai.",
+   "next": "2027 mein mazeed mulk aur languages anay hain. Asal sawal ye hai ke Google accuracy ke numbers kab deta hai aur free users ko kab milta hai.",
+   "take": "Cipher ka take: idea acha hai, lekin Pakistan walay ke liye abhi ye khabar hi hai, feature nahi. Har AI feature pehle America, phir duniya. Aur jo inbox attachments hi na dekhe, woh aadha kaam karta hai — bill PDF mein ata hai, subject mein nahi."
   },
-  "https://www.dawn.com/news/2054299/kabul-hasnt-pulled-out-of-pakistan-peace-talks-says-muttaqi": {
-   "what": "Taliban Foreign Minister Muttaqi ne kaha hai ke Kabul ne Pakistan se aman guftagu nahi chhori, lekin Islamabad ke mutalbay na-qabil-e-qabool hain. Unhon ne Qatar, Turkiye aur Saudi Arabia ki saalisi ka khair-maqdam kiya. Ye bayan Paktika hamlo aur Reko Diq aur Khyber ke waqiyaat ke baad aya hai jin mein darjanon log mare.",
-   "why": "Sarhad par aman sirf siyasat nahi, tijarat, safar aur sarhadi ilaqon ke rozgar ka sawal hai. Band sarhad aur hamlo ka cycle dono taraf ke aam logon ko maar raha hai. Guftagu ka darwaza khula rehna hi is waqt sab se bari khabar hai, chahe mutalbay par ikhtilaf kitna hi ho.",
-   "next": "Dekhna ye hai ke saalis mulk dono ko mez par bithate hain ya bayan-baazi hi chalti rehti hai. Pakistan ka mutalba hai ke Afghan sarzameen hamlo ke liye istemal na ho, Kabul is ilzaam ko rad karta hai. Isi nukte par guftagu atki hui hai.",
-   "take": "Meri take: dono taraf ke bayan sakht hain lekin guftagu band na honay ka kehna hi asal signal hai. Sarhad par larai se kisi ka bhala nahi, nuqsan sirf aam aadmi ka hai. Umeed rakho lekin khabar ko amal se napo, bayan se nahi."
+  "https://www.dawn.com/news/2054510/islamabad-presses-kabul-to-turn-terror-assurances-into-action": {
+   "what": "Pakistan ne Kabul se kaha hai ke tasalliyan kaafi nahi, dehshatgard adday khatam karne ke thos aur qabil-e-tasdeeq iqdamat chahiyein. Kabul kehta hai muzakrat se peeche nahi hate lekin mutalbay na-qabil-e-qubool hain. Border crossings band hain.",
+   "why": "Is ka asar sirf siyasat par nahi, sarhad ke dono taraf ke aam logon, tijarat aur salamti par parta hai. Jab tak adday khatam nahi hote, hamlay aur jawab ka silsila chalta rahega.",
+   "next": "Saalison ke zariye guftagu ka agla round aur zameen par koi asal tabdeeli dekhni hai. Bayanaat dono taraf se bohat ho gaye, ab saboot chahiye.",
+   "take": "Cipher ka take: dono taraf bayanaat garam hain, lekin aam aadmi beech mein pista hai — sarhad band, tijarat ruki, aur salamti ka sawal waisa ka waisa. Tasalli se kaam nahi chalta, ye baat theek hai, lekin sirf sakht bayan se bhi nahi chalta. Nateeja zameen par nazar ana chahiye."
   },
-  "https://www.dawn.com/news/2054286": {
-   "what": "Dawn ke saalana jaizay ke mutabiq Pakistan 2026 reserves record satah par aur rupee mustahkam le kar khatam kar raha hai, lekin mehengai November mein 9.7 feesad rahi aur trade deficit barh raha hai. Remittances record 41.6 billion dollar raheen, IMF ne 1.2 billion dollar ki qist di aur KSE-100 apni buland satah se 12 feesad neeche band hua.",
-   "why": "Ye wohi purani kahani hai, bahir se haal behtar, andar aam aadmi par dabao. Reserves aur rupee ki mustahkami achi khabar hai, lekin 10 feesad ke qareeb mehengai aur 12 feesad policy rate ka matlab hai ke karobar aur ghar dono ka kharcha mehnga hai. Asal behtari tab hogi jab mehengai neeche aur rozgar upar jaye.",
-   "next": "2027 mein trade gap, mehngi energy, band Afghan sarhad aur Middle East ki surat-e-haal dabao rakhenge. IMF ka mashwara hai ke zaroorat paray to rate mazeed barhaya jaye. Yani aaram ka saal abhi nahi aya.",
-   "take": "Meri take: numbers keh rahe hain ke mulk girne se bach gaya hai, ye chhoti baat nahi. Lekin bachna aur barhna do alag cheezein hain. Jab tak bijli, mehengai aur rozgar theek nahi hote, aam aadmi ke liye saal ka jaiza sirf akhbaar ki khabar hai."
+  "https://www.dawn.com/news/2054370": {
+   "what": "ECC ne bijli ke circular debt ke liye Rs129 billion aur 250,000 Chromebooks talib ilmon tak pohanchane ke liye Rs1.5 billion manzoor kiye. Hadaf June 2027 tak circular debt ka naya flow zero karna hai.",
+   "why": "Circular debt wohi purana bojh hai jo aakhir mein bill aur tax ki surat mein aam aadmi par parta hai. Chromebooks wali baat talib ilmon ke liye achi hai, lekin asal faida tab hai jab device waqai un tak pohanchay aur internet bhi chale.",
+   "next": "Dekhna ye hai ke Rs129 billion ke baad debt dobara kitni tez barhta hai, aur Chromebooks ki taqseem zameen par kab aur kaisay hoti hai.",
+   "take": "Cipher ka take: har saal circular debt ke liye arabon nikalte hain, lekin bijli chori aur nuqsan waisa hi rehta hai — ye balti mein suraakh band kiye baghair paani dalna hai. Chromebook wali baat dil ko achi lagti hai, bas ye na ho ke device almari mein band reh jaye aur report mein taqseem ho jaye."
   },
-  "https://www.dawn.com/news/2054285": {
-   "what": "Pakistan vaccine khud banane ki koshish tez kar raha hai. Imports is waqt 340 million dollar salana hain aur 2030 tak 1.2 billion dollar tak ja sakte hain. Cabinet committee is haftay milegi aur pharma industry ne 10-sala binding purchase contracts ki shart rakhi hai. Drap ka kehna hai ke government ko khareed ki zamanat deni hogi.",
-   "why": "Vaccine wo cheez hai jo ruk jaye to bachon ki zindagi ruk jati hai. Covid mein aur 2025 ki jang ke dauran supply ka masla saamne aa chuka hai. Khud banana sirf paisa bachana nahi, apni sehat ki chaabi apne haath mein rakhna hai. Saath hi export ka mauqa bhi hai agar quality WHO standard ki ho.",
-   "next": "Asal imtehan policy par amal hai, shaffaf selection, Drap ki mazbooti aur industry ko lambi zamanat. Agar ye ho gaya to Pakistan apni zaroorat poori kar ke region ko bhi supply kar sakta hai, warna ye bhi ek aur file ban kar reh jayegi.",
-   "take": "Meri take: ye un chand khabron mein se hai jo waqai mustaqbil badal sakti hain. Dawa aur vaccine mein khud-kafili luxury nahi, hifazat hai. Bas shart ye hai ke contract merit par milein, sifarish par nahi, warna paisa bhi jayega aur vaccine bhi nahi banegi."
+  "https://www.dawn.com/news/2054508/pml-n-voices-at-odds-over-new-provinces": {
+   "what": "Naye soobon ki behas garam hai: PML-N ke kuch rehnuma ittefaq ki baat karte hain, Khawaja Asif PPP par baras rahe hain, MQM-P ne Zardari ke istifay aur shehri Sindh ke alag soobay ka mutalba kiya hai, Bilawal ne jawab diya hai.",
+   "why": "Karachi mulk ki maashi shahrag hai, us ke mustaqbil ka faisla pure mulk ko mutasir karta hai. Lekin behas abhi bayan-baazi mein hai, aam shehri ke masail — paani, safai, transport — peeche reh gaye hain.",
+   "next": "MQM-P ka white paper aur PML-N ki PPP leadership se mulaqat dekhni hai. Asal sawal ye hai ke baat parliament mein jati hai ya sirf press conference tak rehti hai.",
+   "take": "Cipher ka take: sooba bane ya na bane, Karachi walay ko pehle paani aur safai chahiye. Siyasatdan naqsha badalne ki behas mein masroof hain, shehri roz ki zindagi mein phansa hai. Jo bhi nizam ho, kaam nazar ana chahiye, warna naya sooba bhi purani kahani hogi."
   },
-  "https://www.dawn.com/news/2054283": {
-   "what": "KP Governor Kundi ne kaha hai ke placer gold contracts ki tehqeeq ke liye judicial commission ban gaya hai aur taqreeban 800 mining leases mansookh ki gayi hain. Un ka ilzaam hai ke 4 billion rupay ke paanch-sala contracts diye gaye, har mahine 90 kilo sona nikalta tha aur 80 feesad Afghanistan smuggle hota tha. Ye ilzamaat hain, report abhi aani hai.",
-   "why": "Sona mulk ki daulat hai. Agar wo baghair hisaab nikal kar sarhad paar ja raha hai to nuqsan khazanay ka bhi hai aur maqami logon ka bhi jinhein rozgar aur royalty milni chahiye thi. 800 leases ki mansookhi batati hai ke masla chhota nahi tha.",
-   "next": "Commission ki report aur us par amal asal khabar hogi. Dekhna ye hai ke contracts kis ne diye, paisa kahan gaya aur kya kisi ke khilaf karwai hoti hai ya tehqeeq bhi siyasi bayan ban kar reh jati hai.",
-   "take": "Meri take: ilzaam bara hai, is liye saboot bhi bara chahiye. Commission banna pehla qadam hai, aakhri nahi. Jab tak report public na ho aur paisa wapas na aye, isay sirf ek aur press conference samjho."
+  "https://www.dawn.com/news/2054355": {
+   "what": "Chitral-Booni Road par barf se phisalti sarak par coach khadd mein gir gayi. Dawn ke mutabiq 5 afraad jaan se gaye, 12 shadeed zakhmi hue, gaari mein 17 musafir thay. NHA barf saaf kar raha hai aur ehtiyat ki hidayat hai.",
+   "why": "Pahari ilaqon mein sardiyon ka safar har saal jaan-lewa banta hai. Sarak ki halat, gaari ki tayyari aur mosam ki warning — teeno mein se ek bhi kamzor ho to hadsa hota hai.",
+   "next": "Barf-baari ka silsila jaari hai, is liye sarakon ki halat aur musafiron ke liye warning ka nizam dekhna hoga. Zakhmioun ki halat par bhi nazar rahegi.",
+   "take": "Cipher ka take: ye hadsa sirf qismat nahi, nizam ka sawal hai. Barf walay ilaqay mein coach nikalne se pehle sarak ki halat aur chain ki checking lazmi honi chahiye. Jaanen jaane ke baad bayan asaan hai, pehle rokna asal kaam hai. Allah marhoomeen ki maghfirat farmaye."
   },
-  "https://www.brecorder.com/news/40455576": {
-   "what": "PSX par haftay mein farokht ka dabao raha aur KSE-100 1,859 points gir kar 167,227 par band hua. Reko Diq par force majeure notice aur Middle East oil khadshay wajah bane. Petrol 303 rupay per litre ho gaya, diesel 314 par raha. Government ne T-bills mein target se zyada 1.205 trillion rupay uthaye aur tax-to-GDP ratio 12.6 feesad ho gaya.",
-   "why": "Stock market ka girna sirf investors ki khabar nahi, ye batata hai ke paisa lagane walay mulk ke haal par kitna bharosa kar rahe hain. Reko Diq jaisa bara project rukay to signal bura jata hai. Doosri taraf tax ratio ka barhna aur exports ki behtari achay ishare hain.",
-   "next": "Agla hafta saal ke aakhir ki kam liquidity mein guzrega aur nazar Reko Diq ki surat-e-haal par hogi. Agar wahan wazahat ayi to market sambhal sakta hai, warna dabao barqarar rahega.",
-   "take": "Meri take: market ghabraya hua hai lekin mar nahi raha. Petrol 303 ka hai, ye aam aadmi ki asal khabar hai, index se zyada ye us ki jeb ko lagta hai. Investment ka sochna hai to ghabrahat mein nahi, samajh kar karo."
+  "https://tribune.com.pk/story/2647851/petrol-diesel-prices-to-remain-unchanged-for-december-29": {
+   "what": "Aaj petrol Rs305 aur diesel Rs314 per litre par barqarar hai, qeemat nahi badli. Qeematain ab rozana review hoti hain. Fuel relief scheme 20 December ko khatam ho chuki hai, jis mein taqreeban Rs80 billion relief di gayi.",
+   "why": "Petrol ki qeemat seedha bike walay, rickshaw walay aur har cheez ki transport cost par parti hai. Qeemat na barhna bhi aaj kal khabar hai, kyunke Rs305 khud bohat zyada hai.",
+   "next": "Rozana pricing ka matlab hai ke kal phir tabdeeli ho sakti hai. Global oil aur dollar ki harkat par nazar rakhni hogi.",
+   "take": "Cipher ka take: qeemat barqarar rehna relief nahi hota jab qeemat pehle hi Rs305 ho. Relief scheme khatam ho gayi, ab pura bojh aam aadmi par hai. Bike walay ke liye har litre hisaab se chalta hai, ye baat daftar mein baith kar samajh nahi ati."
   },
-  "https://www.thedailystar.net/sports/cricket/news/ecb-chief-questions-sustainability-psls-big-money-spending-4371066": {
-   "what": "England board ke chief Richard Gould ne PSL ke bare kharchon par sawal uthaya hai, khaas tor par Mitchell Marsh ke 8.4 million dollar ke teen-sala deal par. Un ka kehna hai ke PCB ki salana aamdani taqreeban 60 million dollar hai aur ye kharch maujooda market mein payedar nahi. PSL ka jawab hai ke do nayi franchises aur 93 million dollar ka broadcast deal is kharch ki bunyad hain.",
-   "why": "PSL Pakistan ki sab se bari sports product hai. Agar paisa waqai aa raha hai to ye league IPL ko takkar de sakti hai aur khiladiyon ko yahan la sakti hai. Agar kharch aamdani se aage nikal gaya to franchises doobengi aur league ko nuqsan hoga. Sawal Gould ka hai lekin jawab numbers se milega.",
-   "next": "Dekhna ye hai ke broadcast aur franchise fees ka paisa waqt par aata hai ya nahi aur England apne khiladiyon ko NOC deta hai ya nahi. Harry Brook jaisay khiladiyon par ECB ki sakhti PSL ke plan ko mutasir kar sakti hai.",
-   "take": "Meri take: Gould ki baat mein jalan bhi hai aur sawal bhi asal hai. PSL ko bara banna hai to kharch karna hoga, lekin har deal ka hisaab public hona chahiye. Cricket mein bhi wohi usool hai jo karobar mein hai, aamdani se zyada kharch zyada din nahi chalta."
+  "https://www.wisden.com/cricket-news/presidents-cup-one-day-2026-27-live-streaming-tv-channels": {
+   "what": "President's Cup Karachi mein shuru ho gaya hai, aath teams aur 31 matches hain. Babar Azam ne PTV ke khilaf 112 bana kar century ki khushk-saali khatam ki. Rizwan, Shaheen, Saim sameet bade naam khel rahe hain, World Cup 10 mahine door hai.",
+   "why": "Domestic cricket hi woh jagah hai jahan se World Cup ki team banti hai. Bade khiladion ka domestic khelna naujawanon ke liye bhi seekhne ka mauqa hai aur selectors ke liye asal imtihan.",
+   "next": "League matches 9 January tak chalenge, final 12 January ko hai. Dekhna ye hai ke Babar ki form barqarar rehti hai aur kaun sa naujawan selectors ko majboor karta hai.",
+   "take": "Cipher ka take: Babar ki century khushi ki baat hai, lekin asal khabar ye hai ke bade naam domestic khel rahe hain. Pakistan cricket tabhi sudhrega jab star bhi wohi ground khelen jahan se naye khiladi ate hain. Form ek match se nahi, silsilay se banti hai."
   }
  },
- "mood": "🔐 Aaj ka mood: taala, hacker aur paisa. Google ne AI ko encryption tor-ne se roka, China mein AI hackers payment companies mein ghus gaye, aur PSL ke kharch par England ne sawal utha diya. Bharosa aur hifazat aaj ki asal khabar hai."
+ "mood": "🔐 Aaj ka mood: bharosa aur bojh. AI companies ke chhupay check aur ghuspaith ne sawal uthaye, idhar circular debt, mehnga petrol aur soobon ki behas — aam aadmi har taraf hisaab de raha hai."
 }
