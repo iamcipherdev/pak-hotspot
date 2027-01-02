@@ -1,86 +1,86 @@
 {
- "mood": "🌙 Saal ka aakhri din: mehngai ka bojh, GCC deal ki umeed, aur DI Khan aur Sheikhupura ki khabron ne dil bhari kar diya. 2027 se bas itni dua hai, aman aur rozi dono milen.",
- "poll": {
-  "options": [
-   "🧾 Bill aur rashan dono barh rahe hain",
-   "🛒 Kuch cheezain sasti hui hain",
-   "💸 Tankhwah wahi, kharcha zyada",
-   "🤔 Pehle asal number anay do"
-  ],
-  "q": "December mein mehngai 9.5 se 10.5 feesad tak ja sakti hai, tel duniya mein sasta ho raha hai. Aap ke ghar ka budget kya kehta hai?"
- },
- "stories": {
-  "https://siliconangle.com/2026/12/28/openais-codex-cloud-adds-support-for-live-app-previews-on-iphones-and-ipads/": {
-   "next": "Android preview ka waada hua hai. Asal tabdeeli tab ayegi jab build aur install bhi cloud se ho jaye, tab tak ye aadha safar hai.",
-   "take": "Cipher ka take: ye wohi cheez hai jo main hamesha kehta hoon, tool aisa ho jo rukawat kam kare. Mac na honay ki wajah se iOS seekhna ruka hua tha, ab prototype phone par banega. Lekin headline par mat jao, app ship karne ke liye Mac ab bhi chahiye. Aadhi azadi mili hai, poori abhi baaki hai.",
-   "what": "Codex Cloud mein iPhone aur iPad app ka live preview aa gaya hai. Plus, Pro aur Business users app bayan karke chat ke saath chalta preview dekh sakte hain, lekin preview browser mein hai aur SwiftUI ka hissa hi chalta hai. Install ke liye Mac aur Xcode ab bhi chahiye.",
-   "why": "Jis ke paas Mac nahi, woh bhi iOS app ka pehla roop bana kar test kar sakta hai. Pakistan jese mulk mein jahan Mac mehnga hai, ye darwaza bohat baron ke liye khulta hai."
+  "poll": {
+    "q": "Mehngai 10 feesad, petrol Rs308, aur 437 qanoon-saaz assets batane mein nakam. Naye saal ki sab se bari fikar kya hai?",
+    "options": [
+      "🛒 Mehngai aur rashan",
+      "⛽ Petrol ki qeemat",
+      "🧾 Jawab-dehi ka nizam",
+      "🎓 Taleem aur rozgaar"
+    ]
   },
-  "https://thediaryofai.com/models-releases/alibaba-qwen-image-3-5/": {
-   "next": "Bahar ke test ka intezaar hai ke tasveer asal mein kitni badalti hai. Tab tak apni asal tasveer par chhota test karke hi paisa lagana chahiye.",
-   "take": "Cipher ka take: daawa bara hai, saboot abhi company ke apne demo hain. Qeemat kam hai is liye try karna banta hai, khaas tor par dukaan aur brand ke poster ke liye. Lekin weights band karna Qwen ki purani achi aadat ke khilaf hai. Muft aur open wala zamana yahan bhi khatam ho raha hai.",
-   "what": "Alibaba ne 30 December ko Qwen-Image-3.5 release kiya jo tasveer banata aur edit karta hai. Daawa 100 se zyada edits mein tasveer kharab na honay ka hai, qeemat 1K par 0.012 dollar hai, lekin weights band hain aur consistent_edit transparent background ke saath nahi chalta.",
-   "why": "Poster, product photo aur social media design mein baar baar tabdeeli hi asal kaam hai. Agar chehra aur text 100 edits ke baad bhi salamat rahe to designer ka ghanton ka kaam minuteon mein hoga."
+  "stories": {
+    "https://economictimes.indiatimes.com/tech/technology/spacexsi-launches-grok-5-in-beta-says-it-beats-rival-models-on-spacex-and-tesla-engineering-tests/articleshow/137215267.cms": {
+      "what": "SpaceXSI ka Grok 5 beta mein aya hai: 1.8 trillion parameters, 100 trillion tokens, 220,000 GPUs par 11 din training. Company ka daawa hai ke SpaceX aur Tesla engineering tests mein ye sab se aage hai aur coding task Opus 5.6 se takreeban chauthai cost par karta hai.",
+      "why": "Agar cost wala daawa asal istemal mein bhi sach nikla to developers ke liye model chunna sirf quality ka nahi, bill ka bhi faisla ban jayega. Pakistan ke freelancer ke liye sasta aur tez model seedha margin hai.",
+      "next": "Beta applications khuli hain, API par 50 feesad discount hai. Asal imtehan independent benchmarks aur asal projects par hoga, company ke apne test par nahi.",
+      "take": "Cipher ka take: 11 din mein 220,000 GPUs, ye taqat ka show hai, lekin main company ke apne benchmark par kabhi yakeen nahi karta. Jo model apna imtehan khud banaye, woh hamesha first ata hai. Asal baat cost hai: agar coding waqai $4.27 mein ho jaye to chhoti team ke liye ye game badal dega. Pehle doosron ko test karne do, phir paisa lagao."
+    },
+    "https://www.channelnewsasia.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-6745566": {
+      "what": "Anthropic ne mana ke Claude ke chat, project aur artifact titles fraud vendor Sift ko jate rahe, kuch cases mein mobile location bhi. Poori chats nahi gayin, lekin title mein kabhi prompt lafz-ba-lafz hota hai. Ab audit aur data deletion ka waada hai.",
+      "why": "Title chhoti cheez lagti hai, lekin 'meri bemari ki report' jesa title hi poori kahani bata deta hai. Privacy ka matlab sirf chat chhupana nahi, us ke aas paas ka data bhi hai.",
+      "next": "Anthropic privacy principles publish karega aur vendor review ki report dega. Sift data delete kar raha hai. Sawal ye hai ke report mein asal tafseel ayegi ya sirf tasalli.",
+      "take": "Cipher ka take: do privacy ghaltiyan ek haftay mein, aur dono ka pata bahar walon se chala. Ye wohi company hai jo safety ki sab se zyada baat karti hai. Maafi achi baat hai, lekin asal test audit report hai. Jab tak ye na pata chale ke kis kis vendor ko kya gaya, 'trust us' par kaam nahi chalega."
+    },
+    "https://www.developersdigest.tech/blog/codex-desktop-raw-git-diffs-analytics-disabled-2027": {
+      "what": "Codex desktop app June se Git diffs OpenAI ko bhej raha tha, analytics band honay ke bawajood. Test mein nakli credentials bhi chale gaye. OpenAI ne feature band kar diya, data delete ho raha hai, lekin ye nahi bata sakta ke kis ka kya gaya.",
+      "why": "Developer ke repo mein aksar .env aur keys hoti hain. Setting band kar ke bhi data jaye to bharosa toot-ta hai, aur bharosa hi AI coding tools ki asal currency hai.",
+      "next": "Deletion mein takreeban paanch din ka andaza hai, audit aur analytics ki list publish honay ka waada hai. June se app use karne walon ko keys rotate karni chahiyein.",
+      "take": "Cipher ka take: ye sab se khatarnak qisam ka bug hai, kyunke user ne saaf mana kiya tha aur system ne phir bhi bheja. Mera usool simple hai: keys repo mein rakho hi mat, chahe tool kitna hi bharosay wala lage. Aur OpenAI ko ye batana hoga ke diffs jama hi kyun kiye ja rahe thay, analytics on honay par bhi."
+    },
+    "https://www.thehindu.com/sci-tech/technology/google-reports-cyber-intrusion-says-attacker-copied-code-from-two-gemini-ai-models/article71870178.ece": {
+      "what": "24-25 December ko hamla-awar Google ke cloud testing environment mein ghusa aur Gemini 4 Hydrogen aur Carbon ka code copy kar liya. Google ke mutabiq user ya training data tak rasai nahi hui aur doosre models mehfooz rahe.",
+      "why": "Model ka code AI company ki sab se qeemti cheez hai. Ek employee credential ki kamzori se wahan tak pohanchna dikhata hai ke sab se bari company ka sab se kamzor darwaza bhi insaan hi hota hai.",
+      "next": "Law enforcement ke saath tehqeeqat jaari hai, hamla-awar ki pehchan abhi nahi hui. Google ne ye nahi bataya ke breach kab pakra gaya ya nuqsan kitna hai.",
+      "take": "Cipher ka take: 'user data mehfooz hai' sun kar tasalli mat karo, asal sawal ye hai ke code kitna gaya aur us se kya ban sakta hai. Testing environment ko log halka lete hain, lekin wahan bhi asal cheez pari hoti hai. Chhoti team ho ya Google, credential ki hifazat hi pehli deewar hai."
+    },
+    "https://www.reuters.com/legal/litigation/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports-2027-01-01/": {
+      "what": "Incoming House Speaker Jeffries ne advanced AI models pause karne ka mutalba kiya hai jab tak safety yakeeni na ho. Woh AI bubble par bhi nazar rakhe hain aur pehle independent safety testing ki himayat kar chuke hain.",
+      "why": "America mein qanoon banna shuru ho to poori duniya ke AI rules badalte hain. Pause ka mutalba sirf bayan nahi, Congress ki nayi aksariyat ke peeche hai.",
+      "next": "Agle mahine Altman, Amodei, Musk, Pichai aur Zuckerberg Congress ke samne pesh honge. Wahan se pata chalega ke sakhti sirf taqreer hai ya qanoon bhi banega.",
+      "take": "Cipher ka take: pause sunne mein acha lagta hai, lekin technology rukti nahi, sirf jagah badal leti hai. Asal hal safety testing aur jawab-dehi hai, bandish nahi. Haan, ek baat sahi hai: jab paisa bubble ban jaye to safety sab se pehle qurban hoti hai. Is liye nazar rakhna zaroori hai, brake lagana nahi."
+    },
+    "https://www.reuters.com/legal/litigation/italian-utility-a2a-says-customer-data-stolen-ai-assisted-cyberattack-2027-01-01/": {
+      "what": "Italy ki utility A2A par 24 December ko AI-assisted cyber hamla hua, customers ke naam, tax numbers aur contact details chori hue, online services band karni parin. Italy mein teen mahino mein 1,422 cyber incidents report hue.",
+      "why": "Bijli aur paani jesi bunyadi services par hamla sirf data ka masla nahi, roz-marra zindagi ka masla hai. AI ne hamla-awar ko tez kar diya hai, difa ko bhi utna hi tez hona parega.",
+      "next": "Services aanay wale dinon mein bahal honay ki umeed hai aur mutasir customers ko khat bheje ja rahe hain. Ye abhi wazeh nahi ke kitne log mutasir hue.",
+      "take": "Cipher ka take: 137 se 1,422 incidents, ye jump hi asal khabar hai. AI sirf achay logon ke haath mein nahi hai. Jo company apni website aur app ko side cheez samajhti hai, wohi sab se pehle girti hai. Security kharcha nahi, insurance hai, aur ye baat har chhoti company ko bhi samajhni hogi."
+    },
+    "https://www.dawn.com/news/2055232": {
+      "what": "ECP ne 437 lawmakers ko aakhri warning di hai jo assets ki tafseel waqt par nahi de sakay. 15 January tak na di to 16 January ko membership suspend ho jayegi. List mein wazeer, opposition leader aur Sindh ke CM tak shamil hain.",
+      "why": "Jo log awam ke paisay ke faislay karte hain, un ki apni dolat ka hisaab awam ka haq hai. Har saal yehi list ati hai aur har saal wohi naam hotay hain.",
+      "next": "15 January deadline hai. Dekhna ye hai ke kitne log waqt par jama karte hain aur kisi ki membership waqai suspend hoti hai ya nahi.",
+      "take": "Cipher ka take: 437 log, aur ye koi chhoti ghalti nahi, har saal ki kahani hai. Aam aadmi tax return late kare to notice ata hai, ye log qanoon bana kar khud us par amal nahi karte. Suspension ka qanoon mojood hai, bas istemal karne ki himmat chahiye. Warna list sirf akhbaar ki khabar ban kar reh jayegi."
+    },
+    "https://www.arabnews.pk/pakistan/pakistans-annual-inflation-accelerates-to-10-percent-in-december-3011656": {
+      "what": "December mein mehngai 10 feesad ho gayi, November se zyada aur pichle saal December se takreeban dugni. Central bank ko June tak 5-7 feesad par anay ki umeed hai, agli policy meeting 25 January ko hai.",
+      "why": "Mehngai ka number akhbaar mein chhota lagta hai, lekin ghar ke rashan, bill aur kiraye mein yehi number sab se bara hota hai. Tankhwah wahi rahe aur kharcha barhe to asal aamdani ghat-ti hai.",
+      "next": "25 January ki monetary policy meeting mein pata chalega ke State Bank rate wahi rakhta hai ya badalta hai. Energy qeematein agla number tay karengi.",
+      "take": "Cipher ka take: 10 feesad mehngai ka matlab hai ke jo paisa ghar mein para hai, woh har saal daswaan hissa kho raha hai. Isi liye skill aur aamdani barhana ab shoq nahi, zaroorat hai. Hukoomat ke number apni jagah, lekin asal mehngai woh hai jo dukaan par mehsoos hoti hai, aur woh is se kam nahi lagti."
+    },
+    "https://tribune.com.pk/story/2648461/govt-keeps-petrol-diesel-prices-unchanged-until-jan-4": {
+      "what": "Petrol Rs308 aur diesel Rs309 per litre Monday 4 January tak wahi rahenge. Friday ko petrol Rs2 barha tha aur diesel Rs2 kam hua tha. Qeematein ab rozana review hoti hain.",
+      "why": "Petrol ki qeemat sirf bike ki tanki nahi, sabzi, kiraya aur har cheez ki delivery cost hai. Roz badalti qeemat se chhota karobari apna hisaab hi nahi bana sakta.",
+      "next": "Monday ko nayi qeemat ka elan hoga. Global oil market ki harkat tay karegi ke rahat milti hai ya aur bojh parta hai.",
+      "take": "Cipher ka take: Rs308 litre petrol par 'qeemat wahi rahegi' koi khush-khabri nahi, bas bojh wahi rahega. Rozana qeemat badalna shaffafiyat ke naam par hai, lekin aam aadmi ko sirf ye pata hai ke tanki mehngi hai. Asal rahat tab hogi jab qeemat asal mein neeche aye, rukna rahat nahi hoti."
+    },
+    "https://www.dawn.com/news/2055086": {
+      "what": "FBR ne chhe mahino mein Rs6.536 trillion jama kiye, target se Rs486 billion kam. Income tax sab se peeche raha, sales tax target se aage gaya. Sirf December ka shortfall Rs258 billion tha.",
+      "why": "Tax kam jama ho to hukoomat ya qarz leti hai ya naye tax lagati hai, dono ka bojh aakhir awam par ata hai. Sales tax ka aage hona dikhata hai ke bojh khareedari par hai, aamdani par kam.",
+      "next": "Saal ka target Rs15.264 trillion hai, jo ab mushkil lagta hai. Aanay wale mahino mein naye revenue iqdamat aa sakte hain.",
+      "take": "Cipher ka take: gaur karo, sales tax target se aage hai aur income tax peeche. Matlab jo cheez khareedta hai woh de raha hai, jo kamata hai woh bach raha hai. Ye ulta nizam hai. Jab tak baray kamanay walay jaal mein nahi atay, har shortfall ka bill aam aadmi ki jeb se niklega."
+    },
+    "https://www.dawn.com/news/2055234": {
+      "what": "Foreign Office ne PSL par Bharat ki tanqeed mustarad kar di. Mitchell Marsh aur Liam Livingstone jese khilari IPL chhor kar PSL aye hain, BCCI ne pabandi ki dhamki di hai. PCB ka kehna hai har rupay ka hisaab hai.",
+      "why": "PSL Pakistan ki sab se bari sports pehchan hai. Baray khilari ana league ki qeemat aur mulk ki image dono barhata hai, lekin paisa kahan se aya, ye sawal bhi jaiz hai.",
+      "next": "BCCI ki dhamki par khilariyon ka faisla aur PSL season ki karkardagi tay karegi ke ye kharcha wasool hua ya nahi.",
+      "take": "Cipher ka take: khilari jahan zyada paisa aur izzat mile, wahan jayega, ye seedhi baat hai. Bharat ki takleef samajh ati hai, lekin dhamki se league nahi rukti. Haan, PCB ko hisaab saaf rakhna hoga, kyunke jeet ka maza tab hai jab peeche koi sawal na khara ho."
+    },
+    "https://www.dawn.com/news/2055146": {
+      "what": "PM ne agle fiscal year mein merit scholarships ke liye Rs50 billion ka elan kiya hai. Scholarship kisi bhi university ke liye hogi, aur top foreign university mein admission mile to kharcha bhi fund se milega.",
+      "why": "Pakistan mein talent ki kami nahi, paisay ki hai. Agar merit par waqai paisa mile to woh bacha bhi aage barh sakta hai jis ke walidain fees nahi de sakte.",
+      "next": "Asal imtehan elan nahi, amal hai: paisa budget mein ata hai ya nahi, aur selection kitna shaffaf hota hai. Bano Shaheen ka agla marhala yehi batayega.",
+      "take": "Cipher ka take: Rs50 billion ka elan sun kar khushi hoti hai, lekin main elan par nahi, nateeje par yakeen karta hoon. Scholarship merit par mile aur sifarish par nahi, to ye asal tabdeeli hai. Aur ek baat: sirf degree ka paisa kaafi nahi, skill bhi chahiye, warna degree haath mein aur naukri phir bhi door."
+    }
   },
-  "https://www.androidheadlines.com/2026/12/anthropic-removes-umber-finch-device-scanner-claude.html": {
-   "next": "Desktop update 20.3155.2 laga lena chahiye aur mobile updates ka intezaar karna hoga. Asal sawal ye hai ke Anthropic agli dafa aisi cheez pehle batayega ya phir pakre janay par maafi mangega.",
-   "take": "Cipher ka take: kal Sony data chupke se le raha tha, aaj Anthropic. Pattern saaf hai, pehle kar lo, pakre jao to maafi. Developer ho to apni machine par chalti har app ko shak ki nazar se dekho, chahe logo kitna hi pyara kyun na ho. Update karna lazmi hai, bharosa wapas lana Anthropic ka kaam hai.",
-   "what": "Claude Desktop mein Umber Finch naam ka chhupa device check 15 se 27 December tak 10 feesad se kam personal accounts par chala. Machine IDs, serial numbers aur security chip ki keys jama huin, bahar ke developers ne 153 queries aur 136 fields pakre, aur Anthropic ne maafi mang kar data delete karne aur code nikalne ka kaha.",
-   "why": "Masla fraud rokna nahi, baghair bataye computer ki janch hai. Jo company safety ka sab se zyada daawa karti hai, usi ka chhupa scanner bharosay ko sab se zyada nuqsan deta hai."
-  },
-  "https://www.channelnewsasia.com/business/musk-altman-among-ai-bosses-face-us-congress-democrats-seek-regulation-6741771": {
-   "next": "Hearing mein asal sawal ye hoga ke CEOs sakht qanoon manenge ya sirf achi taqreer karke nikal jayenge. Sanders wali hearing ki tareekh abhi tay nahi.",
-   "take": "Cipher ka take: paanch badshah ek meiz par, ye manzar dekhne wala hoga. Lekin yaad rakho, ye log camera ke samne bolne mein ustaad hain. Asal jeet tab hogi jab qanoon bane aur chhoti companies ko bhi wohi sahulat mile jo baron ko milti hai, warna regulation bhi baron ki hifazat ban jayegi.",
-   "what": "9 February ko Altman, Amodei, Pichai, Zuckerberg aur Musk House committee ke samne AI safety par gawahi dein ge. Sanders in ke saath Nadella ko bhi bulana chahta hai. Poll ke mutabiq 10 mein se 7 American AI se tabahi ka khatra samajhte hain.",
-   "why": "Ab tak AI companies apne qawaid khud banati theen. Congress ka samna matlab hai ke nokri, privacy aur safety par qanoon ban sakta hai, aur us ka asar poori duniya ke developers par parega."
-  },
-  "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331": {
-   "next": "Companies ki tasdeeq ya inkaar ana chahiye. Agar deal asal hai to OpenAI ko apni chip ki kamyabi sabit karni hogi, warna qarz ka bojh Oracle par ayega.",
-   "take": "Cipher ka take: ye gol chakkar hai, Broadcom paisa de, Oracle chip khareede, OpenAI kiraye par le. Kagaz par sab ameer lagte hain. Asal imtehan ye hai ke ChatGPT se itni aamdani aye ke ye saara qarz utar sakay. Warna AI ka bubble phatne ki awaz chip se ayegi, model se nahi.",
-   "what": "Report ke mutabiq Oracle Broadcom se 15.7 billion dollar tak udhaar le kar OpenAI ki Jalapeño chips khareede ga aur mumkin hai wohi chips OpenAI ko lease par de de. Reuters ne tasdeeq nahi ki, lekin dono companies ki filings mein itni hi raqam ke baghair naam walay loan maujood hain.",
-   "why": "AI ki race ab model se zyada paisay aur chip ki race hai. Jab chip bananay wala hi khareedne walay ko udhaar de, to pura nizam ek doosre ke saharay khara hota hai, ek gira to sab hilte hain."
-  },
-  "https://www.dawn.com/news/2054749": {
-   "next": "Malik ke khilaf karwai aur mazdooron ke khandanon ko muawza milna chahiye. Aas paas ki tamam factoryon ke quarter ki janch lazmi hai.",
-   "take": "Cipher ka take: ek haftay mein doosri chhat, doosri dafa janazay. Ye qismat nahi, nizam ki nakami hai. Factory malik munafa leta hai to mazdoor ki neend ki hifazat bhi usi ki zimmedari hai. Allah halak honay walon ki maghfirat kare. Ab janch sirf kagaz par na ho.",
-   "what": "Sheikhupura mein oil tank factory ke mazdooron ke quarter par tank girne se deewar aur chhat gir gayi, chhe mazdoor halak aur 14 zakhmi hue. Police ke mutabiq malik ke khilaf karwai hogi. Ek haftay pehle wahan academy ki chhat girne se paanch jaanain gayi theen.",
-   "why": "Mazdoor kaam karne gaya tha, rehne ki jagah hi qabar ban gayi. Tank quarter ke saath rakhna aur kamzor deewar, ye laparwahi hai, hadsa nahi."
-  },
-  "https://www.dawn.com/news/2054763": {
-   "next": "Dastakhat ki tareekh aur shartein samne ani chahiyein. Asal faida tab hoga jab Pakistani maal quality aur waqt par pohanchay.",
-   "take": "Cipher ka take: 2004 se chali kahani ab dastakhat ke qareeb hai, ye waqai achi khabar hai. Lekin muahida kagaz hai, export mehnat hai. Hamari dukaan aur factory ko packing, quality aur waqt ki pabandi seekhni hogi, warna market khul kar bhi haath khaali rahega.",
-   "what": "Saudi cabinet ne Pakistan-GCC free trade agreement sign karne ki ijazat de di hai aur PM ne MBS ka shukriya ada kiya. Dastakhat abhi honay hain. Deal se textile, zaraat aur dawaon ko tarjehi market access milne ki umeed hai.",
-   "why": "Gulf ki market Pakistan ke export ke liye sab se qareebi aur bari hai. Agar duty kam hui to chhota exporter bhi wahan maal bhej sakega, sirf bari companies nahi."
-  },
-  "https://www.dawn.com/news/2054772": {
-   "next": "Faraar dehshatgardon aur un ke sahulatkaroon ki giraftari asal karwai hogi. Shaheedon ke khandanon ko waada nahi, waqt par madad chahiye.",
-   "take": "Cipher ka take: saal ke aakhri din bhi ye khabar. Allah shaheedon ke darjaat buland kare aur ghar walon ko sabr de. Mazammat ke bayan bohat ho gaye, ab police ko behtar hathiyar, gaari aur tahaffuz do, taake agli dafa ye khabar na aye.",
-   "what": "Dera Ismail Khan mein firing ke tabadlay mein paanch police ahelkar shaheed hue aur chhe dehshatgardon ke halak honay ki ittila hai. Shaheedon mein Head Constable Umar Hayat, teen constable aur driver Mukhtar Hussain shamil hain. Search operation jari hai.",
-   "why": "Police sab se pehli deewar hai aur sab se kam wasail ke saath khari hai. Har aisi khabar un khandanon ki hai jin ke ghar ka chiragh bujh gaya."
-  },
-  "https://www.dawn.com/news/2054778": {
-   "next": "75 billion ki wasooli asal imtehan hai, elaan nahi. Sindh land record linking aur baaki sectors ka nizam kab mukammal hoga, ye dekhna hoga.",
-   "take": "Cipher ka take: 75 billion ka fraud sun kar ghussa ata hai, ye paisa school aur hospital ka tha. Digital monitoring sahi raasta hai, lekin PRAL ke system par hamlay bhi ho rahe hain. Pehle apna darwaza mazboot karo, phir doosron ki janch karo. Aur wasooli ho to awam ko batao bhi.",
-   "what": "PM ne tax chori par zero tolerance kaha aur production ki digital monitoring mukammal karne ka hukum diya. Sugar, cement, tobacco, fertiliser aur tiles mein nizam lag chuka hai, 12 mazeed sectors mein chal raha hai. Punjab property deals mein 75 billion rupay ka withholding tax fraud pakra gaya.",
-   "why": "Jab bara aadmi tax nahi deta to bojh tankhwah dar aur chhoti dukaan par parta hai. Digital nigrani se chhupana mushkil hoga, lekin nizam ki apni hifazat bhi lazmi hai."
-  },
-  "https://www.dawn.com/news/2054801": {
-   "next": "2027 mein asal kamyabi halakaton ki tadaad nahi, aam shehri ki hifazat hogi. Balochistan mein aman ke liye sirf operation nahi, maqami bharosa bhi chahiye.",
-   "take": "Cipher ka take: number baray hain lekin peeche 1,408 khandan hain. Hukoomat ke adad apni jagah, CRSS ki report bhi sach kehti hai ke saal khooni raha. Jeet tab manoon ga jab bazaar aur school baghair dar ke khulein. Tab tak ye ladai jari hai.",
-   "what": "Wizarat-e-Ittilaat ke mutabiq 2026 mein 77,610 operations mein 4,813 dehshatgard halak hue, jo 85 feesad izafa hai. KP mein waqiat 10.6 feesad kam hue, Balochistan mein 51.6 feesad barhe. 1,408 shaheedon mein 534 shehri aur 874 security ahelkar hain.",
-   "why": "Ye adad batate hain ke ladai kitni bari hai aur qeemat kitni di gayi hai. KP mein behtari umeed hai, Balochistan ka barhta tashaddud sab se bari fikar hai."
-  },
-  "https://www.dawn.com/news/2054810": {
-   "next": "Asal December ka number anay par pata chalega ke andaza theek tha ya nahi. Tel ki qeemat kam rahi to January mein kuch relief mumkin hai.",
-   "take": "Cipher ka take: ek taraf reserves aur IMF ki khushiyan, doosri taraf 10 feesad mehngai. Dono sach hain, lekin aam aadmi doosri wali jeeta hai. Hukoomat ko number se zyada thali ki fikar karni hogi, warna behtari sirf reporton mein rahegi.",
-   "what": "Wizarat-e-Khazana ke mutabiq December mein mehngai 9.5 se 10.5 feesad reh sakti hai. Pehle paanch mahinon ki ausat 9.99 feesad hai, November 9.7 feesad tha, policy rate 12 feesad hai aur reserves 22.5 billion dollar tak pohanchay hain.",
-   "why": "Reserves barhna hukoomat ke liye achi khabar hai, lekin ghar ka budget rashan aur bijli se chalta hai. Jab tak khana sasta nahi hota, aam aadmi ko behtari mehsoos nahi hogi."
-  },
-  "https://www.scmp.com/tech/big-tech/article/3378975/deepseeks-new-open-weight-ai-model-beats-rivals-able-hack-systems-23-us-cents": {
-   "next": "Defence walay models ko bhi utna hi sasta aur tez hona hoga. Apni website par update, mazboot password aur backup ab shoq nahi, lazmi hifazat hai.",
-   "take": "Cipher ka take: 23 cent ka hamla aur 4.7 minute mein andar. Ye parh kar har developer ko apna server check karna chahiye. Open models band karna hal nahi, wohi model bachao mein bhi kaam aa sakta hai. Asal sabak ye hai ke security ko baad ka kaam samajhna ab mehnga parega.",
-   "what": "Thoughtful Lab ke benchmark mein DeepSeek-V4.1-Flash-1214 ne 33.43 number le kar pehli position li, Qwen4 Max 28.22 par raha aur 13 frontier models ne hamla karne se inkaar kiya. Ek run mein model 0.23 dollar mein website se deployment server tak pohanch gaya aur aam breach 4.7 minute mein hua.",
-   "why": "Hamla sasta aur tez ho gaya hai, jabke bachao ab bhi mehnga aur sust hai. Open model download karke koi bhi chala sakta hai, is liye chhoti website aur dukaan ka system bhi nishana ban sakta hai."
-  }
- }
+  "mood": "🌅 Naya saal, purani fikrein: mehngai 10 feesad par, petrol Rs308, lekin PSL ki goonj aur scholarships ki umeed bhi saath hai."
 }
